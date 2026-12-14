@@ -1,3 +1,5 @@
+
+
 # ============================================================
 # 远程直播源订阅列表（每行一个 URL，# 开头为注释）
 # 支持格式：M3U / M3U8 / TXT(#genre# 格式) / 纯 URL 列表
@@ -15,20 +17,22 @@
 # ------------------------------------------------------------
 # iptv-org 全球总表（每日自动更新，2.5MB，频道极多；如只需国内可换下方 cn.m3u）
 # https://iptv-org.github.io/iptv/index.m3u
-https://iptv-org.github.io/iptv/countries/cn.m3u
+<!-- https://iptv-org.github.io/iptv/countries/cn.m3u -->
 # 国际儿童频道（补充 kids 分组，Bark/ kids 频道）
 https://iptv-org.github.io/iptv/categories/kids.m3u
 # YueChan/Live 港澳台及海外华语（GNTV 27KB，每日更新）
 https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u
 # iptv-org 港澳台单表（补充港/台地区频道，6KB，每日 bot 更新）
-https://iptv-org.github.io/iptv/countries/hk.m3u
-https://iptv-org.github.io/iptv/countries/tw.m3u
+# https://iptv-org.github.io/iptv/countries/hk.m3u
+# https://iptv-org.github.io/iptv/countries/tw.m3u
 # thetvapp（海外华语/国际，27KB）
 https://raw.wangqifei.eu.org/thetvapp/thetvapplist.m3u
 
 # ------------------------------------------------------------
 # 🇨🇳 国内源（IPTV-API 项目产出，每日 6:00/18:00 更新两次，质量高）
 # ------------------------------------------------------------
+# best-fan/iptv-sources
+https://raw.githubusercontent.com/best-fan/iptv-sources/refs/heads/main/cn_all.m3u8
 # Guovin/iptv-api 国内 IPv4 / IPv6（已测速筛选后的结果，优先级最高）
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u
 https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u
@@ -53,13 +57,13 @@ https://raw.githubusercontent.com/YueChan/Live/main/Hunan.txt
 https://raw.githubusercontent.com/hujingguang/ChinaIPTV/main/cnTV_AutoUpdate.m3u8
 # 以下为用户补充的 IPTV-API 系产出（每日更新，频道量大）
 # Ethan-Men/8159-TV（278KB，1122 唯一源；带 EPG x-tvg-url）
-https://raw.githubusercontent.com/Ethan-Men/8159-TV/master/output/user_result.m3u
+# https://raw.githubusercontent.com/Ethan-Men/8159-TV/master/output/user_result.m3u
 # xiongjian83/TV1（800KB，3607 唯一源；注意原 blob 链接是网页，已改为 raw 直链）
-https://raw.githubusercontent.com/xiongjian83/TV1/master/output/result.m3u
+# https://raw.githubusercontent.com/xiongjian83/TV1/master/output/result.m3u
 # yyyr-otz/iptv-api（829KB，3492 唯一源；与 xiongjian83 重叠约 70%，二选一亦可）
-https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/output/result.m3u
-# niubihu1/tvbox（182KB，1998 唯一源，#genre# TXT 格式）
-https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
+# https://raw.githubusercontent.com/yyyr-otz/iptv-api/master/output/result.m3u
+# niubihu1/tvbox（182KB，1998 唯一源，#genre# TXT 格式）质量太差，歌曲太多
+# https://raw.githubusercontent.com/niubihu1/tvbox/main/live.txt
 # BurningC4/Chinese-IPTV（58 频道，tvg-id 为小写 cctv1 等，与 EPG 大写 id 不匹配，列为备选）
 # https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u
 
@@ -82,3 +86,4 @@ https://raw.githubusercontent.com/kakaxi-1/zubo/main/itvlist.txt
 
 # 网页链接非订阅: github.com/xiongjian83/TV1/blob/... —— 已改 raw 直链（见国内源）
 # xiongjian83 与 yyyr-otz 重叠约 70%，若嫌测速慢可注释其一
+
