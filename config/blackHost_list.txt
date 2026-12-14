@@ -1,7 +1,12 @@
-# 忽略这些劣质主机
-# 根据网络环境按需自定义
-live.catvod.com:443
-bxtv.3a.ink
-23.237.228.134
-epg.pw
-
+http://183.223.157.33:9901
+vip1.xinketongxun.fun:8082
+61.158.60.143:9003
+live.264788.xyz
+tvcdn.stream3.hndt.com
+stream.ads.ottera.tv
+149.100.11.252:8000
+cartooncartoons.thatsoretro.com
+61.221.215.25:8800
+antiserver.kuwo.cn
+vdse.bdstatic.com
+vd4.bdstatic.com
