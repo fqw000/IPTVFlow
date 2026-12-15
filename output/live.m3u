@@ -1,1152 +1,1203 @@
 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"
-# Generated at 2026-12-15 13:36:56 by IPTVCleaner v3.0
+# Generated at 2026-12-16 04:24:58 by IPTVCleaner v3.0
 # 主列表：每频道仅 1 条最优源，换台一次到位；备份见 live_backup.m3u
-# CCTV-1 综合 | 质量49.5 (480P) | 0.351MB/s | 码率0.84Mbps | 综合41.13
+# CCTV-1 综合 | 质量49.5 (480P) | 0.529MB/s | 码率0.84Mbps | 综合44.49
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="🇨🇳 央视频道",CCTV-1 综合
-http://122.136.195.178:8085/hls/1/index.m3u8
-# CCTV-2 财经 | 质量55.0 (480P) | 0.482MB/s | 码率1.05Mbps | 综合44.75
+http://221.7.175.154:8445/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+# CCTV-2 财经 | 质量55.0 (480P) | 0.557MB/s | 码率0.85Mbps | 综合46.94
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="🇨🇳 央视频道",CCTV-2 财经
 http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM
-# CCTV-3 综艺 | 质量49.5 (480P) | 0.401MB/s | 码率0.84Mbps | 综合42.38
+# CCTV-3 综艺 | 质量49.5 (480P) | 0.58MB/s | 码率0.84Mbps | 综合44.3
 #EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="🇨🇳 央视频道",CCTV-3 综艺
-http://124.90.45.52:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV-4 中文国际 | 质量49.5 (480P) | 0.401MB/s | 码率0.99Mbps | 综合42.34
+http://112.27.145.212:9902/tsfile/live/1502_1.m3u8?key=txiptv&playlive=1&authid=0
+# CCTV-4 中文国际 | 质量49.5 (480P) | 0.593MB/s | 码率0.84Mbps | 综合46.38
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://live.fanmingming.com/tv/CCTV4.png" group-title="🇨🇳 央视频道",CCTV-4 中文国际
-http://110.72.84.64:808/hls/113/index.m3u8
-# CCTV-5 体育 | 质量49.5 (480P) | 0.395MB/s | 码率0.94Mbps | 综合42.17
+http://124.90.45.52:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+# CCTV-5 体育 | 质量49.5 (480P) | 0.614MB/s | 码率0.84Mbps | 综合46.28
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="🇨🇳 央视频道",CCTV-5 体育
-http://110.72.84.64:808/hls/38/index.m3u8
-# CCTV-5+ 体育赛事 | 质量49.5 (480P) | 0.389MB/s | 码率0.84Mbps | 综合38.24
+http://124.90.45.52:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0
+# CCTV-5+ 体育赛事 | 质量49.5 (480P) | 0.449MB/s | 码率0.84Mbps | 综合42.92
 #EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="🇨🇳 央视频道",CCTV-5+ 体育赛事
 http://120.238.94.82:9901/tsfile/live/1030_1.m3u8
-# CCTV-6 电影 | 质量49.5 (480P) | 0.38MB/s | 码率0.84Mbps | 综合41.45
+# CCTV-6 电影 | 质量49.5 (480P) | 0.606MB/s | 码率0.84Mbps | 综合45.85
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="🇨🇳 央视频道",CCTV-6 电影
-http://221.7.175.154:8445/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV-7 国防军事 | 质量49.5 (480P) | 0.193MB/s | 码率0.84Mbps | 综合38.3
+http://124.90.45.52:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+# CCTV-7 国防军事 | 质量49.5 (480P) | 0.475MB/s | 码率0.84Mbps | 综合44.01
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="🇨🇳 央视频道",CCTV-7 国防军事
-http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV-8 电视剧 | 质量49.5 (480P) | 0.304MB/s | 码率0.84Mbps | 综合39.29
+http://113.90.154.189:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
+# CCTV-8 电视剧 | 质量49.5 (480P) | 0.526MB/s | 码率0.84Mbps | 综合43.24
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="🇨🇳 央视频道",CCTV-8 电视剧
-http://153.0.171.163:9901/tsfile/live/1007_1.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV-9 纪录 | 质量49.5 (480P) | 0.387MB/s | 码率0.84Mbps | 综合41.83
+http://221.7.175.154:8445/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
+# CCTV-9 纪录 | 质量49.5 (480P) | 0.404MB/s | 码率1.05Mbps | 综合42.46
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="🇨🇳 央视频道",CCTV-9 纪录
-http://153.0.171.163:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV-10 科教 | 质量49.5 (480P) | 0.303MB/s | 码率0.84Mbps | 综合40.61
+http://113.26.251.182:8009/hls/9/index.m3u8
+# CCTV-10 科教 | 质量49.5 (480P) | 0.499MB/s | 码率0.84Mbps | 综合42.02
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="🇨🇳 央视频道",CCTV-10 科教
-http://118.193.115.2:9901/tsfile/live/0010_1.m3u8?key=txiptv
-# CCTV-11 戏曲 | 质量49.5 (480P) | 0.224MB/s | 码率0.84Mbps | 综合32.97
+http://122.136.195.178:8085/hls/10/index.m3u8
+# CCTV-11 戏曲 | 质量49.5 (480P) | 0.516MB/s | 码率0.84Mbps | 综合41.5
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://live.fanmingming.com/tv/CCTV11.png" group-title="🇨🇳 央视频道",CCTV-11 戏曲
-http://112.99.193.34:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV-12 社会与法 | 质量49.5 (480P) | 0.282MB/s | 码率0.84Mbps | 综合40.02
+http://153.0.171.163:9901/tsfile/live/1010_1.m3u8?key=txiptv&playlive=1&authid=0
+# CCTV-12 社会与法 | 质量49.5 (480P) | 0.453MB/s | 码率0.84Mbps | 综合43.48
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="🇨🇳 央视频道",CCTV-12 社会与法
-http://112.99.193.34:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV-13 新闻 | 质量22.5 (SD) | 0.374MB/s | 码率0.74Mbps | 综合25.63
+http://183.223.157.123:85/tsfile/live/0012_1.m3u8?key=txiptv
+# CCTV-13 新闻 | 质量45.0 (480P) | 0.689MB/s | 码率1.06Mbps | 综合43.15
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://live.fanmingming.com/tv/CCTV13.png" group-title="🇨🇳 央视频道",CCTV-13 新闻
-http://119.39.9.8:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-# CCTV-15 音乐 | 质量49.5 (480P) | 0.338MB/s | 码率1.05Mbps | 综合37.6
+https://event.pull.hebtv.com/jishi/cp1.m3u8
+# CCTV-15 音乐 | 质量49.5 (480P) | 0.43MB/s | 码率0.8Mbps | 综合42.79
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://live.fanmingming.com/tv/CCTV15.png" group-title="🇨🇳 央视频道",CCTV-15 音乐
-http://222.89.19.39:808/hls/15/index.m3u8
-# CCTV-16 奥林匹克 | 质量45.0 (480P) | 0.192MB/s | 码率0.84Mbps | 综合34.45
+http://183.129.255.66:8480/hls/16/index.m3u8
+# CCTV-16 奥林匹克 | 质量49.5 (480P) | 0.411MB/s | 码率0.84Mbps | 综合41.5
 #EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="🇨🇳 央视频道",CCTV-16 奥林匹克
-http://112.27.5.218:9901/tsfile/live/faacts/1001_1.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV-17 农业农村 | 质量49.5 (480P) | 0.296MB/s | 码率0.84Mbps | 综合38.39
+http://27.129.145.110:4433/hls/16/index.m3u8
+# CCTV-17 农业农村 | 质量49.5 (480P) | 0.543MB/s | 码率0.84Mbps | 综合44.34
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" group-title="🇨🇳 央视频道",CCTV-17 农业农村
 http://218.104.239.114:9901/tsfile/live/0019_2.m3u8?key=txiptv&playlive=1&authid=0
-# CCTV 梨园 | 质量45.0 (480P) | 0.5MB/s | 码率1.05Mbps | 综合39.57
+# CCTV 梨园 | 质量45.0 (480P) | 0.744MB/s | 码率1.05Mbps | 综合44.66
 #EXTINF:-1 tvg-id="CCTV梨园" tvg-name="CCTV梨园" tvg-logo="https://live.fanmingming.com/tv/CCTV%E6%A2%A8%E5%9B%AD.png" group-title="🇨🇳 央视频道",CCTV 梨园
-https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=8943ae739363158abc1ad910e2c8f1ee&wsTime=1796630621
-# CCTV世界地理 | 质量22.5 (SD) | 0.176MB/s | 码率0.7Mbps | 综合22.54
+https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=975c2c42fbaf3474e5b5da406653f22d&wsTime=1772510349
+# CCTV世界地理 | 质量49.5 (480P) | 0.236MB/s | 码率1.05Mbps | 综合35.11
 #EXTINF:-1 tvg-id="CCTV世界地理" tvg-name="CCTV世界地理" tvg-logo="https://live.fanmingming.com/tv/CCTV%E4%B8%96%E7%95%8C%E5%9C%B0%E7%90%86.png" group-title="🇨🇳 央视频道",CCTV世界地理
 http://111.61.236.247:9081/hls/62/index.m3u8
-# CCTV女性时尚 | 质量49.5 (480P) | 0.254MB/s | 码率1.05Mbps | 综合39.75
+# CCTV女性时尚 | 质量49.5 (480P) | 0.188MB/s | 码率1.05Mbps | 综合34.13
 #EXTINF:-1 tvg-id="CCTV女性时尚" tvg-name="CCTV女性时尚" tvg-logo="https://live.fanmingming.com/tv/CCTV%E5%A5%B3%E6%80%A7%E6%97%B6%E5%B0%9A.png" group-title="🇨🇳 央视频道",CCTV女性时尚
 http://111.61.236.247:9081/hls/59/index.m3u8
-# CGTN | 质量45.0 (480P) | 6.813MB/s | 码率1.05Mbps | 综合65.64
+# CGTN | 质量45.0 (480P) | 4.382MB/s | 码率1.05Mbps | 综合63.7
 #EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="🇨🇳 央视频道",CGTN
 https://english-livebkali.cgtn.com/live/encgtn_0.m3u8
-# CGTN Documentary | 质量45.0 (480P) | 17.517MB/s | 码率1.05Mbps | 综合65.69
+# CGTN Documentary | 质量45.0 (480P) | 4.374MB/s | 码率1.05Mbps | 综合63.1
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.com/tv/CGTNDocumentary.png" group-title="🇨🇳 央视频道",CGTN Documentary
 https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
-# CGTN 纪录 | 质量67.5 (720P) | 2.238MB/s | 码率0.0Mbps | 综合74.79
+# CGTN 纪录 | 质量67.5 (720P) | 2.422MB/s | 码率0.0Mbps | 综合78.87
 #EXTINF:-1 tvg-id="CGTN纪录" tvg-name="CGTN纪录" tvg-logo="https://live.fanmingming.com/tv/CGTN%E7%BA%AA%E5%BD%95.png" group-title="🇨🇳 央视频道",CGTN 纪录
 https://0472.org/hls/cgtnd.m3u8
-# CGTN 英语 | 质量67.5 (720P) | 2.85MB/s | 码率0.0Mbps | 综合80.5
+# CGTN 英语 | 质量67.5 (720P) | 2.346MB/s | 码率0.0Mbps | 综合80.37
 #EXTINF:-1 tvg-id="CGTN英语" tvg-name="CGTN英语" tvg-logo="https://live.fanmingming.com/tv/CGTN%E8%8B%B1%E8%AF%AD.png" group-title="🇨🇳 央视频道",CGTN 英语
 https://0472.org/hls/cgtn.m3u8
-# CGTN 西语 | 质量82.8 (1080P) | 24.855MB/s | 码率0.0Mbps | 综合89.04
+# CGTN 西语 | 质量82.8 (1080P) | 1.408MB/s | 码率0.0Mbps | 综合79.72
 #EXTINF:-1 tvg-id="CGTN西班牙语" tvg-name="CGTN西班牙语" tvg-logo="https://live.fanmingming.com/tv/CGTN%E8%A5%BF%E8%AF%AD.png" group-title="🇨🇳 央视频道",CGTN 西语
 https://0472.org/hls/cgtnx.m3u8
-# CGTN 阿语 | 质量82.8 (1080P) | 1.495MB/s | 码率0.0Mbps | 综合81.39
+# CGTN 阿语 | 质量82.8 (1080P) | 1.257MB/s | 码率0.0Mbps | 综合77.37
 #EXTINF:-1 tvg-id="CGTN阿语" tvg-name="CGTN阿语" tvg-logo="https://live.fanmingming.com/tv/CGTN%E9%98%BF%E8%AF%AD.png" group-title="🇨🇳 央视频道",CGTN 阿语
 https://0472.org/hls/cgtna.m3u8
-# 北京卫视 | 质量49.5 (480P) | 0.459MB/s | 码率1.05Mbps | 综合43.33
+# 北京卫视 | 质量49.5 (480P) | 0.543MB/s | 码率1.05Mbps | 综合44.98
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%8C%97%E4%BA%AC%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",北京卫视
 http://120.211.62.180:8000/hls/35/index.m3u8
-# 湖南卫视 | 质量49.5 (480P) | 0.375MB/s | 码率0.98Mbps | 综合41.09
+# 湖南卫视 | 质量49.5 (480P) | 0.528MB/s | 码率0.84Mbps | 综合38.83
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",湖南卫视
-http://110.72.84.47:808/hls/25/index.m3u8
-# 浙江卫视 | 质量49.5 (480P) | 0.395MB/s | 码率0.89Mbps | 综合42.1
+http://221.7.175.154:8445/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+# 浙江卫视 | 质量49.5 (480P) | 0.601MB/s | 码率0.84Mbps | 综合45.74
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",浙江卫视
-http://110.72.84.64:808/hls/34/index.m3u8
-# 江苏卫视 | 质量49.5 (480P) | 0.331MB/s | 码率0.84Mbps | 综合40.85
+http://124.90.45.52:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+# 江苏卫视 | 质量49.5 (480P) | 0.407MB/s | 码率0.84Mbps | 综合42.1
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",江苏卫视
-http://112.99.193.34:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-# 东方卫视 | 质量45.0 (480P) | 0.388MB/s | 码率1.4Mbps | 综合37.37
+http://27.129.145.110:4433/hls/25/index.m3u8
+# 东方卫视 | 质量45.0 (480P) | 0.56MB/s | 码率1.38Mbps | 综合41.57
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",东方卫视
-http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-# 广东卫视 | 质量40.0 (未知) | 3.067MB/s | 码率0.0Mbps | 综合54.0
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
+# 广东卫视 | 质量40.0 (未知) | 8.115MB/s | 码率0.0Mbps | 综合54.0
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",广东卫视
 https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4
-# 深圳卫视 | 质量49.5 (480P) | 0.194MB/s | 码率0.9Mbps | 综合36.83
+# 深圳卫视 | 质量49.5 (480P) | 0.471MB/s | 码率0.84Mbps | 综合41.55
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B7%B1%E5%9C%B3%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",深圳卫视
-http://222.223.41.27:8888/hls/40/index.m3u8
-# 山东卫视 | 质量49.5 (480P) | 0.313MB/s | 码率0.84Mbps | 综合39.37
+http://113.90.154.189:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+# 山东卫视 | 质量49.5 (480P) | 0.42MB/s | 码率0.84Mbps | 综合40.41
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%B1%B1%E4%B8%9C%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",山东卫视
-http://112.99.193.34:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
-# 河南卫视 | 质量49.5 (480P) | 0.342MB/s | 码率0.84Mbps | 综合38.32
+http://218.13.139.26:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+# 河南卫视 | 质量75.0 (720P) | 0.333MB/s | 码率2.13Mbps | 综合56.22
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",河南卫视
-http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-# 四川卫视 | 质量49.5 (480P) | 0.367MB/s | 码率0.84Mbps | 综合38.27
+http://113.96.132.20/tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=3416475d75552d38af114b1472ed0e97&wsTime=1797379588&wsSession=dd38bbdd272c0a95a7abed74-179736518870924&wsIPSercert=f1ed5e80c31ab65580d88c6bbb451005&wsBindIP=2&wsserid=1168295652905245675
+# 四川卫视 | 质量49.5 (480P) | 0.269MB/s | 码率0.84Mbps | 综合39.59
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%9B%9B%E5%B7%9D%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",四川卫视
-http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
-# 东南卫视 | 质量49.5 (480P) | 0.163MB/s | 码率1.01Mbps | 综合38.33
+http://27.129.145.110:4433/hls/35/index.m3u8
+# 东南卫视 | 质量49.5 (480P) | 0.38MB/s | 码率0.97Mbps | 综合41.67
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%9C%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",东南卫视
-http://111.61.236.247:9081/hls/42/index.m3u8
-# 云南卫视 | 质量55.0 (480P) | 0.26MB/s | 码率1.05Mbps | 综合41.06
+http://61.138.99.166:10080/hls/88/index.m3u8
+# 云南卫视 | 质量67.5 (720P) | 0.702MB/s | 码率1.75Mbps | 综合55.08
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://live.fanmingming.com/tv/%E4%BA%91%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",云南卫视
-http://111.61.236.247:9081/hls/32/index.m3u8
-# 云南娱乐 | 质量55.0 (480P) | 0.543MB/s | 码率1.34Mbps | 综合41.13
+https://hwapi.yntv.net/ew265l/z1z6s5.m3u8
+# 云南娱乐 | 质量55.0 (480P) | 0.624MB/s | 码率1.29Mbps | 综合44.22
 #EXTINF:-1 tvg-id="云南娱乐" tvg-name="云南娱乐" tvg-logo="https://live.fanmingming.com/tv/%E4%BA%91%E5%8D%97%E5%A8%B1%E4%B9%90.png" group-title="📺 卫视频道",云南娱乐
 https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
-# 云南都市 | 质量49.5 (480P) | 0.576MB/s | 码率1.02Mbps | 综合38.28
+# 云南都市 | 质量55.0 (480P) | 0.63MB/s | 码率1.36Mbps | 综合44.24
 #EXTINF:-1 tvg-id="云南都市" tvg-name="云南都市" tvg-logo="https://live.fanmingming.com/tv/%E4%BA%91%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="📺 卫视频道",云南都市
 https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
-# 人间卫视 | 质量67.5 (720P) | 0.214MB/s | 码率0.0Mbps | 综合47.37
+# 人间卫视 | 质量67.5 (720P) | 0.281MB/s | 码率0.0Mbps | 综合48.51
 #EXTINF:-1 tvg-id="人间卫视" tvg-name="人间卫视" tvg-logo="https://live.fanmingming.com/tv/%E4%BA%BA%E9%97%B4%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",人间卫视
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-# 兵团卫视 | 质量49.5 (480P) | 0.306MB/s | 码率0.84Mbps | 综合39.64
+# 兵团卫视 | 质量55.0 (480P) | 0.484MB/s | 码率1.05Mbps | 综合47.43
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",兵团卫视
-http://120.238.84.45:9901/tsfile/live/1080_1.m3u8?key=txiptv&playlive=1&authid=0
-# 内蒙古卫视 | 质量49.5 (480P) | 0.256MB/s | 码率0.84Mbps | 综合39.8
+http://61.138.99.166:10080/hls/89/index.m3u8
+# 内蒙古卫视 | 质量55.0 (480P) | 0.379MB/s | 码率0.84Mbps | 综合45.43
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",内蒙古卫视
-http://59.39.89.130:60901/tsfile/live/0125_21.m3u8?key=txiptv&playlive=1&authid=0
-# 农林卫视 | 质量22.5 (SD) | 0.403MB/s | 码率0.65Mbps | 综合23.94
+http://218.13.170.98:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0
+# 农林卫视 | 质量22.5 (SD) | 0.534MB/s | 码率0.65Mbps | 综合29.43
 #EXTINF:-1 tvg-id="农林卫视" tvg-name="农林卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",农林卫视
-http://110.72.84.64:808/hls/18/index.m3u8
-# 北京新闻 | 质量40.0 (未知) | 15.918MB/s | 码率0.0Mbps | 综合58.48
-#EXTINF:-1 tvg-id="北京新闻" tvg-name="北京新闻" tvg-logo="https://live.fanmingming.com/tv/%E5%8C%97%E4%BA%AC%E6%96%B0%E9%97%BB.png" group-title="📺 卫视频道",北京新闻
-https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8
-# 厦门卫视 | 质量22.5 (SD) | 0.174MB/s | 码率0.42Mbps | 综合14.29
+http://110.72.84.47:808/hls/18/index.m3u8
+# 南方卫视 | 质量22.5 (SD) | 0.175MB/s | 码率0.43Mbps | 综合18.43
+#EXTINF:-1 tvg-id="南方卫视" tvg-name="南方卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%97%E6%96%B9%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",南方卫视
+http://116.77.33.98:44330/tsfile/live/1007_1.m3u8?key=txiptv&playlive=0&authid=0
+# 厦门卫视 | 质量22.5 (SD) | 0.312MB/s | 码率0.42Mbps | 综合21.57
 #EXTINF:-1 tvg-id="厦门卫视" tvg-name="厦门卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%8E%A6%E9%97%A8%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",厦门卫视
 http://120.40.39.246:352/newlive/live/hls/28/live.m3u8
-# 吉林卫视 | 质量49.5 (480P) | 0.38MB/s | 码率0.84Mbps | 综合41.82
+# 吉林卫视 | 质量49.5 (480P) | 0.526MB/s | 码率0.84Mbps | 综合44.66
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",吉林卫视
 http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
-# 四川科教 | 质量45.0 (480P) | 0.205MB/s | 码率0.84Mbps | 综合36.19
-#EXTINF:-1 tvg-id="四川科教" tvg-name="四川科教" tvg-logo="https://live.fanmingming.com/tv/%E5%9B%9B%E5%B7%9D%E7%A7%91%E6%95%99.png" group-title="📺 卫视频道",四川科教
-http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8
-# 大湾区卫视 | 质量40.0 (未知) | 2.568MB/s | 码率0.0Mbps | 综合54.0
+# 大湾区卫视 | 质量40.0 (未知) | 6.488MB/s | 码率0.0Mbps | 综合54.0
 #EXTINF:-1 tvg-id="大湾区卫视" tvg-name="大湾区卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%A4%A7%E6%B9%BE%E5%8C%BA%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",大湾区卫视
 http://167.88.62.43:64011/0.ts
-# 天津卫视 | 质量49.5 (480P) | 0.399MB/s | 码率0.97Mbps | 综合39.04
+# 天津卫视 | 质量49.5 (480P) | 0.391MB/s | 码率0.84Mbps | 综合41.95
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%A4%A9%E6%B4%A5%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",天津卫视
-http://110.72.84.64:808/hls/20/index.m3u8
-# 宁夏卫视 | 质量49.5 (480P) | 0.407MB/s | 码率0.91Mbps | 综合41.87
+http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+# 宁夏卫视 | 质量49.5 (480P) | 0.533MB/s | 码率1.01Mbps | 综合44.52
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%AE%81%E5%A4%8F%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",宁夏卫视
-http://110.72.84.64:808/hls/50/index.m3u8
-# 安多卫视 | 质量40.0 (未知) | 0.615MB/s | 码率0.0Mbps | 综合36.06
+http://61.138.99.166:10080/hls/93/index.m3u8
+# 安多卫视 | 质量40.0 (未知) | 1.008MB/s | 码率0.0Mbps | 综合42.49
 #EXTINF:-1 tvg-id="安多卫视" tvg-name="安多卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%AE%89%E5%A4%9A%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",安多卫视
 http://play.kankanlive.com/live/1711956137852982.m3u8
-# 安徽卫视 | 质量49.5 (480P) | 0.312MB/s | 码率1.05Mbps | 综合40.28
+# 安徽卫视 | 质量49.5 (480P) | 0.602MB/s | 码率0.84Mbps | 综合45.98
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%AE%89%E5%BE%BD%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",安徽卫视
-http://222.89.19.16:808/hls/90/index.m3u8
-# 山东教育卫视 | 质量49.5 (480P) | 0.35MB/s | 码率1.05Mbps | 综合37.61
+http://124.90.45.52:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+# 山东教育卫视 | 质量49.5 (480P) | 0.532MB/s | 码率1.05Mbps | 综合44.92
 #EXTINF:-1 tvg-id="山东教育卫视" tvg-name="山东教育卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%B1%B1%E4%B8%9C%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",山东教育卫视
 http://110.72.84.64:808/hls/36/index.m3u8
-# 山西卫视 | 质量49.5 (480P) | 0.384MB/s | 码率0.84Mbps | 综合41.47
+# 山西卫视 | 质量49.5 (480P) | 0.538MB/s | 码率0.97Mbps | 综合44.48
 #EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%B1%B1%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",山西卫视
-http://153.0.171.163:9901/tsfile/live/1043_1.m3u8?key=txiptv&playlive=1&authid=0
-# 广西卫视 | 质量82.8 (1080P) | 21.369MB/s | 码率0.0Mbps | 综合87.95
+http://110.72.84.64:808/hls/42/index.m3u8
+# 广西卫视 | 质量82.8 (1080P) | 9.033MB/s | 码率0.0Mbps | 综合87.23
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",广西卫视
 https://hlscdn.liangtv.cn/live/0c4ef3a44b934cacb8b47121dfada66c/d7e04258157b480dae53883cc6f8123b.m3u8
-# 康巴卫视 | 质量49.5 (480P) | 0.375MB/s | 码率0.85Mbps | 综合41.57
+# 康巴卫视 | 质量49.5 (480P) | 0.426MB/s | 码率0.86Mbps | 综合41.57
 #EXTINF:-1 tvg-id="康巴卫视" tvg-name="康巴卫视" tvg-logo="https://live.fanmingming.com/tv/%E5%BA%B7%E5%B7%B4%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",康巴卫视
 http://110.185.237.164:8888/hls/30/index.m3u8
-# 新疆卫视 | 质量22.5 (SD) | 0.262MB/s | 码率0.56Mbps | 综合16.33
+# 教育卫视1 | 质量22.5 (SD) | 0.528MB/s | 码率0.56Mbps | 综合22.51
+#EXTINF:-1 tvg-id="教育卫视1" tvg-name="教育卫视1" tvg-logo="https://live.fanmingming.com/tv/%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%861.png" group-title="📺 卫视频道",教育卫视1
+http://113.9.185.28:9003/hls/55/index.m3u8
+# 教育卫视4 | 质量22.5 (SD) | 0.511MB/s | 码率0.28Mbps | 综合22.3
+#EXTINF:-1 tvg-id="教育卫视4" tvg-name="教育卫视4" tvg-logo="https://live.fanmingming.com/tv/%E6%95%99%E8%82%B2%E5%8D%AB%E8%A7%864.png" group-title="📺 卫视频道",教育卫视4
+http://113.9.185.28:9003/hls/56/index.m3u8
+# 新疆卫视 | 质量40.0 (未知) | 0.773MB/s | 码率0.0Mbps | 综合43.73
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%96%B0%E7%96%86%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",新疆卫视
-http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
-# 江西卫视 | 质量49.5 (480P) | 0.341MB/s | 码率1.05Mbps | 综合41.14
+http://8.138.7.223/so/tool/live/20261205082241_00021.m3u8
+# 江西卫视 | 质量49.5 (480P) | 0.244MB/s | 码率0.84Mbps | 综合39.61
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",江西卫视
-http://222.89.19.39:808/hls/43/index.m3u8
-# 河北卫视 | 质量55.0 (480P) | 0.522MB/s | 码率1.05Mbps | 综合43.95
+http://36.136.38.87:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+# 河北卫视 | 质量55.0 (480P) | 1.301MB/s | 码率0.96Mbps | 综合58.23
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B2%B3%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",河北卫视
-http://event.pull.hebtv.com/jishi/weishi_tingyun.m3u8
-# 河南梨园 | 质量22.5 (SD) | 0.396MB/s | 码率0.23Mbps | 综合25.51
-#EXTINF:-1 tvg-id="河南梨园" tvg-name="河南梨园" tvg-logo="https://live.fanmingming.com/tv/%E6%B2%B3%E5%8D%97%E6%A2%A8%E5%9B%AD.png" group-title="📺 卫视频道",河南梨园
-http://42.227.88.17:9003/hls/25/index.m3u8
-# 浙江留学 | 质量25.0 (SD) | 0.323MB/s | 码率0.22Mbps | 综合21.13
-#EXTINF:-1 tvg-id="浙江留学" tvg-name="浙江留学" tvg-logo="https://live.fanmingming.com/tv/%E6%B5%99%E6%B1%9F%E7%95%99%E5%AD%A6.png" group-title="📺 卫视频道",浙江留学
-http://ali-vl.cztv.com/channels/lantian/channel009/360p.m3u8
-# 浙江遂昌 | 质量22.5 (SD) | 0.586MB/s | 码率0.52Mbps | 综合29.91
+https://tv.pull.hebtv.com/jishi/weishipindao.m3u8?t=1854721069&k=ca557faf4d869ca5959ee951a3da2817
+# 浙江遂昌 | 质量22.5 (SD) | 0.155MB/s | 码率0.17Mbps | 综合22.25
 #EXTINF:-1 tvg-id="浙江遂昌" tvg-name="浙江遂昌" tvg-logo="https://live.fanmingming.com/tv/%E6%B5%99%E6%B1%9F%E9%81%82%E6%98%8C.png" group-title="📺 卫视频道",浙江遂昌
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8
-# 海南卫视 | 质量49.5 (480P) | 0.384MB/s | 码率1.01Mbps | 综合41.56
+# 海南卫视 | 质量49.5 (480P) | 0.521MB/s | 码率0.96Mbps | 综合44.63
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",海南卫视
 http://112.92.129.96:9898/hls/63/index.m3u8
-# 湖北卫视 | 质量45.0 (480P) | 0.27MB/s | 码率0.84Mbps | 综合30.7
+# 湖北卫视 | 质量22.5 (SD) | 0.414MB/s | 码率0.45Mbps | 综合26.05
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",湖北卫视
-http://123.149.237.211:9003/hls/39/index.m3u8
-# 湖南国际 | 质量25.0 (SD) | 4.485MB/s | 码率0.71Mbps | 综合50.61
+http://222.223.41.27:8888/hls/41/index.m3u8
+# 湖南国际 | 质量25.0 (SD) | 2.754MB/s | 码率0.7Mbps | 综合52.07
 #EXTINF:-1 tvg-id="湖南国际" tvg-name="湖南国际" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E5%9B%BD%E9%99%85.png" group-title="📺 卫视频道",湖南国际
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzM5NjU1JnV1aWQ9NjJkZTVkMjc1NDI2NGE2NWFkNjQ3NzIwOTNiNjUzMmYmcz1kN2M5OGY0NDM1NzYxN2E3OTI1YmM0ZTZhZDQ0ZjA4OSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
-# 湖南娱乐 | 质量25.0 (SD) | 2.116MB/s | 码率0.7Mbps | 综合52.93
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzgyODU1JnV1aWQ9MDA2YzU5MGUyODA5NDc4Y2IyMmQ5MDVlYjE0YzA3MjMmcz04ZWZmODJiMDUxNWIwYWVmNWFlZDg0ZTQzZDU2OWM4YSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGJMPP360.m3u8
+# 湖南娱乐 | 质量25.0 (SD) | 4.325MB/s | 码率0.7Mbps | 综合52.94
 #EXTINF:-1 tvg-id="湖南娱乐" tvg-name="湖南娱乐" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E5%A8%B1%E4%B9%90.png" group-title="📺 卫视频道",湖南娱乐
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzM5NjIyJnV1aWQ9NmI4NGM5MTczOGI4NDcyYThkODVhN2E3M2Y2MTM4Mjgmcz1jZDBiZGVhMjQwY2Y0Zjc0ZDViMmFhZDFjZjVkOTg4ZCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8
-# 湖南爱晚 | 质量25.0 (SD) | 0.751MB/s | 码率0.6Mbps | 综合32.5
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzkzNjIxJnV1aWQ9OGM1YTkyNTcxN2Q4NGQ3Njk1MDEwZDUxNDRhZjMwNGEmcz04OTg1M2UxN2UxM2I2OTBmMGY5YjEyMDUyODNjMWMyYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNYLMPP360.m3u8
+# 湖南爱晚 | 质量25.0 (SD) | 3.919MB/s | 码率0.6Mbps | 综合52.6
 #EXTINF:-1 tvg-id="湖南爱晚" tvg-name="湖南爱晚" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E7%88%B1%E6%99%9A.png" group-title="📺 卫视频道",湖南爱晚
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzM5NjAzJnV1aWQ9OTNjMGEyN2U3OTg3NDU3ZTk2MDJjMDNjOWM3NmMyOTgmcz0yYWY5YzM3ZGIxZGQ2OTBkOTE0OTgzMzdhMWI0NTQ1NCZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
-# 湖南电视剧 | 质量25.0 (SD) | 1.397MB/s | 码率0.7Mbps | 综合37.01
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzkzNjA0JnV1aWQ9N2YyMmIzNjE1NzU4NGI4OTg4M2FjNDc2MjE3NWYxZjEmcz0yYjQ5YTVjMmZiOTM1ZmRlN2VjMWJkODAyMTU4NTE1OSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNGGMPP360.m3u8
+# 湖南电视剧 | 质量25.0 (SD) | 1.583MB/s | 码率0.7Mbps | 综合44.38
 #EXTINF:-1 tvg-id="湖南电视剧" tvg-name="湖南电视剧" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="📺 卫视频道",湖南电视剧
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzMzOTY2MyZ1dWlkPTNjYmUyNzBhMzA0MTQ3MDVhNDk4YjA4NzNhMDI4ZTlmJnM9ZmY3MTFlMjQ4N2I0MzI5NTVlYzNjZjU1NjdhMjU0NjcmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
-# 湖南经视 | 质量25.0 (SD) | 1.962MB/s | 码率0.7Mbps | 综合49.64
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9mZiZjZG5leF9pZD1hbF9waG9uZTMmZXM9MTc5NzM5MzY2MiZ1dWlkPTc5OTk2M2Y1MzE1MTQ3MTM4YmYzMjc2NWQ1MWRhOWMxJnM9MjlmOWVmMDg3ZDBhYjE4ODUzYzRhZTlkNTQ2ODNmODImdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSJMPP360.m3u8
+# 湖南经视 | 质量25.0 (SD) | 1.154MB/s | 码率0.69Mbps | 综合37.81
 #EXTINF:-1 tvg-id="湖南经视" tvg-name="湖南经视" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E7%BB%8F%E8%A7%86.png" group-title="📺 卫视频道",湖南经视
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzM5NjMxJnV1aWQ9ZTEzMzNjM2VjZmRiNGZhOTkzOWYyNzJkNWQ4ODc2MjYmcz1hYmRmZDMxYmRkMTVmNDY4Y2IzNDZjMjAxNDNhMGYyYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNJSMPP360.m3u8
-# 湖南都市 | 质量25.0 (SD) | 1.255MB/s | 码率0.71Mbps | 综合39.36
+http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzM4MjgzMSZ1dWlkPTQ4MzY3OWYzOWM1NjQ1NWY5OWViNThiYzgyZmUwNmY4JnM9MzhlNWEzYmFhOGMwMDFlYjljZjI0Yjg1M2MwNmZhM2QmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNJSMPP360.m3u8
+# 湖南都市 | 质量25.0 (SD) | 2.858MB/s | 码率0.71Mbps | 综合52.64
 #EXTINF:-1 tvg-id="湖南都市" tvg-name="湖南都市" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%8D%97%E9%83%BD%E5%B8%82.png" group-title="📺 卫视频道",湖南都市
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzMzOTYxNCZ1dWlkPWVhZGIyYzAyZmZiNTRkY2I4MDgxM2MwOGJhNDU5YWU5JnM9YWY3M2NkOTFlZTNlOTE3YjRjM2VjNWY5ZTA3MmQ1YzAmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/HNDSMPP360.m3u8
-# 甘肃卫视 | 质量55.0 (480P) | 0.743MB/s | 码率1.18Mbps | 综合45.14
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzkzNjEyJnV1aWQ9NmJmZTk1MzM3N2M4NGQwNDg3MmJkNTUxY2UzMjNiMWEmcz1lOGFiMTQzYTJiYmZmZmFlMjZlNDdlODYxYTI1MzNmYiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/HNDSMPP360.m3u8
+# 甘肃卫视 | 质量55.0 (480P) | 0.683MB/s | 码率1.41Mbps | 综合45.38
 #EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://live.fanmingming.com/tv/%E7%94%98%E8%82%83%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",甘肃卫视
 https://live.gstv.com.cn/live/oxfhvoy.m3u8
-# 看东方 | 质量45.0 (480P) | 0.386MB/s | 码率1.38Mbps | 综合37.68
+# 看东方 | 质量45.0 (480P) | 0.404MB/s | 码率1.39Mbps | 综合36.87
 #EXTINF:-1 tvg-id="看东方" tvg-name="看东方" tvg-logo="https://live.fanmingming.com/tv/%E7%9C%8B%E4%B8%9C%E6%96%B9.png" group-title="📺 卫视频道",看东方
 http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-# 西藏卫视 | 质量49.5 (480P) | 0.4MB/s | 码率0.84Mbps | 综合42.58
+# 西藏卫视 | 质量49.5 (480P) | 0.529MB/s | 码率0.84Mbps | 综合43.54
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://live.fanmingming.com/tv/%E8%A5%BF%E8%97%8F%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",西藏卫视
-http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0
-# 贵州卫视 | 质量49.5 (480P) | 0.35MB/s | 码率0.84Mbps | 综合40.0
+http://221.7.175.154:8445/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+# 贵州卫视 | 质量49.5 (480P) | 0.432MB/s | 码率0.84Mbps | 综合42.04
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://live.fanmingming.com/tv/%E8%B4%B5%E5%B7%9E%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",贵州卫视
 http://218.104.239.114:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
-# 辽宁卫视 | 质量49.5 (480P) | 0.396MB/s | 码率0.84Mbps | 综合42.21
+# 辽宁卫视 | 质量49.5 (480P) | 0.449MB/s | 码率0.84Mbps | 综合43.59
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://live.fanmingming.com/tv/%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",辽宁卫视
-http://36.136.38.87:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
-# 辽宁都市 | 质量22.5 (SD) | 0.753MB/s | 码率0.05Mbps | 综合31.26
+http://218.104.239.114:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
+# 辽宁都市 | 质量22.5 (SD) | 0.778MB/s | 码率0.08Mbps | 综合31.65
 #EXTINF:-1 tvg-id="辽宁都市" tvg-name="辽宁都市" tvg-logo="https://live.fanmingming.com/tv/%E8%BE%BD%E5%AE%81%E9%83%BD%E5%B8%82.png" group-title="📺 卫视频道",辽宁都市
 https://ls.qingting.fm/live/1099/64k.m3u8
-# 重庆卫视 | 质量49.5 (480P) | 0.394MB/s | 码率0.84Mbps | 综合40.79
+# 重庆卫视 | 质量49.5 (480P) | 0.534MB/s | 码率0.84Mbps | 综合44.86
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://live.fanmingming.com/tv/%E9%87%8D%E5%BA%86%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",重庆卫视
-http://119.39.9.8:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-# 陕西卫视 | 质量49.5 (480P) | 0.183MB/s | 码率0.84Mbps | 综合38.77
+http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+# 陕西卫视 | 质量49.5 (480P) | 0.402MB/s | 码率0.84Mbps | 综合41.59
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://live.fanmingming.com/tv/%E9%99%95%E8%A5%BF%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",陕西卫视
 http://36.136.38.87:9901/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
-# 青海卫视 | 质量49.5 (480P) | 0.391MB/s | 码率0.88Mbps | 综合41.77
+# 青海卫视 | 质量55.0 (480P) | 0.31MB/s | 码率0.84Mbps | 综合43.19
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://live.fanmingming.com/tv/%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",青海卫视
-http://112.92.129.96:9898/hls/67/index.m3u8
-# 黑龙江卫视 | 质量49.5 (480P) | 0.308MB/s | 码率0.84Mbps | 综合36.18
+http://120.198.86.186:9901/tsfile/live/1086_1.m3u8?key=txiptv&playlive=1&authid=0
+# 黑龙江卫视 | 质量22.5 (SD) | 0.338MB/s | 码率0.42Mbps | 综合23.17
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://live.fanmingming.com/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%8D%AB%E8%A7%86.png" group-title="📺 卫视频道",黑龙江卫视
-http://112.99.193.34:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-# CHC动作电影 | 质量49.5 (480P) | 0.358MB/s | 码率0.84Mbps | 综合41.4
+http://120.40.39.246:352/newlive/live/hls/38/live.m3u8
+# CHC动作电影 | 质量49.5 (480P) | 0.439MB/s | 码率0.84Mbps | 综合43.05
 #EXTINF:-1 tvg-id="CHC动作电影" tvg-name="CHC动作电影" tvg-logo="https://live.fanmingming.com/tv/CHC%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1.png" group-title="🎬 影视频道",CHC动作电影
 http://120.238.94.82:9901/tsfile/live/1052_1.m3u8
-# 3ABN Kids | 质量67.5 (720P) | 7.31MB/s | 码率0.0Mbps | 综合79.83
+# 3ABN Kids | 质量67.5 (720P) | 3.054MB/s | 码率0.0Mbps | 综合79.42
 #EXTINF:-1 tvg-id="3ABNKids" tvg-name="3ABNKids" tvg-logo="https://live.fanmingming.com/tv/3ABNKids.png" group-title="🧸 儿童动画",3ABN Kids
 https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
-# 4Kids TV | 质量82.8 (1080P) | 1.01MB/s | 码率0.0Mbps | 综合73.06
+# 4Kids TV | 质量82.8 (1080P) | 0.798MB/s | 码率0.0Mbps | 综合69.38
 #EXTINF:-1 tvg-id="4KidsTV" tvg-name="4KidsTV" tvg-logo="https://live.fanmingming.com/tv/4KidsTV.png" group-title="🧸 儿童动画",4Kids TV
 http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8
-# 13 Kids | 质量82.8 (1080P) | 2.359MB/s | 码率0.0Mbps | 综合87.85
+# 13 Kids | 质量82.8 (1080P) | 1.63MB/s | 码率0.0Mbps | 综合81.28
 #EXTINF:-1 tvg-id="13Kids" tvg-name="13Kids" tvg-logo="https://live.fanmingming.com/tv/13Kids.png" group-title="🧸 儿童动画",13 Kids
 https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
-# A+ Kids | 质量82.8 (1080P) | 0.779MB/s | 码率0.0Mbps | 综合64.9
+# A+ Kids | 质量82.8 (1080P) | 0.599MB/s | 码率0.0Mbps | 综合61.22
 #EXTINF:-1 tvg-id="A+Kids" tvg-name="A+Kids" tvg-logo="https://live.fanmingming.com/tv/A%2BKids.png" group-title="🧸 儿童动画",A+ Kids
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8
-# Akili Kids! | 质量67.5 (720P) | 1.266MB/s | 码率0.0Mbps | 综合67.29
+# Akili Kids! | 质量67.5 (720P) | 0.945MB/s | 码率0.0Mbps | 综合61.89
 #EXTINF:-1 tvg-id="AkiliKids!" tvg-name="AkiliKids!" tvg-logo="https://live.fanmingming.com/tv/AkiliKids%21.png" group-title="🧸 儿童动画",Akili Kids!
 https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
-# BeJoy.kids | 质量82.8 (1080P) | 1.245MB/s | 码率0.0Mbps | 综合76.1
+# BeJoy.kids | 质量82.8 (1080P) | 0.965MB/s | 码率0.0Mbps | 综合70.85
 #EXTINF:-1 tvg-id="BeJoy.kids" tvg-name="BeJoy.kids" tvg-logo="https://live.fanmingming.com/tv/BeJoy.kids.png" group-title="🧸 儿童动画",BeJoy.kids
 https://stream.paroledivita.org/bejoy.m3u8
-# Boomerang | 质量82.8 (1080P) | 1.598MB/s | 码率0.0Mbps | 综合82.97
+# Boomerang | 质量82.8 (1080P) | 2.519MB/s | 码率0.0Mbps | 综合89.54
 #EXTINF:-1 tvg-id="Boomerang" tvg-name="Boomerang" tvg-logo="https://live.fanmingming.com/tv/Boomerang.png" group-title="🧸 儿童动画",Boomerang
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
-# Botflix Kids | 质量82.8 (1080P) | 0.743MB/s | 码率0.0Mbps | 综合67.69
+# Botflix Kids | 质量82.8 (1080P) | 0.755MB/s | 码率0.0Mbps | 综合67.16
 #EXTINF:-1 tvg-id="BotflixKids" tvg-name="BotflixKids" tvg-logo="https://live.fanmingming.com/tv/BotflixKids.png" group-title="🧸 儿童动画",Botflix Kids
 https://hls.botflix.tv/kids/index.m3u8
-# Cartoon Network | 质量40.0 (未知) | 0.966MB/s | 码率0.0Mbps | 综合46.73
+# Cartoon Network | 质量40.0 (未知) | 0.562MB/s | 码率0.0Mbps | 综合40.05
 #EXTINF:-1 tvg-id="CartoonNetwork" tvg-name="CartoonNetwork" tvg-logo="https://live.fanmingming.com/tv/CartoonNetwork.png" group-title="🧸 儿童动画",Cartoon Network
 http://176.65.153.40:6002/play/a013/index.m3u8
 # Cartoon Network Asia Vietnam | 质量40.0 (未知) | 0.276MB/s | 码率0.0Mbps | 综合26.04
 #EXTINF:-1 tvg-id="CartoonNetworkAsiaVietnam" tvg-name="CartoonNetworkAsiaVietnam" tvg-logo="https://live.fanmingming.com/tv/CartoonNetworkAsiaVietnam.png" group-title="🧸 儿童动画",Cartoon Network Asia Vietnam
 http://antm.dynu.net:14285/rtp/232.84.1.16:8070
-# Cartoon Network CEE Bulgary | 质量40.0 (未知) | 0.218MB/s | 码率0.0Mbps | 综合25.11
-#EXTINF:-1 tvg-id="CartoonNetworkCEEBulgary" tvg-name="CartoonNetworkCEEBulgary" tvg-logo="https://live.fanmingming.com/tv/CartoonNetworkCEEBulgary.png" group-title="🧸 儿童动画",Cartoon Network CEE Bulgary
-http://213.91.179.28:8000/play/a08g
-# Cartoon Network CEE Ukraine | 质量49.5 (480P) | 0.604MB/s | 码率0.0Mbps | 综合46.05
+# Cartoon Network CEE Czech Republic | 质量45.0 (480P) | 0.797MB/s | 码率0.88Mbps | 综合46.81
+#EXTINF:-1 tvg-id="CartoonNetworkCEECzechRepublic" tvg-name="CartoonNetworkCEECzechRepublic" tvg-logo="https://live.fanmingming.com/tv/CartoonNetworkCEECzechRepublic.png" group-title="🧸 儿童动画",Cartoon Network CEE Czech Republic
+http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+# Cartoon Network CEE Ukraine | 质量49.5 (480P) | 0.502MB/s | 码率0.0Mbps | 综合44.3
 #EXTINF:-1 tvg-id="CartoonNetworkCEEUkraine" tvg-name="CartoonNetworkCEEUkraine" tvg-logo="https://live.fanmingming.com/tv/CartoonNetworkCEEUkraine.png" group-title="🧸 儿童动画",Cartoon Network CEE Ukraine
 http://45.132.87.69:8080/cartoon_network/index.m3u8
-# Cartoon Network Latin America Brazil | 质量67.5 (720P) | 0.892MB/s | 码率0.0Mbps | 综合60.02
+# Cartoon Network Latin America Brazil | 质量67.5 (720P) | 0.79MB/s | 码率0.0Mbps | 综合57.49
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmericaBrazil" tvg-name="CartoonNetworkLatinAmericaBrazil" tvg-logo="https://live.fanmingming.com/tv/CartoonNetworkLatinAmericaBrazil.png" group-title="🧸 儿童动画",Cartoon Network Latin America Brazil
 https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
-# Cartoon Network Latin America South Atlantic | 质量40.0 (未知) | 0.73MB/s | 码率0.0Mbps | 综合42.65
+# Cartoon Network Latin America South Atlantic | 质量40.0 (未知) | 0.624MB/s | 码率0.0Mbps | 综合40.8
 #EXTINF:-1 tvg-id="CartoonNetworkLatinAmericaSouthAtlantic" tvg-name="CartoonNetworkLatinAmericaSouthAtlantic" tvg-logo="https://live.fanmingming.com/tv/CartoonNetworkLatinAmericaSouthAtlantic.png" group-title="🧸 儿童动画",Cartoon Network Latin America South Atlantic
 http://158.172.217.18:8000/play/a03a/index.m3u8
-# Cartoon Network MENA | 质量67.5 (720P) | 1.05MB/s | 码率0.0Mbps | 综合64.56
+# Cartoon Network MENA | 质量67.5 (720P) | 0.841MB/s | 码率0.0Mbps | 综合60.93
 #EXTINF:-1 tvg-id="CartoonNetworkMENA" tvg-name="CartoonNetworkMENA" tvg-logo="https://live.fanmingming.com/tv/CartoonNetworkMENA.png" group-title="🧸 儿童动画",Cartoon Network MENA
 http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
-# Cartoon Network West | 质量67.5 (720P) | 0.308MB/s | 码率0.0Mbps | 综合52.35
+# Cartoon Network West | 质量67.5 (720P) | 0.428MB/s | 码率0.0Mbps | 综合54.16
 #EXTINF:-1 tvg-id="CartoonNetworkWest" tvg-name="CartoonNetworkWest" tvg-logo="https://live.fanmingming.com/tv/CartoonNetworkWest.png" group-title="🧸 儿童动画",Cartoon Network West
 http://212.5.144.156:8080/cartoon/index.m3u8
-# Cartoonito CEE Bulgary | 质量40.0 (未知) | 0.214MB/s | 码率0.0Mbps | 综合25.05
-#EXTINF:-1 tvg-id="CartoonitoCEEBulgary" tvg-name="CartoonitoCEEBulgary" tvg-logo="https://live.fanmingming.com/tv/CartoonitoCEEBulgary.png" group-title="🧸 儿童动画",Cartoonito CEE Bulgary
-http://213.91.179.28:8000/play/a0c7
-# Cartoonito CEE Czechia | 质量45.0 (480P) | 0.998MB/s | 码率0.81Mbps | 综合50.19
+# Cartoonito CEE Czechia | 质量45.0 (480P) | 0.788MB/s | 码率0.87Mbps | 综合46.67
 #EXTINF:-1 tvg-id="CartoonitoCEECzechia" tvg-name="CartoonitoCEECzechia" tvg-logo="https://live.fanmingming.com/tv/CartoonitoCEECzechia.png" group-title="🧸 儿童动画",Cartoonito CEE Czechia
 http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
-# Cartoonito Latin America Brazil | 质量67.5 (720P) | 0.866MB/s | 码率0.0Mbps | 综合60.55
+# Cartoonito Latin America Brazil | 质量67.5 (720P) | 0.788MB/s | 码率0.0Mbps | 综合58.51
 #EXTINF:-1 tvg-id="CartoonitoLatinAmericaBrazil" tvg-name="CartoonitoLatinAmericaBrazil" tvg-logo="https://live.fanmingming.com/tv/CartoonitoLatinAmericaBrazil.png" group-title="🧸 儿童动画",Cartoonito Latin America Brazil
 https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
-# Cartoonito MENA | 质量67.5 (720P) | 1.062MB/s | 码率0.0Mbps | 综合64.43
+# Cartoonito MENA | 质量67.5 (720P) | 0.794MB/s | 码率0.0Mbps | 综合59.87
 #EXTINF:-1 tvg-id="CartoonitoMENA" tvg-name="CartoonitoMENA" tvg-logo="https://live.fanmingming.com/tv/CartoonitoMENA.png" group-title="🧸 儿童动画",Cartoonito MENA
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
-# CBeebies Asia Vietnam | 质量40.0 (未知) | 0.393MB/s | 码率0.0Mbps | 综合27.93
+# CBeebies Asia Vietnam | 质量40.0 (未知) | 0.418MB/s | 码率0.0Mbps | 综合28.35
 #EXTINF:-1 tvg-id="CBeebiesAsiaVietnam" tvg-name="CBeebiesAsiaVietnam" tvg-logo="https://live.fanmingming.com/tv/CBeebiesAsiaVietnam.png" group-title="🧸 儿童动画",CBeebies Asia Vietnam
 http://antm.dynu.net:14285/rtp/232.84.3.200:11122
-# CCTV-14 少儿 | 质量49.5 (480P) | 0.302MB/s | 码率0.84Mbps | 综合37.41
+# CCTV-14 少儿 | 质量45.0 (480P) | 0.704MB/s | 码率1.06Mbps | 综合43.16
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="🧸 儿童动画",CCTV-14 少儿
-http://61.143.43.2:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-# Dios Te Ve Kids | 质量67.5 (720P) | 9.537MB/s | 码率0.0Mbps | 综合79.08
+https://event.pull.hebtv.com/jishi/cp2.m3u8
+# Dios Te Ve Kids | 质量82.8 (1080P) | 2.923MB/s | 码率0.0Mbps | 综合89.21
 #EXTINF:-1 tvg-id="DiosTeVeKids" tvg-name="DiosTeVeKids" tvg-logo="https://live.fanmingming.com/tv/DiosTeVeKids.png" group-title="🧸 儿童动画",Dios Te Ve Kids
 https://s.emisoras.tv:8081/diostevekids/index.m3u8
-# Discovery Kids Latin America | 质量40.0 (未知) | 0.42MB/s | 码率0.0Mbps | 综合37.45
+# Discovery Kids Latin America | 质量40.0 (未知) | 0.824MB/s | 码率0.0Mbps | 综合43.92
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmerica" tvg-name="DiscoveryKidsLatinAmerica" tvg-logo="https://live.fanmingming.com/tv/DiscoveryKidsLatinAmerica.png" group-title="🧸 儿童动画",Discovery Kids Latin America
 http://181.224.200.5:2277/play/a00o/index.m3u8
-# Discovery Kids Latin America Brazil | 质量67.5 (720P) | 0.865MB/s | 码率0.0Mbps | 综合56.07
-#EXTINF:-1 tvg-id="DiscoveryKidsLatinAmericaBrazil" tvg-name="DiscoveryKidsLatinAmericaBrazil" tvg-logo="https://live.fanmingming.com/tv/DiscoveryKidsLatinAmericaBrazil.png" group-title="🧸 儿童动画",Discovery Kids Latin America Brazil
-https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
-# Discovery Kids Latin America Chile | 质量40.0 (未知) | 0.466MB/s | 码率0.0Mbps | 综合38.06
+# Discovery Kids Latin America Chile | 质量40.0 (未知) | 0.692MB/s | 码率0.0Mbps | 综合41.71
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmericaChile" tvg-name="DiscoveryKidsLatinAmericaChile" tvg-logo="https://live.fanmingming.com/tv/DiscoveryKidsLatinAmericaChile.png" group-title="🧸 儿童动画",Discovery Kids Latin America Chile
 http://38.224.231.176:8000/play/a01j/index.m3u8
-# Discovery Kids Latin America Colombia | 质量40.0 (未知) | 0.9MB/s | 码率0.0Mbps | 综合45.76
+# Discovery Kids Latin America Colombia | 质量40.0 (未知) | 0.911MB/s | 码率0.0Mbps | 综合45.63
 #EXTINF:-1 tvg-id="DiscoveryKidsLatinAmericaColombia" tvg-name="DiscoveryKidsLatinAmericaColombia" tvg-logo="https://live.fanmingming.com/tv/DiscoveryKidsLatinAmericaColombia.png" group-title="🧸 儿童动画",Discovery Kids Latin America Colombia
 http://38.134.250.110:8000/play/a003/index.m3u8
-# Disney Channel | 质量82.8 (1080P) | 1.091MB/s | 码率0.0Mbps | 综合72.11
+# Disney Channel | 质量82.8 (1080P) | 0.847MB/s | 码率0.0Mbps | 综合68.98
 #EXTINF:-1 tvg-id="DisneyChannel" tvg-name="DisneyChannel" tvg-logo="https://live.fanmingming.com/tv/DisneyChannel.png" group-title="🧸 儿童动画",Disney Channel
 http://185.227.34.179:8080/disney-channel-hd/index.m3u8
-# Disney Channel EMEA | 质量49.5 (480P) | 0.259MB/s | 码率0.0Mbps | 综合38.12
+# Disney Channel EMEA | 质量49.5 (480P) | 0.299MB/s | 码率0.0Mbps | 综合36.06
 #EXTINF:-1 tvg-id="DisneyChannelEMEA" tvg-name="DisneyChannelEMEA" tvg-logo="https://live.fanmingming.com/tv/DisneyChannelEMEA.png" group-title="🧸 儿童动画",Disney Channel EMEA
 http://5.57.74.130/Disney/index.m3u8
-# Disney Channel Latin America Center | 质量40.0 (未知) | 1.166MB/s | 码率0.0Mbps | 综合48.47
+# Disney Channel Latin America | 质量82.8 (1080P) | 2.676MB/s | 码率0.0Mbps | 综合89.07
+#EXTINF:-1 tvg-id="DisneyChannelLatinAmerica" tvg-name="DisneyChannelLatinAmerica" tvg-logo="https://live.fanmingming.com/tv/DisneyChannelLatinAmerica.png" group-title="🧸 儿童动画",Disney Channel Latin America
+http://15.204.246.24:8080/DisneyHD/index.m3u8
+# Disney Channel Latin America Center | 质量40.0 (未知) | 0.977MB/s | 码率0.0Mbps | 综合45.79
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmericaCenter" tvg-name="DisneyChannelLatinAmericaCenter" tvg-logo="https://live.fanmingming.com/tv/DisneyChannelLatinAmericaCenter.png" group-title="🧸 儿童动画",Disney Channel Latin America Center
 http://181.78.8.199:8000/play/a0dn/index.m3u8
-# Disney Channel Latin America Mexico | 质量40.0 (未知) | 1.977MB/s | 码率0.0Mbps | 综合62.42
+# Disney Channel Latin America Mexico | 质量40.0 (未知) | 1.539MB/s | 码率0.0Mbps | 综合56.28
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmericaMexico" tvg-name="DisneyChannelLatinAmericaMexico" tvg-logo="https://live.fanmingming.com/tv/DisneyChannelLatinAmericaMexico.png" group-title="🧸 儿童动画",Disney Channel Latin America Mexico
 http://45.166.93.156:9999/play/a0f3/index.m3u8
-# Disney Channel Latin America North | 质量82.8 (1080P) | 0.179MB/s | 码率0.0Mbps | 综合59.94
+# Disney Channel Latin America North | 质量82.8 (1080P) | 0.562MB/s | 码率0.0Mbps | 综合65.36
 #EXTINF:-1 tvg-id="DisneyChannelLatinAmericaNorth" tvg-name="DisneyChannelLatinAmericaNorth" tvg-logo="https://live.fanmingming.com/tv/DisneyChannelLatinAmericaNorth.png" group-title="🧸 儿童动画",Disney Channel Latin America North
 http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
-# Disney Jr. Latin America | 质量40.0 (未知) | 0.868MB/s | 码率0.0Mbps | 综合45.37
+# Disney Jr. Latin America | 质量40.0 (未知) | 0.569MB/s | 码率0.0Mbps | 综合39.57
 #EXTINF:-1 tvg-id="DisneyJr.LatinAmerica" tvg-name="DisneyJr.LatinAmerica" tvg-logo="https://live.fanmingming.com/tv/DisneyJr.LatinAmerica.png" group-title="🧸 儿童动画",Disney Jr. Latin America
 http://190.14.10.19:16000/play/a02d/index.m3u8
-# Disney Jr. Latin America North | 质量40.0 (未知) | 0.875MB/s | 码率0.0Mbps | 综合45.43
+# Disney Jr. Latin America North | 质量40.0 (未知) | 0.439MB/s | 码率0.0Mbps | 综合36.6
 #EXTINF:-1 tvg-id="DisneyJr.LatinAmericaNorth" tvg-name="DisneyJr.LatinAmericaNorth" tvg-logo="https://live.fanmingming.com/tv/DisneyJr.LatinAmericaNorth.png" group-title="🧸 儿童动画",Disney Jr. Latin America North
 http://181.78.14.26:4000/play/a073/index.m3u8
-# Disney Junior | 质量49.5 (480P) | 0.392MB/s | 码率0.0Mbps | 综合42.09
-#EXTINF:-1 tvg-id="DisneyJunior" tvg-name="DisneyJunior" tvg-logo="https://live.fanmingming.com/tv/DisneyJunior.png" group-title="🧸 儿童动画",Disney Junior
-http://111.88.7.92:8000/play/a00o/index.m3u8
-# Disney XD | 质量49.5 (480P) | 1.072MB/s | 码率0.0Mbps | 综合52.86
+# Disney XD | 质量49.5 (480P) | 0.841MB/s | 码率0.0Mbps | 综合49.74
 #EXTINF:-1 tvg-id="DisneyXD" tvg-name="DisneyXD" tvg-logo="https://live.fanmingming.com/tv/DisneyXD.png" group-title="🧸 儿童动画",Disney XD
 http://185.227.34.179:8080/disney-xd/index.m3u8
-# EBS Kids | 质量31.5 (SD) | 0.709MB/s | 码率0.0Mbps | 综合30.92
+# EBS Kids | 质量31.5 (SD) | 0.861MB/s | 码率0.0Mbps | 综合35.77
 #EXTINF:-1 tvg-id="EBSKids" tvg-name="EBSKids" tvg-logo="https://live.fanmingming.com/tv/EBSKids.png" group-title="🧸 儿童动画",EBS Kids
 https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
-# Epic Kids Digital | 质量82.8 (1080P) | 0.368MB/s | 码率0.0Mbps | 综合59.46
+# Epic Kids Digital | 质量82.8 (1080P) | 0.407MB/s | 码率0.0Mbps | 综合59.54
 #EXTINF:-1 tvg-id="EpicKidsDigital" tvg-name="EpicKidsDigital" tvg-logo="https://live.fanmingming.com/tv/EpicKidsDigital.png" group-title="🧸 儿童动画",Epic Kids Digital
 https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8
-# Extrema Kids TV | 质量82.8 (1080P) | 1.782MB/s | 码率0.0Mbps | 综合84.22
+# Extrema Kids TV | 质量82.8 (1080P) | 0.645MB/s | 码率0.0Mbps | 综合66.28
 #EXTINF:-1 tvg-id="ExtremaKidsTV" tvg-name="ExtremaKidsTV" tvg-logo="https://live.fanmingming.com/tv/ExtremaKidsTV.png" group-title="🧸 儿童动画",Extrema Kids TV
 https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
-# HappyKids | 质量82.8 (1080P) | 20.693MB/s | 码率0.0Mbps | 综合85.25
+# HappyKids | 质量82.8 (1080P) | 14.75MB/s | 码率0.0Mbps | 综合89.28
 #EXTINF:-1 tvg-id="HappyKids" tvg-name="HappyKids" tvg-logo="https://live.fanmingming.com/tv/HappyKids.png" group-title="🧸 儿童动画",HappyKids
 https://dil9xdvretp0f.cloudfront.net/index.m3u8
-# KidsFlix | 质量67.5 (720P) | 22.819MB/s | 码率0.0Mbps | 综合77.99
+# KidsFlix | 质量67.5 (720P) | 6.195MB/s | 码率0.0Mbps | 综合80.13
 #EXTINF:-1 tvg-id="KidsFlix" tvg-name="KidsFlix" tvg-logo="https://live.fanmingming.com/tv/KidsFlix.png" group-title="🧸 儿童动画",KidsFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
-# KiKA | 质量82.8 (1080P) | 2.041MB/s | 码率0.0Mbps | 综合86.5
+# KiKA | 质量82.8 (1080P) | 1.303MB/s | 码率0.0Mbps | 综合75.5
 #EXTINF:-1 tvg-id="KiKA" tvg-name="KiKA" tvg-logo="https://live.fanmingming.com/tv/KiKA.png" group-title="🧸 儿童动画",KiKA
 https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
-# Kuriakos Kids | 质量82.8 (1080P) | 0.964MB/s | 码率0.0Mbps | 综合69.14
+# Kuriakos Kids | 质量82.8 (1080P) | 0.755MB/s | 码率0.0Mbps | 综合66.35
 #EXTINF:-1 tvg-id="KuriakosKids" tvg-name="KuriakosKids" tvg-logo="https://live.fanmingming.com/tv/KuriakosKids.png" group-title="🧸 儿童动画",Kuriakos Kids
 https://w2.manasat.com/kkids/smil:kkids.smil/playlist.m3u8
-# Moonbug Kids | 质量82.8 (1080P) | 23.124MB/s | 码率0.0Mbps | 综合87.5
+# Moonbug Kids | 质量82.8 (1080P) | 10.608MB/s | 码率0.0Mbps | 综合88.75
 #EXTINF:-1 tvg-id="MoonbugKids" tvg-name="MoonbugKids" tvg-logo="https://live.fanmingming.com/tv/MoonbugKids.png" group-title="🧸 儿童动画",Moonbug Kids
 https://moonbug-rokuus.amagi.tv/playlist.m3u8
-# Nick Jr. | 质量67.5 (720P) | 0.807MB/s | 码率0.0Mbps | 综合59.96
+# Nick Jr. | 质量67.5 (720P) | 0.352MB/s | 码率0.0Mbps | 综合48.47
 #EXTINF:-1 tvg-id="NickJr." tvg-name="NickJr." tvg-logo="https://live.fanmingming.com/tv/NickJr..png" group-title="🧸 儿童动画",Nick Jr.
-http://102.129.186.182:81/nick/index.m3u8
-# Nick Jr. Arabia | 质量82.8 (1080P) | 1.063MB/s | 码率0.0Mbps | 综合73.86
+http://212.5.144.156:8080/nickjr/index.m3u8
+# Nick Jr. Arabia | 质量82.8 (1080P) | 0.582MB/s | 码率0.0Mbps | 综合64.42
 #EXTINF:-1 tvg-id="NickJr.Arabia" tvg-name="NickJr.Arabia" tvg-logo="https://live.fanmingming.com/tv/NickJr.Arabia.png" group-title="🧸 儿童动画",Nick Jr. Arabia
 http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8
-# Nick Jr. Latin America | 质量67.5 (720P) | 2.441MB/s | 码率0.0Mbps | 综合71.0
+# Nick Jr. Latin America | 质量67.5 (720P) | 2.176MB/s | 码率0.0Mbps | 综合72.69
 #EXTINF:-1 tvg-id="NickJr.LatinAmerica" tvg-name="NickJr.LatinAmerica" tvg-logo="https://live.fanmingming.com/tv/NickJr.LatinAmerica.png" group-title="🧸 儿童动画",Nick Jr. Latin America
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-# Nickelodeon | 质量67.5 (720P) | 1.115MB/s | 码率0.0Mbps | 综合64.38
+# Nickelodeon | 质量67.5 (720P) | 0.809MB/s | 码率0.0Mbps | 综合59.12
 #EXTINF:-1 tvg-id="Nickelodeon" tvg-name="Nickelodeon" tvg-logo="https://live.fanmingming.com/tv/Nickelodeon.png" group-title="🧸 儿童动画",Nickelodeon
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
-# Nickelodeon Arabia | 质量67.5 (720P) | 1.054MB/s | 码率0.0Mbps | 综合64.89
+# Nickelodeon Arabia | 质量67.5 (720P) | 0.577MB/s | 码率0.0Mbps | 综合54.63
 #EXTINF:-1 tvg-id="NickelodeonArabia" tvg-name="NickelodeonArabia" tvg-logo="https://live.fanmingming.com/tv/NickelodeonArabia.png" group-title="🧸 儿童动画",Nickelodeon Arabia
 http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
-# Nickelodeon Flanders | 质量40.0 (未知) | 0.293MB/s | 码率0.0Mbps | 综合26.31
+# Nickelodeon Flanders | 质量40.0 (未知) | 0.292MB/s | 码率0.0Mbps | 综合26.31
 #EXTINF:-1 tvg-id="NickelodeonFlanders" tvg-name="NickelodeonFlanders" tvg-logo="https://live.fanmingming.com/tv/NickelodeonFlanders.png" group-title="🧸 儿童动画",Nickelodeon Flanders
 http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
-# Nickelodeon Global | 质量49.5 (480P) | 0.799MB/s | 码率0.0Mbps | 综合49.46
+# Nickelodeon Global | 质量49.5 (480P) | 0.575MB/s | 码率0.0Mbps | 综合45.99
 #EXTINF:-1 tvg-id="NickelodeonGlobal" tvg-name="NickelodeonGlobal" tvg-logo="https://live.fanmingming.com/tv/NickelodeonGlobal.png" group-title="🧸 儿童动画",Nickelodeon Global
 http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
-# Nickelodeon Junior | 质量67.5 (720P) | 1.148MB/s | 码率0.0Mbps | 综合65.15
+# Nickelodeon Junior | 质量67.5 (720P) | 0.786MB/s | 码率0.0Mbps | 综合57.33
 #EXTINF:-1 tvg-id="NickelodeonJunior" tvg-name="NickelodeonJunior" tvg-logo="https://live.fanmingming.com/tv/NickelodeonJunior.png" group-title="🧸 儿童动画",Nickelodeon Junior
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
-# PBS Kids | 质量67.5 (720P) | 23.019MB/s | 码率0.0Mbps | 综合79.39
+# PBS Kids | 质量67.5 (720P) | 7.716MB/s | 码率0.0Mbps | 综合78.94
 #EXTINF:-1 tvg-id="PBSKids" tvg-name="PBSKids" tvg-logo="https://live.fanmingming.com/tv/PBSKids.png" group-title="🧸 儿童动画",PBS Kids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-# PBS Kids Alaska | 质量67.5 (720P) | 21.429MB/s | 码率0.0Mbps | 综合79.46
+# PBS Kids Alaska | 质量67.5 (720P) | 9.38MB/s | 码率0.0Mbps | 综合78.77
 #EXTINF:-1 tvg-id="PBSKidsAlaska" tvg-name="PBSKidsAlaska" tvg-logo="https://live.fanmingming.com/tv/PBSKidsAlaska.png" group-title="🧸 儿童动画",PBS Kids Alaska
 https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8
-# PBS Kids Hawaii | 质量67.5 (720P) | 21.087MB/s | 码率0.0Mbps | 综合79.9
+# PBS Kids Hawaii | 质量67.5 (720P) | 5.521MB/s | 码率0.0Mbps | 综合78.3
 #EXTINF:-1 tvg-id="PBSKidsHawaii" tvg-name="PBSKidsHawaii" tvg-logo="https://live.fanmingming.com/tv/PBSKidsHawaii.png" group-title="🧸 儿童动画",PBS Kids Hawaii
 https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
-# PBS Kids Mountain | 质量67.5 (720P) | 21.612MB/s | 码率0.0Mbps | 综合79.65
+# PBS Kids Mountain | 质量67.5 (720P) | 4.655MB/s | 码率0.0Mbps | 综合77.64
 #EXTINF:-1 tvg-id="PBSKidsMountain" tvg-name="PBSKidsMountain" tvg-logo="https://live.fanmingming.com/tv/PBSKidsMountain.png" group-title="🧸 儿童动画",PBS Kids Mountain
 https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8
-# PBS Kids Pacific | 质量67.5 (720P) | 33.152MB/s | 码率0.0Mbps | 综合79.36
+# PBS Kids Pacific | 质量67.5 (720P) | 10.555MB/s | 码率0.0Mbps | 综合77.22
 #EXTINF:-1 tvg-id="PBSKidsPacific" tvg-name="PBSKidsPacific" tvg-logo="https://live.fanmingming.com/tv/PBSKidsPacific.png" group-title="🧸 儿童动画",PBS Kids Pacific
 https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8
-# Sat 7 Kids | 质量82.8 (1080P) | 20.701MB/s | 码率0.0Mbps | 综合87.12
+# Sat 7 Kids | 质量82.8 (1080P) | 0.858MB/s | 码率0.0Mbps | 综合68.36
 #EXTINF:-1 tvg-id="Sat7Kids" tvg-name="Sat7Kids" tvg-logo="https://live.fanmingming.com/tv/Sat7Kids.png" group-title="🧸 儿童动画",Sat 7 Kids
 https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
-# Starz Kids & Family | 质量67.5 (720P) | 1.394MB/s | 码率0.0Mbps | 综合70.52
+# Starz Kids & Family | 质量67.5 (720P) | 2.303MB/s | 码率0.0Mbps | 综合80.42
 #EXTINF:-1 tvg-id="StarzKids&Family" tvg-name="StarzKids&Family" tvg-logo="https://live.fanmingming.com/tv/StarzKids%26Family.png" group-title="🧸 儿童动画",Starz Kids & Family
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
-# Tooncast Brazil | 质量67.5 (720P) | 0.841MB/s | 码率0.0Mbps | 综合60.99
+# Tooncast Brazil | 质量67.5 (720P) | 0.608MB/s | 码率0.0Mbps | 综合57.15
 #EXTINF:-1 tvg-id="TooncastBrazil" tvg-name="TooncastBrazil" tvg-logo="https://live.fanmingming.com/tv/TooncastBrazil.png" group-title="🧸 儿童动画",Tooncast Brazil
 http://170.83.16.50/TOONCAST/index.m3u8
-# TVCARiB Kids & Teens | 质量67.5 (720P) | 3.104MB/s | 码率0.0Mbps | 综合79.92
+# TVCARiB Kids & Teens | 质量67.5 (720P) | 2.796MB/s | 码率0.0Mbps | 综合78.63
 #EXTINF:-1 tvg-id="TVCARiBKids&Teens" tvg-name="TVCARiBKids&Teens" tvg-logo="https://live.fanmingming.com/tv/TVCARiBKids%26Teens.png" group-title="🧸 儿童动画",TVCARiB Kids & Teens
 https://cdn.mycloudstream.io/hls/live/broadcast/nro19k2h/index.m3u8
-# TVOKids | 质量67.5 (720P) | 23.113MB/s | 码率0.0Mbps | 综合79.71
+# TVOKids | 质量67.5 (720P) | 6.983MB/s | 码率0.0Mbps | 综合79.24
 #EXTINF:-1 tvg-id="TVOKids" tvg-name="TVOKids" tvg-logo="https://live.fanmingming.com/tv/TVOKids.png" group-title="🧸 儿童动画",TVOKids
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
-# ZB Cartoon | 质量82.8 (1080P) | 0.453MB/s | 码率0.0Mbps | 综合60.28
+# ZB Cartoon | 质量82.8 (1080P) | 0.509MB/s | 码率0.0Mbps | 综合59.89
 #EXTINF:-1 tvg-id="ZBCartoon" tvg-name="ZBCartoon" tvg-logo="https://live.fanmingming.com/tv/ZBCartoon.png" group-title="🧸 儿童动画",ZB Cartoon
 https://server.zillarbarta.com/zbcatun/video.m3u8
-# 卡酷少儿 | 质量55.0 (480P) | 0.379MB/s | 码率1.38Mbps | 综合39.56
+# 卡酷少儿 | 质量55.0 (480P) | 0.566MB/s | 码率1.36Mbps | 综合41.79
 #EXTINF:-1 tvg-id="卡酷少儿" tvg-name="卡酷少儿" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%A1%E9%85%B7%E5%B0%91%E5%84%BF.png" group-title="🧸 儿童动画",卡酷少儿
-http://42.227.88.17:9003/hls/57/index.m3u8
-# 嘉佳卡通 | 质量55.0 (480P) | 0.379MB/s | 码率1.36Mbps | 综合39.14
-#EXTINF:-1 tvg-id="嘉佳卡通" tvg-name="嘉佳卡通" tvg-logo="https://live.fanmingming.com/tv/%E5%98%89%E4%BD%B3%E5%8D%A1%E9%80%9A.png" group-title="🧸 儿童动画",嘉佳卡通
-http://42.227.88.17:9003/hls/59/index.m3u8
-# 金鹰卡通 | 质量25.0 (SD) | 1.819MB/s | 码率0.71Mbps | 综合46.57
+http://42.237.154.145:9003/hls/57/index.m3u8
+# 金鹰卡通 | 质量25.0 (SD) | 5.488MB/s | 码率0.7Mbps | 综合53.24
 #EXTINF:-1 tvg-id="金鹰卡通" tvg-name="金鹰卡通" tvg-logo="https://live.fanmingming.com/tv/%E9%87%91%E9%B9%B0%E5%8D%A1%E9%80%9A.png" group-title="🧸 儿童动画",金鹰卡通
-http://phoneqq.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPXFxX3Bob25lX2xpdmUmZXM9MTc5NzMzOTY0NyZ1dWlkPWQ0OWYzNjljZmE0YzRkNjNhNTI2YjdjYzJlYTAyZjA4JnM9MWI5ZWY5OTEzZDA0ODNjMzg4MmVlMTI3NWVlMGRmZWQmdWlkPSZuZHY9aW9zLTYuNS4wJnY9MiZhcz0wJl9jYXJDb2RlPTA,/JYKTMPP360.m3u8
-# 韩国EBS少儿 | 质量31.5 (SD) | 0.572MB/s | 码率0.0Mbps | 综合31.8
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzkzNjQ2JnV1aWQ9Njg1Mzk5YjVhOTZjNGY4M2E3OWMzM2MzYWQzYzRlNzAmcz1jNjljNjczYjJiNjZmNDkxMjYyZDE3NDg4ZWYyMmI1YiZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/JYKTMPP360.m3u8
+# 韩国EBS少儿 | 质量31.5 (SD) | 0.672MB/s | 码率0.0Mbps | 综合32.4
 #EXTINF:-1 tvg-id="韩国EBS少儿" tvg-name="韩国EBS少儿" tvg-logo="https://live.fanmingming.com/tv/%E9%9F%A9%E5%9B%BDEBS%E5%B0%91%E5%84%BF.png" group-title="🧸 儿童动画",韩国EBS少儿
 http://ebsonairios.ebs.co.kr/ebsutablet500k/tablet500k/playlist.m3u8
-# 黑龙江少儿 | 质量22.5 (SD) | 1.068MB/s | 码率0.09Mbps | 综合36.65
+# 黑龙江农少儿 | 质量22.5 (SD) | 0.504MB/s | 码率0.56Mbps | 综合20.15
+#EXTINF:-1 tvg-id="黑龙江农少儿" tvg-name="黑龙江农少儿" tvg-logo="https://live.fanmingming.com/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%86%9C%E5%B0%91%E5%84%BF.png" group-title="🧸 儿童动画",黑龙江农少儿
+http://113.9.185.28:9003/hls/25/index.m3u8
+# 黑龙江少儿 | 质量22.5 (SD) | 1.083MB/s | 码率0.09Mbps | 综合37.31
 #EXTINF:-1 tvg-id="黑龙江少儿" tvg-name="黑龙江少儿" tvg-logo="https://live.fanmingming.com/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%B0%91%E5%84%BF.png" group-title="🧸 儿童动画",黑龙江少儿
 https://ls.qingting.fm/live/4972/64k.m3u8
-# 123TV | 质量31.5 (SD) | 1.241MB/s | 码率0.0Mbps | 综合46.14
+# 123TV | 质量40.0 (未知) | 1.151MB/s | 码率0.0Mbps | 综合49.78
 #EXTINF:-1 tvg-id="123TV" tvg-name="123TV" tvg-logo="https://live.fanmingming.com/tv/123TV.png" group-title="🌍 国际频道",123TV
 http://200.59.191.177:8000/play/a0lb/index.m3u8
-# ABC News | 质量82.8 (1080P) | 20.36MB/s | 码率0.0Mbps | 综合88.83
+# ABC News | 质量82.8 (1080P) | 11.482MB/s | 码率0.0Mbps | 综合88.19
 #EXTINF:-1 tvg-id="ABCNews" tvg-name="ABCNews" tvg-logo="https://live.fanmingming.com/tv/ABCNews.png" group-title="🌍 国际频道",ABC News
 https://d4ybyqrhce41r.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-xumo-linear-nbcu-hlsv3/master.m3u8?ads.channelId=99991626
-# Action Hollywood | 质量82.8 (1080P) | 0.626MB/s | 码率0.0Mbps | 综合61.74
+# Action Hollywood | 质量82.8 (1080P) | 0.676MB/s | 码率0.0Mbps | 综合61.22
 #EXTINF:-1 tvg-id="ActionHollywood" tvg-name="ActionHollywood" tvg-logo="https://live.fanmingming.com/tv/ActionHollywood.png" group-title="🌍 国际频道",Action Hollywood
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8
-# Afarin Baxcha | 质量82.8 (1080P) | 9.388MB/s | 码率0.0Mbps | 综合89.38
+# Afarin Baxcha | 质量82.8 (1080P) | 2.659MB/s | 码率0.0Mbps | 综合88.9
 #EXTINF:-1 tvg-id="AfarinBaxcha" tvg-name="AfarinBaxcha" tvg-logo="https://live.fanmingming.com/tv/AfarinBaxcha.png" group-title="🌍 国际频道",Afarin Baxcha
 https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8
-# Afarin TV | 质量82.8 (1080P) | 0.872MB/s | 码率0.0Mbps | 综合69.97
+# Afarin TV | 质量82.8 (1080P) | 0.679MB/s | 码率0.0Mbps | 综合66.45
 #EXTINF:-1 tvg-id="AfarinTV" tvg-name="AfarinTV" tvg-logo="https://live.fanmingming.com/tv/AfarinTV.png" group-title="🌍 国际频道",Afarin TV
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
-# AMC音乐 | 质量49.5 (480P) | 1.33MB/s | 码率0.84Mbps | 综合57.99
-#EXTINF:-1 tvg-id="AMC音乐" tvg-name="AMC音乐" tvg-logo="https://live.fanmingming.com/tv/AMC%E9%9F%B3%E4%B9%90.png" group-title="🌍 国际频道",AMC音乐
-https://AMChls.wns.live/hls/stream.m3u8
-# Amou Yazid TV | 质量82.8 (1080P) | 3.103MB/s | 码率0.0Mbps | 综合89.34
+# Amou Yazid TV | 质量82.8 (1080P) | 1.369MB/s | 码率0.0Mbps | 综合78.76
 #EXTINF:-1 tvg-id="AmouYazidTV" tvg-name="AmouYazidTV" tvg-logo="https://live.fanmingming.com/tv/AmouYazidTV.png" group-title="🌍 国际频道",Amou Yazid TV
 http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
-# Arirang | 质量67.5 (720P) | 0.478MB/s | 码率2.1Mbps | 综合51.62
+# Arirang | 质量75.0 (720P) | 0.473MB/s | 码率2.1Mbps | 综合54.87
 #EXTINF:-1 tvg-id="Arirang" tvg-name="Arirang" tvg-logo="https://live.fanmingming.com/tv/Arirang.png" group-title="🌍 国际频道",Arirang
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-# Arutz HaYeladim | 质量67.5 (720P) | 0.763MB/s | 码率0.0Mbps | 综合56.63
+# Arutz HaYeladim | 质量67.5 (720P) | 0.628MB/s | 码率0.0Mbps | 综合53.21
 #EXTINF:-1 tvg-id="ArutzHaYeladim" tvg-name="ArutzHaYeladim" tvg-logo="https://live.fanmingming.com/tv/ArutzHaYeladim.png" group-title="🌍 国际频道",Arutz HaYeladim
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
-# Atfal & Mawaheb TV | 质量82.8 (1080P) | 1.359MB/s | 码率0.0Mbps | 综合77.73
+# Atfal & Mawaheb TV | 质量82.8 (1080P) | 0.991MB/s | 码率0.0Mbps | 综合71.73
 #EXTINF:-1 tvg-id="Atfal&MawahebTV" tvg-name="Atfal&MawahebTV" tvg-logo="https://live.fanmingming.com/tv/Atfal%26MawahebTV.png" group-title="🌍 国际频道",Atfal & Mawaheb TV
 https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
-# Baby Shark TV | 质量82.8 (1080P) | 19.915MB/s | 码率0.0Mbps | 综合89.17
+# Baby Shark TV | 质量82.8 (1080P) | 10.036MB/s | 码率0.0Mbps | 综合88.54
 #EXTINF:-1 tvg-id="BabySharkTV" tvg-name="BabySharkTV" tvg-logo="https://live.fanmingming.com/tv/BabySharkTV.png" group-title="🌍 国际频道",Baby Shark TV
 https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8
-# Baby Time | 质量49.5 (480P) | 0.438MB/s | 码率0.0Mbps | 综合43.42
+# Baby Time | 质量49.5 (480P) | 0.234MB/s | 码率0.0Mbps | 综合40.03
 #EXTINF:-1 tvg-id="BabyTime" tvg-name="BabyTime" tvg-logo="https://live.fanmingming.com/tv/BabyTime.png" group-title="🌍 国际频道",Baby Time
 http://178.134.1.158:8081/babytime/index.m3u8
-# BabyFirst | 质量82.8 (1080P) | 22.521MB/s | 码率0.0Mbps | 综合88.48
+# BabyFirst | 质量82.8 (1080P) | 11.512MB/s | 码率0.0Mbps | 综合82.63
 #EXTINF:-1 tvg-id="BabyFirst" tvg-name="BabyFirst" tvg-logo="https://live.fanmingming.com/tv/BabyFirst.png" group-title="🌍 国际频道",BabyFirst
 https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
-# BabyFirst Spanish | 质量40.0 (未知) | 0.203MB/s | 码率0.0Mbps | 综合34.64
+# BabyFirst Spanish | 质量40.0 (未知) | 0.338MB/s | 码率0.0Mbps | 综合36.86
 #EXTINF:-1 tvg-id="BabyFirstSpanish" tvg-name="BabyFirstSpanish" tvg-logo="https://live.fanmingming.com/tv/BabyFirstSpanish.png" group-title="🌍 国际频道",BabyFirst Spanish
 http://168.196.127.137:6001/play/a06j/index.m3u8
-# Balapan | 质量82.8 (1080P) | 1.121MB/s | 码率0.0Mbps | 综合73.17
+# Balapan | 质量82.8 (1080P) | 0.845MB/s | 码率0.0Mbps | 综合67.63
 #EXTINF:-1 tvg-id="Balapan" tvg-name="Balapan" tvg-logo="https://live.fanmingming.com/tv/Balapan.png" group-title="🌍 国际频道",Balapan
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-# Baraem | 质量67.5 (720P) | 1.088MB/s | 码率0.0Mbps | 综合65.18
+# Baraem | 质量67.5 (720P) | 0.792MB/s | 码率0.0Mbps | 综合60.12
 #EXTINF:-1 tvg-id="Baraem" tvg-name="Baraem" tvg-logo="https://live.fanmingming.com/tv/Baraem.png" group-title="🌍 国际频道",Baraem
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
-# BBC News | 质量49.5 (480P) | 27.052MB/s | 码率1.1Mbps | 综合68.47
+# BBC News | 质量49.5 (480P) | 10.617MB/s | 码率1.1Mbps | 综合69.22
 #EXTINF:-1 tvg-id="BBCNews" tvg-name="BBCNews" tvg-logo="https://live.fanmingming.com/tv/BBCNews.png" group-title="🌍 国际频道",BBC News
 https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
-# beIN SPORTS XTRA | 质量22.5 (SD) | 23.171MB/s | 码率0.7Mbps | 综合52.13
+# beIN SPORTS XTRA | 质量22.5 (SD) | 11.985MB/s | 码率0.7Mbps | 综合52.47
 #EXTINF:-1 tvg-id="beINSPORTSXTRA" tvg-name="beINSPORTSXTRA" tvg-logo="https://live.fanmingming.com/tv/beINSPORTSXTRA.png" group-title="🌍 国际频道",beIN SPORTS XTRA
 https://d9ssxzmclhfo4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t7en7ol3kq3sp/f881b29a-280a-4416-be20-40db0fcc0f07/3.m3u8
-# Boing | 质量40.0 (未知) | 0.782MB/s | 码率0.0Mbps | 综合34.26
+# Boing | 质量40.0 (未知) | 0.777MB/s | 码率0.0Mbps | 综合34.17
 #EXTINF:-1 tvg-id="Boing" tvg-name="Boing" tvg-logo="https://live.fanmingming.com/tv/Boing.png" group-title="🌍 国际频道",Boing
 http://digisat.ddns.net:4022/udp/239.0.5.177:8208
-# Brat TV | 质量82.8 (1080P) | 25.18MB/s | 码率0.0Mbps | 综合88.38
+# Brat TV | 质量82.8 (1080P) | 10.67MB/s | 码率0.0Mbps | 综合87.66
 #EXTINF:-1 tvg-id="BratTV" tvg-name="BratTV" tvg-logo="https://live.fanmingming.com/tv/BratTV.png" group-title="🌍 国际频道",Brat TV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
-# Carousel +4 | 质量49.5 (480P) | 0.784MB/s | 码率0.0Mbps | 综合49.24
+# Carousel +4 | 质量49.5 (480P) | 0.658MB/s | 码率0.0Mbps | 综合47.09
 #EXTINF:-1 tvg-id="Carousel+4" tvg-name="Carousel+4" tvg-logo="https://live.fanmingming.com/tv/Carousel%2B4.png" group-title="🌍 国际频道",Carousel +4
 http://185.37.150.46/Karusel/index.m3u8
-# CBC News | 质量82.8 (1080P) | 22.667MB/s | 码率0.0Mbps | 综合89.68
+# CBC News | 质量82.8 (1080P) | 10.647MB/s | 码率0.0Mbps | 综合88.92
 #EXTINF:-1 tvg-id="CBCNews" tvg-name="CBCNews" tvg-logo="https://live.fanmingming.com/tv/CBCNews.png" group-title="🌍 国际频道",CBC News
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991276
-# Chikitoonz | 质量40.0 (未知) | 1.298MB/s | 码率0.0Mbps | 综合52.37
+# Chikitoonz | 质量40.0 (未知) | 1.019MB/s | 码率0.0Mbps | 综合46.7
 #EXTINF:-1 tvg-id="Chikitoonz" tvg-name="Chikitoonz" tvg-logo="https://live.fanmingming.com/tv/Chikitoonz.png" group-title="🌍 国际频道",Chikitoonz
 http://45.70.201.81:8000/play/a00p/index.m3u8
-# Chithiram | 质量49.5 (480P) | 0.424MB/s | 码率0.0Mbps | 综合40.84
+# Chithiram | 质量49.5 (480P) | 0.412MB/s | 码率0.0Mbps | 综合41.14
 #EXTINF:-1 tvg-id="Chithiram" tvg-name="Chithiram" tvg-logo="https://live.fanmingming.com/tv/Chithiram.png" group-title="🌍 国际频道",Chithiram
 https://cdn.pishow.tv/ott/live/1243/master.m3u8
-# Christian Youth Channel CYC | 质量82.8 (1080P) | 14.948MB/s | 码率0.0Mbps | 综合86.77
+# Christian Youth Channel CYC | 质量82.8 (1080P) | 2.524MB/s | 码率0.0Mbps | 综合88.69
 #EXTINF:-1 tvg-id="ChristianYouthChannelCYC" tvg-name="ChristianYouthChannelCYC" tvg-logo="https://live.fanmingming.com/tv/ChristianYouthChannelCYC.png" group-title="🌍 国际频道",Christian Youth Channel CYC
 http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
-# Clan | 质量82.8 (1080P) | 20.802MB/s | 码率0.0Mbps | 综合89.3
+# Clan | 质量82.8 (1080P) | 6.357MB/s | 码率0.0Mbps | 综合85.72
 #EXTINF:-1 tvg-id="Clan" tvg-name="Clan" tvg-logo="https://live.fanmingming.com/tv/Clan.png" group-title="🌍 国际频道",Clan
 https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
-# CNA | 质量49.5 (480P) | 15.687MB/s | 码率1.05Mbps | 综合68.72
+# CNA | 质量49.5 (480P) | 11.775MB/s | 码率1.05Mbps | 综合66.83
 #EXTINF:-1 tvg-id="CNA" tvg-name="CNA" tvg-logo="https://live.fanmingming.com/tv/CNA.png" group-title="🌍 国际频道",CNA
 https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
-# CNN | 质量82.8 (1080P) | 12.127MB/s | 码率0.0Mbps | 综合87.66
+# CNN | 质量82.8 (1080P) | 6.054MB/s | 码率0.0Mbps | 综合87.96
 #EXTINF:-1 tvg-id="CNN" tvg-name="CNN" tvg-logo="https://live.fanmingming.com/tv/CNN.png" group-title="🌍 国际频道",CNN
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
-# Comedy TV | 质量82.8 (1080P) | 22.421MB/s | 码率0.0Mbps | 综合86.67
+# Comedy TV | 质量82.8 (1080P) | 12.342MB/s | 码率0.0Mbps | 综合87.53
 #EXTINF:-1 tvg-id="ComedyTV" tvg-name="ComedyTV" tvg-logo="https://live.fanmingming.com/tv/ComedyTV.png" group-title="🌍 国际频道",Comedy TV
 https://ec613694ee5049d3b8f30913b619662e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-804-UK-SONYONECOMEDYTV-LG_UK/playlist.m3u8
-# CW Forever | 质量22.5 (SD) | 5.596MB/s | 码率0.7Mbps | 综合50.55
+# CW Forever | 质量22.5 (SD) | 12.122MB/s | 码率0.7Mbps | 综合51.93
 #EXTINF:-1 tvg-id="CWForever" tvg-name="CWForever" tvg-logo="https://live.fanmingming.com/tv/CWForever.png" group-title="🌍 国际频道",CW Forever
 https://d1sknsnbkyvie.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sbcl5hxexbihh/38ec3205-dcc5-4c0f-a047-917eb2054891/0.m3u8
-# CW Gold | 质量22.5 (SD) | 20.302MB/s | 码率0.7Mbps | 综合51.59
+# CW Gold | 质量22.5 (SD) | 6.042MB/s | 码率0.7Mbps | 综合52.08
 #EXTINF:-1 tvg-id="CWGold" tvg-name="CWGold" tvg-logo="https://live.fanmingming.com/tv/CWGold.png" group-title="🌍 国际频道",CW Gold
 https://d1d726ny1vain2.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-femoe55fvrdvc/3bef8470-bcb1-49b1-a816-0737fa4c27cd/0.m3u8
-# ducktv | 质量45.0 (480P) | 0.992MB/s | 码率0.9Mbps | 综合49.09
-#EXTINF:-1 tvg-id="ducktv" tvg-name="ducktv" tvg-logo="https://live.fanmingming.com/tv/ducktv.png" group-title="🌍 国际频道",ducktv
-https://dash3.antik.sk/live/duck_tv/index.m3u8
-# DumDum | 质量49.5 (480P) | 0.85MB/s | 码率0.0Mbps | 综合49.53
+# ducktv PLUS | 质量45.0 (480P) | 0.769MB/s | 码率0.9Mbps | 综合44.66
+#EXTINF:-1 tvg-id="ducktvPLUS" tvg-name="ducktvPLUS" tvg-logo="https://live.fanmingming.com/tv/ducktvPLUS.png" group-title="🌍 国际频道",ducktv PLUS
+https://dash3.antik.sk/live/test_duck_plus/playlist.m3u8
+# DumDum | 质量49.5 (480P) | 0.708MB/s | 码率0.0Mbps | 综合47.87
 #EXTINF:-1 tvg-id="DumDum" tvg-name="DumDum" tvg-logo="https://live.fanmingming.com/tv/DumDum.png" group-title="🌍 国际频道",DumDum
 http://186.219.52.187/zoomoo/index.m3u8
-# El Chavo TV | 质量31.5 (SD) | 5.898MB/s | 码率0.0Mbps | 综合57.85
+# El Chavo TV | 质量49.5 (480P) | 4.474MB/s | 码率0.0Mbps | 综合61.34
 #EXTINF:-1 tvg-id="ElChavoTV" tvg-name="ElChavoTV" tvg-logo="https://live.fanmingming.com/tv/ElChavoTV.png" group-title="🌍 国际频道",El Chavo TV
 https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
-# ETV 2 | 质量40.0 (未知) | 0.675MB/s | 码率0.0Mbps | 综合38.09
-#EXTINF:-1 tvg-id="ETV2" tvg-name="ETV2" tvg-logo="https://live.fanmingming.com/tv/ETV2.png" group-title="🌍 国际频道",ETV 2
-https://sb.err.ee/live/etv2.m3u8
-# FOMO | 质量82.8 (1080P) | 0.733MB/s | 码率0.0Mbps | 综合63.03
+# FOMO | 质量82.8 (1080P) | 0.618MB/s | 码率0.0Mbps | 综合64.22
 #EXTINF:-1 tvg-id="FOMO" tvg-name="FOMO" tvg-logo="https://live.fanmingming.com/tv/FOMO.png" group-title="🌍 国际频道",FOMO
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8
-# France 4 | 质量82.8 (1080P) | 1.239MB/s | 码率0.0Mbps | 综合74.24
+# France 4 | 质量82.8 (1080P) | 0.95MB/s | 码率0.0Mbps | 综合68.71
 #EXTINF:-1 tvg-id="France4" tvg-name="France4" tvg-logo="https://live.fanmingming.com/tv/France4.png" group-title="🌍 国际频道",France 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
-# Fujian Children's Channel | 质量67.5 (720P) | 0.391MB/s | 码率2.1Mbps | 综合51.2
+# Fujian Children's Channel | 质量67.5 (720P) | 0.56MB/s | 码率2.1Mbps | 综合54.44
 #EXTINF:-1 tvg-id="FujianChildren'sChannel" tvg-name="FujianChildren'sChannel" tvg-logo="https://live.fanmingming.com/tv/FujianChildren%27sChannel.png" group-title="🌍 国际频道",Fujian Children's Channel
 http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
-# GB News | 质量82.8 (1080P) | 3.571MB/s | 码率0.0Mbps | 综合88.14
+# GB News | 质量82.8 (1080P) | 1.08MB/s | 码率0.0Mbps | 综合73.7
 #EXTINF:-1 tvg-id="GBNews" tvg-name="GBNews" tvg-logo="https://live.fanmingming.com/tv/GBNews.png" group-title="🌍 国际频道",GB News
 https://rakutenaa-lightning-gbnews-rakuten-ccoa9.amagi.tv/playlist/rakutenAA-lightning-gbnews-rakuten/playlist.m3u8
-# Giggle Mug | 质量49.5 (480P) | 0.459MB/s | 码率0.0Mbps | 综合41.52
-#EXTINF:-1 tvg-id="GiggleMug" tvg-name="GiggleMug" tvg-logo="https://live.fanmingming.com/tv/GiggleMug.png" group-title="🌍 国际频道",Giggle Mug
-https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
-# Global News | 质量67.5 (720P) | 4.112MB/s | 码率0.0Mbps | 综合79.14
+# Global News | 质量67.5 (720P) | 9.898MB/s | 码率0.0Mbps | 综合80.06
 #EXTINF:-1 tvg-id="GlobalNews" tvg-name="GlobalNews" tvg-logo="https://live.fanmingming.com/tv/GlobalNews.png" group-title="🌍 国际频道",Global News
 https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
-# Good | 质量82.8 (1080P) | 0.527MB/s | 码率0.0Mbps | 综合63.38
+# Good | 质量82.8 (1080P) | 0.775MB/s | 码率0.0Mbps | 综合68.23
 #EXTINF:-1 tvg-id="Good" tvg-name="Good" tvg-logo="https://live.fanmingming.com/tv/Good.png" group-title="🌍 国际频道",Good
 https://live.streamingfast.net/osmflivech1.m3u8
-# Good 2 | 质量82.8 (1080P) | 0.52MB/s | 码率0.0Mbps | 综合63.4
+# Good 2 | 质量82.8 (1080P) | 0.784MB/s | 码率0.0Mbps | 综合68.31
 #EXTINF:-1 tvg-id="Good2" tvg-name="Good2" tvg-logo="https://live.fanmingming.com/tv/Good2.png" group-title="🌍 国际频道",Good 2
 https://live.streamingfast.net/osmflivech2.m3u8
-# Green Gold TV | 质量82.8 (1080P) | 21.832MB/s | 码率0.0Mbps | 综合84.41
+# Green Gold TV | 质量82.8 (1080P) | 0.612MB/s | 码率0.0Mbps | 综合61.18
 #EXTINF:-1 tvg-id="GreenGoldTV" tvg-name="GreenGoldTV" tvg-logo="https://live.fanmingming.com/tv/GreenGoldTV.png" group-title="🌍 国际频道",Green Gold TV
 https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8
-# Hasbro Legends | 质量82.8 (1080P) | 18.377MB/s | 码率0.0Mbps | 综合88.87
+# Hasbro Legends | 质量82.8 (1080P) | 4.201MB/s | 码率0.0Mbps | 综合86.69
 #EXTINF:-1 tvg-id="HasbroLegends" tvg-name="HasbroLegends" tvg-logo="https://live.fanmingming.com/tv/HasbroLegends.png" group-title="🌍 国际频道",Hasbro Legends
 https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg02713-amg02713c11-amgplt0852/playlist.m3u8
-# History Hit | 质量67.5 (720P) | 22.186MB/s | 码率0.0Mbps | 综合72.66
+# History Hit | 质量67.5 (720P) | 5.819MB/s | 码率0.0Mbps | 综合72.05
 #EXTINF:-1 tvg-id="HistoryHit" tvg-name="HistoryHit" tvg-logo="https://live.fanmingming.com/tv/HistoryHit.png" group-title="🌍 国际频道",History Hit
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/ldsAAAAAA-timeline-samsungau/playlist.m3u8
-# Inside Outside | 质量67.5 (720P) | 22.553MB/s | 码率0.0Mbps | 综合79.19
+# HollyWire | 质量55.0 (480P) | 2.585MB/s | 码率0.86Mbps | 综合72.0
+#EXTINF:-1 tvg-id="HollyWire" tvg-name="HollyWire" tvg-logo="https://live.fanmingming.com/tv/HollyWire.png" group-title="🌍 国际频道",HollyWire
+https://bozztv.com/hwotta/playlist/HD3400/HD3400.m3u8
+# Inside Outside | 质量67.5 (720P) | 7.119MB/s | 码率0.0Mbps | 综合79.68
 #EXTINF:-1 tvg-id="InsideOutside" tvg-name="InsideOutside" tvg-logo="https://live.fanmingming.com/tv/InsideOutside.png" group-title="🌍 国际频道",Inside Outside
 https://52405cd167dc41c68edcaa842b916ccd.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-au_InsideOutside/playlist.m3u8
-# ION Plus | 质量82.8 (1080P) | 22.989MB/s | 码率0.0Mbps | 综合85.64
+# ION Plus | 质量82.8 (1080P) | 13.817MB/s | 码率0.0Mbps | 综合86.96
 #EXTINF:-1 tvg-id="IONPlus" tvg-name="IONPlus" tvg-logo="https://live.fanmingming.com/tv/IONPlus.png" group-title="🌍 国际频道",ION Plus
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
-# JeemTV | 质量67.5 (720P) | 1.042MB/s | 码率0.0Mbps | 综合64.5
+# JeemTV | 质量67.5 (720P) | 0.814MB/s | 码率0.0Mbps | 综合57.85
 #EXTINF:-1 tvg-id="JeemTV" tvg-name="JeemTV" tvg-logo="https://live.fanmingming.com/tv/JeemTV.png" group-title="🌍 国际频道",JeemTV
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
-# JimJam Europe | 质量82.8 (1080P) | 0.527MB/s | 码率0.0Mbps | 综合65.7
+# JimJam Europe | 质量82.8 (1080P) | 0.173MB/s | 码率0.0Mbps | 综合59.87
 #EXTINF:-1 tvg-id="JimJamEurope" tvg-name="JimJamEurope" tvg-logo="https://live.fanmingming.com/tv/JimJamEurope.png" group-title="🌍 国际频道",JimJam Europe
 http://212.5.144.156:8080/jimjam/index.m3u8
-# Junior | 质量67.5 (720P) | 0.76MB/s | 码率0.0Mbps | 综合58.14
+# Junior | 质量67.5 (720P) | 0.595MB/s | 码率0.0Mbps | 综合52.63
 #EXTINF:-1 tvg-id="Junior" tvg-name="Junior" tvg-logo="https://live.fanmingming.com/tv/Junior.png" group-title="🌍 国际频道",Junior
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8
-# Kartoon Channel! | 质量82.8 (1080P) | 0.618MB/s | 码率0.0Mbps | 综合63.91
+# Kartoon Channel! | 质量82.8 (1080P) | 0.67MB/s | 码率0.0Mbps | 综合64.99
 #EXTINF:-1 tvg-id="KartoonChannel!" tvg-name="KartoonChannel!" tvg-logo="https://live.fanmingming.com/tv/KartoonChannel%21.png" group-title="🌍 国际频道",Kartoon Channel!
 https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8
-# Knowledge Network | 质量67.5 (720P) | 22.171MB/s | 码率0.0Mbps | 综合77.55
+# Knowledge Network | 质量67.5 (720P) | 2.414MB/s | 码率0.0Mbps | 综合78.3
 #EXTINF:-1 tvg-id="KnowledgeNetwork" tvg-name="KnowledgeNetwork" tvg-logo="https://live.fanmingming.com/tv/KnowledgeNetwork.png" group-title="🌍 国际频道",Knowledge Network
 https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8
-# Koogi TV | 质量82.8 (1080P) | 14.631MB/s | 码率0.0Mbps | 综合88.98
+# Koogi TV | 质量82.8 (1080P) | 3.414MB/s | 码率0.0Mbps | 综合88.41
 #EXTINF:-1 tvg-id="KoogiTV" tvg-name="KoogiTV" tvg-logo="https://live.fanmingming.com/tv/KoogiTV.png" group-title="🌍 国际频道",Koogi TV
 https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
-# Lego Channel | 质量82.8 (1080P) | 16.174MB/s | 码率0.0Mbps | 综合89.12
+# Lego Channel | 质量82.8 (1080P) | 12.913MB/s | 码率0.0Mbps | 综合88.93
 #EXTINF:-1 tvg-id="LegoChannel" tvg-name="LegoChannel" tvg-logo="https://live.fanmingming.com/tv/LegoChannel.png" group-title="🌍 国际频道",Lego Channel
 https://dltiqboxjw21d.cloudfront.net/index.m3u8
-# Logi | 质量67.5 (720P) | 0.731MB/s | 码率0.0Mbps | 综合58.34
+# Logi | 质量67.5 (720P) | 0.598MB/s | 码率0.0Mbps | 综合55.19
 #EXTINF:-1 tvg-id="Logi" tvg-name="Logi" tvg-logo="https://live.fanmingming.com/tv/Logi.png" group-title="🌍 国际频道",Logi
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8
-# MBC 3 | 质量82.8 (1080P) | 1.046MB/s | 码率0.0Mbps | 综合73.02
+# MBC 3 | 质量82.8 (1080P) | 0.803MB/s | 码率0.0Mbps | 综合68.15
 #EXTINF:-1 tvg-id="MBC3" tvg-name="MBC3" tvg-logo="https://live.fanmingming.com/tv/MBC3.png" group-title="🌍 国际频道",MBC 3
 http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_3/index.m3u8
-# MBC 3 USA | 质量82.8 (1080P) | 6.108MB/s | 码率0.0Mbps | 综合84.24
+# MBC 3 USA | 质量82.8 (1080P) | 5.754MB/s | 码率0.0Mbps | 综合88.66
 #EXTINF:-1 tvg-id="MBC3USA" tvg-name="MBC3USA" tvg-logo="https://live.fanmingming.com/tv/MBC3USA.png" group-title="🌍 国际频道",MBC 3 USA
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8
-# MCN6 Music Channel | 质量82.8 (1080P) | 3.02MB/s | 码率0.0Mbps | 综合89.04
+# MCN6 Music Channel | 质量82.8 (1080P) | 4.48MB/s | 码率0.0Mbps | 综合87.37
 #EXTINF:-1 tvg-id="MCN6MusicChannel" tvg-name="MCN6MusicChannel" tvg-logo="https://live.fanmingming.com/tv/MCN6MusicChannel.png" group-title="🌍 国际频道",MCN6 Music Channel
 https://d18fcxaqfnwjhj.cloudfront.net/CDN_Ingest/MCN6_MUSIC.smil/Playlist.m3u8
-# Memorias TV Toons | 质量40.0 (未知) | 1.213MB/s | 码率0.0Mbps | 综合47.15
+# Memorias TV Toons | 质量40.0 (未知) | 0.745MB/s | 码率0.0Mbps | 综合42.14
 #EXTINF:-1 tvg-id="MemoriasTVToons" tvg-name="MemoriasTVToons" tvg-logo="https://live.fanmingming.com/tv/MemoriasTVToons.png" group-title="🌍 国际频道",Memorias TV Toons
 http://190.60.41.52:25000/play/a054/index.m3u8
-# MeTV Toons | 质量49.5 (480P) | 20.847MB/s | 码率1.05Mbps | 综合68.38
+# MeTV Toons | 质量49.5 (480P) | 10.729MB/s | 码率1.05Mbps | 综合67.49
 #EXTINF:-1 tvg-id="MeTVToons" tvg-name="MeTVToons" tvg-logo="https://live.fanmingming.com/tv/MeTVToons.png" group-title="🌍 国际频道",MeTV Toons
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
-# Minika Cocuk | 质量67.5 (720P) | 0.76MB/s | 码率0.0Mbps | 综合57.32
+# Minika Cocuk | 质量67.5 (720P) | 0.703MB/s | 码率0.0Mbps | 综合55.83
 #EXTINF:-1 tvg-id="MinikaCocuk" tvg-name="MinikaCocuk" tvg-logo="https://live.fanmingming.com/tv/MinikaCocuk.png" group-title="🌍 国际频道",Minika Cocuk
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8
-# Minika Go | 质量67.5 (720P) | 0.848MB/s | 码率0.0Mbps | 综合58.09
+# Minika Go | 质量67.5 (720P) | 0.703MB/s | 码率0.0Mbps | 综合50.86
 #EXTINF:-1 tvg-id="MinikaGo" tvg-name="MinikaGo" tvg-logo="https://live.fanmingming.com/tv/MinikaGo.png" group-title="🌍 国际频道",Minika Go
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8
-# Minimax | 质量31.5 (SD) | 1.298MB/s | 码率0.0Mbps | 综合45.15
+# Minimax | 质量31.5 (SD) | 1.441MB/s | 码率0.0Mbps | 综合46.33
 #EXTINF:-1 tvg-id="Minimax" tvg-name="Minimax" tvg-logo="https://live.fanmingming.com/tv/Minimax.png" group-title="🌍 国际频道",Minimax
 https://vodzong.mjunoon.tv:8087/streamtest/disckids-157-1/playlist.m3u8
-# MovieSphere | 质量82.8 (1080P) | 3.401MB/s | 码率0.0Mbps | 综合87.99
+# MovieSphere | 质量82.8 (1080P) | 6.462MB/s | 码率0.0Mbps | 综合88.71
 #EXTINF:-1 tvg-id="MovieSphere" tvg-name="MovieSphere" tvg-logo="https://live.fanmingming.com/tv/MovieSphere.png" group-title="🌍 国际频道",MovieSphere
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
-# Mr Bean Animated | 质量82.8 (1080P) | 21.962MB/s | 码率0.0Mbps | 综合87.38
+# Mr Bean Animated | 质量82.8 (1080P) | 6.146MB/s | 码率0.0Mbps | 综合88.66
 #EXTINF:-1 tvg-id="MrBeanAnimated" tvg-name="MrBeanAnimated" tvg-logo="https://live.fanmingming.com/tv/MrBeanAnimated.png" group-title="🌍 国际频道",Mr Bean Animated
 https://amg00627-amg00627c23-samsung-au-4110.playouts.now.amagi.tv/playlist.m3u8
-# Mr Bean Animated ES | 质量82.8 (1080P) | 23.526MB/s | 码率0.0Mbps | 综合87.77
+# Mr Bean Animated ES | 质量82.8 (1080P) | 8.161MB/s | 码率0.0Mbps | 综合87.12
 #EXTINF:-1 tvg-id="MrBeanAnimatedES" tvg-name="MrBeanAnimatedES" tvg-logo="https://live.fanmingming.com/tv/MrBeanAnimatedES.png" group-title="🌍 国际频道",Mr Bean Animated ES
 https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
-# Mr Bean Animated FR | 质量82.8 (1080P) | 24.151MB/s | 码率0.0Mbps | 综合89.29
+# Mr Bean Animated FR | 质量82.8 (1080P) | 9.846MB/s | 码率0.0Mbps | 综合87.48
 #EXTINF:-1 tvg-id="MrBeanAnimatedFR" tvg-name="MrBeanAnimatedFR" tvg-logo="https://live.fanmingming.com/tv/MrBeanAnimatedFR.png" group-title="🌍 国际频道",Mr Bean Animated FR
 https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8
-# Mr Bean Animated IT | 质量82.8 (1080P) | 23.094MB/s | 码率0.0Mbps | 综合88.78
+# Mr Bean Animated IT | 质量82.8 (1080P) | 6.59MB/s | 码率0.0Mbps | 综合88.26
 #EXTINF:-1 tvg-id="MrBeanAnimatedIT" tvg-name="MrBeanAnimatedIT" tvg-logo="https://live.fanmingming.com/tv/MrBeanAnimatedIT.png" group-title="🌍 国际频道",Mr Bean Animated IT
 https://amg00627-amg00627c29-rakuten-it-3989.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanitcc-rakutenit/playlist.m3u8
-# Mr Bean Live Action | 质量82.8 (1080P) | 17.586MB/s | 码率0.0Mbps | 综合89.05
+# Mr Bean Live Action | 质量82.8 (1080P) | 11.65MB/s | 码率0.0Mbps | 综合85.94
 #EXTINF:-1 tvg-id="MrBeanLiveAction" tvg-name="MrBeanLiveAction" tvg-logo="https://live.fanmingming.com/tv/MrBeanLiveAction.png" group-title="🌍 国际频道",Mr Bean Live Action
 https://amg00627-amg00627c39-samsung-gb-5569.playouts.now.amagi.tv/playlist.m3u8
-# Mytime Movie | 质量82.8 (1080P) | 6.409MB/s | 码率0.0Mbps | 综合87.89
+# Mytime Movie | 质量82.8 (1080P) | 11.599MB/s | 码率0.0Mbps | 综合88.7
 #EXTINF:-1 tvg-id="MytimeMovie" tvg-name="MytimeMovie" tvg-logo="https://live.fanmingming.com/tv/MytimeMovie.png" group-title="🌍 国际频道",Mytime Movie
 https://appletree-mytimeau-samsung.amagi.tv/playlist.m3u8
-# NBC News Now | 质量82.8 (1080P) | 18.617MB/s | 码率0.0Mbps | 综合88.76
+# NBC News Now | 质量82.8 (1080P) | 10.826MB/s | 码率0.0Mbps | 综合88.17
 #EXTINF:-1 tvg-id="NBCNewsNow" tvg-name="NBCNewsNow" tvg-logo="https://live.fanmingming.com/tv/NBCNewsNow.png" group-title="🌍 国际频道",NBC News Now
 https://livehub-voidnet.onrender.com/cluster/streamcore/us/NBC_REDIS.m3u8
-# New Kmovies | 质量67.5 (720P) | 1.854MB/s | 码率0.0Mbps | 综合69.5
+# New Kmovies | 质量67.5 (720P) | 2.213MB/s | 码率0.0Mbps | 综合75.37
 #EXTINF:-1 tvg-id="NewKmovies" tvg-name="NewKmovies" tvg-logo="https://live.fanmingming.com/tv/NewKmovies.png" group-title="🌍 国际频道",New Kmovies
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=newkmovies&channel_id=newid_219&mpf=adfc204d-39af1962-13a2f01a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=b62c2c8b-8316a771-295eba28-f4663ddd&ads.live=%5BCONTENT_LIVE%5D&ads.deviceid=%5BDEVICE_ID%5D&ads.ifa=%5BIFA%5D&ads.ifatype=%5BIFA_TYPE%5D&ads.lat=%5BLMT%5D&ads.donotsell=%5BDNS%5D&ads.ua=%5BUA%5D&ads.ip=%5BIP%5D&ads.gdpr=%5BGDPR%5D&ads.gdpr_consent=%5BGDPR_CONSENT%5D&ads.country=%5BCOUNTRY%5D&ads.us_privacy=%5BUS_PRIVACY%5D&ads.appstoreurl=%5BAPP_STOREURL%5D&ads.bundleid=%5BAPP_BUNDLE%5D&ads.appname=%5BAPP_NAME%5D&ads.appversion=%5BAPP_VERSION%5D&ads.devicetype=%5BDEVICE_TYPE%5D&ads.devicemake=%5BDEVICE_MAKE%5D&ads.devicemodel=%5BDEVICE_MODEL%5D&ads.targetad=%5BTARGETAD_ALLOWED%5D&ads.fck=%5BFCK%5D&ads.viewsize=%5BVIEWSIZE%5D&ads.givn=%5BNONCE%5D
-# Newsmax | 质量82.8 (1080P) | 3.74MB/s | 码率0.0Mbps | 综合87.69
+# Newsmax | 质量82.8 (1080P) | 11.305MB/s | 码率0.0Mbps | 综合88.05
 #EXTINF:-1 tvg-id="Newsmax" tvg-name="Newsmax" tvg-logo="https://live.fanmingming.com/tv/Newsmax.png" group-title="🌍 国际频道",Newsmax
 http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-# Nicktoons | 质量67.5 (720P) | 1.18MB/s | 码率0.0Mbps | 综合66.56
+# Nicktoons | 质量82.8 (1080P) | 0.442MB/s | 码率0.0Mbps | 综合62.43
 #EXTINF:-1 tvg-id="Nicktoons" tvg-name="Nicktoons" tvg-logo="https://live.fanmingming.com/tv/Nicktoons.png" group-title="🌍 国际频道",Nicktoons
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nicktoons/live.livx/playlist.m3u8
-# Nicktoons Arabia | 质量82.8 (1080P) | 1.067MB/s | 码率0.0Mbps | 综合73.75
+http://41.205.93.154/NICKTOONS/index.m3u8
+# Nicktoons Arabia | 质量82.8 (1080P) | 0.719MB/s | 码率0.0Mbps | 综合67.6
 #EXTINF:-1 tvg-id="NicktoonsArabia" tvg-name="NicktoonsArabia" tvg-logo="https://live.fanmingming.com/tv/NicktoonsArabia.png" group-title="🌍 国际频道",Nicktoons Arabia
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
-# Ninja Kidz TV | 质量82.8 (1080P) | 24.653MB/s | 码率0.0Mbps | 综合88.97
+# Ninja Kidz TV | 质量82.8 (1080P) | 12.641MB/s | 码率0.0Mbps | 综合88.26
 #EXTINF:-1 tvg-id="NinjaKidzTV" tvg-name="NinjaKidzTV" tvg-logo="https://live.fanmingming.com/tv/NinjaKidzTV.png" group-title="🌍 国际频道",Ninja Kidz TV
 https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8
-# One American News | 质量22.5 (SD) | 6.452MB/s | 码率0.7Mbps | 综合51.21
+# One American News | 质量22.5 (SD) | 9.149MB/s | 码率0.7Mbps | 综合52.94
 #EXTINF:-1 tvg-id="OneAmericanNews" tvg-name="OneAmericanNews" tvg-logo="https://live.fanmingming.com/tv/OneAmericanNews.png" group-title="🌍 国际频道",One American News
 https://oneamericanews-roku-us.amagi.tv/playlistR1080p.m3u8
-# PBS Retro | 质量82.8 (1080P) | 21.131MB/s | 码率0.0Mbps | 综合89.12
+# PBS Retro | 质量82.8 (1080P) | 10.499MB/s | 码率0.0Mbps | 综合89.37
 #EXTINF:-1 tvg-id="PBSRetro" tvg-name="PBSRetro" tvg-logo="https://live.fanmingming.com/tv/PBSRetro.png" group-title="🌍 国际频道",PBS Retro
 https://amg02333-pbs-amg02333c6-vizio-us-4416.playouts.now.amagi.tv/playlist.m3u8
-# Pele | 质量67.5 (720P) | 0.727MB/s | 码率0.0Mbps | 综合57.65
+# Pele | 质量67.5 (720P) | 0.634MB/s | 码率0.0Mbps | 综合56.39
 #EXTINF:-1 tvg-id="Pele" tvg-name="Pele" tvg-logo="https://live.fanmingming.com/tv/Pele.png" group-title="🌍 国际频道",Pele
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
-# Peques TV | 质量82.8 (1080P) | 3.009MB/s | 码率0.0Mbps | 综合86.98
+# Peques TV | 质量82.8 (1080P) | 6.073MB/s | 码率0.0Mbps | 综合82.59
 #EXTINF:-1 tvg-id="PequesTV" tvg-name="PequesTV" tvg-logo="https://live.fanmingming.com/tv/PequesTV.png" group-title="🌍 国际频道",Peques TV
 https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8
-# Persiana Junior | 质量49.5 (480P) | 1.313MB/s | 码率0.84Mbps | 综合57.93
+# Persiana Junior | 质量49.5 (480P) | 0.958MB/s | 码率0.84Mbps | 综合49.8
 #EXTINF:-1 tvg-id="PersianaJunior" tvg-name="PersianaJunior" tvg-logo="https://live.fanmingming.com/tv/PersianaJunior.png" group-title="🌍 国际频道",Persiana Junior
 https://junhls.persiana.live/hls/stream.m3u8
-# Pet Club TV | 质量82.8 (1080P) | 0.607MB/s | 码率0.0Mbps | 综合62.99
+# Pet Club TV | 质量82.8 (1080P) | 0.673MB/s | 码率0.0Mbps | 综合64.58
 #EXTINF:-1 tvg-id="PetClubTV" tvg-name="PetClubTV" tvg-logo="https://live.fanmingming.com/tv/PetClubTV.png" group-title="🌍 国际频道",Pet Club TV
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
-# Pixel TV | 质量67.5 (720P) | 0.801MB/s | 码率0.0Mbps | 综合58.42
+# Pixel TV | 质量67.5 (720P) | 0.658MB/s | 码率0.0Mbps | 综合55.01
 #EXTINF:-1 tvg-id="PixelTV" tvg-name="PixelTV" tvg-logo="https://live.fanmingming.com/tv/PixelTV.png" group-title="🌍 国际频道",Pixel TV
 https://cdn15.live-tv.cloud/ua_infinitas_tv/pixel-abr/playlist.m3u8
-# Plim Plim | 质量40.0 (未知) | 0.936MB/s | 码率0.0Mbps | 综合45.84
+# Plim Plim | 质量40.0 (未知) | 0.769MB/s | 码率0.0Mbps | 综合43.54
 #EXTINF:-1 tvg-id="PlimPlim" tvg-name="PlimPlim" tvg-logo="https://live.fanmingming.com/tv/PlimPlim.png" group-title="🌍 国际频道",Plim Plim
 http://45.70.168.162:1503/play/a02a/index.m3u8
-# PLUSPLUS | 质量40.0 (未知) | 0.792MB/s | 码率0.0Mbps | 综合34.41
+# PLUSPLUS | 质量40.0 (未知) | 0.648MB/s | 码率0.0Mbps | 综合32.07
 #EXTINF:-1 tvg-id="PLUSPLUS" tvg-name="PLUSPLUS" tvg-logo="https://live.fanmingming.com/tv/PLUSPLUS.png" group-title="🌍 国际频道",PLUSPLUS
 http://194.213.121.1:4321/udp/228.0.3.61:1234
-# pocket.watch | 质量82.8 (1080P) | 23.596MB/s | 码率0.0Mbps | 综合89.36
+# pocket.watch | 质量82.8 (1080P) | 7.232MB/s | 码率0.0Mbps | 综合89.42
 #EXTINF:-1 tvg-id="pocket.watch" tvg-name="pocket.watch" tvg-logo="https://live.fanmingming.com/tv/pocket.watch.png" group-title="🌍 国际频道",pocket.watch
 https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8
-# Rai Yoyo | 质量49.5 (480P) | 1.148MB/s | 码率0.0Mbps | 综合54.47
+# Rai Yoyo | 质量49.5 (480P) | 0.809MB/s | 码率0.0Mbps | 综合48.81
 #EXTINF:-1 tvg-id="RaiYoyo" tvg-name="RaiYoyo" tvg-logo="https://live.fanmingming.com/tv/RaiYoyo.png" group-title="🌍 国际频道",Rai Yoyo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
-# Reino Infantil | 质量45.0 (480P) | 1.306MB/s | 码率0.88Mbps | 综合54.96
+# Reino Infantil | 质量45.0 (480P) | 0.655MB/s | 码率0.88Mbps | 综合43.58
 #EXTINF:-1 tvg-id="ReinoInfantil" tvg-name="ReinoInfantil" tvg-logo="https://live.fanmingming.com/tv/ReinoInfantil.png" group-title="🌍 国际频道",Reino Infantil
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
-# Reuters | 质量22.5 (SD) | 19.393MB/s | 码率0.7Mbps | 综合52.61
+# Reuters | 质量22.5 (SD) | 11.187MB/s | 码率0.7Mbps | 综合50.55
 #EXTINF:-1 tvg-id="Reuters" tvg-name="Reuters" tvg-logo="https://live.fanmingming.com/tv/Reuters.png" group-title="🌍 国际频道",Reuters
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/e7493ea5-5c1c-4d7a-a3f7-e95516048ad8/3.m3u8
-# RiC | 质量82.8 (1080P) | 0.879MB/s | 码率0.0Mbps | 综合69.46
+# RiC | 质量82.8 (1080P) | 0.715MB/s | 码率0.0Mbps | 综合64.96
 #EXTINF:-1 tvg-id="RiC" tvg-name="RiC" tvg-logo="https://live.fanmingming.com/tv/RiC.png" group-title="🌍 国际频道",RiC
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
-# RT Arabic | 质量49.5 (480P) | 1.141MB/s | 码率1.06Mbps | 综合51.86
+# RT Arabic | 质量49.5 (480P) | 0.951MB/s | 码率1.05Mbps | 综合49.62
 #EXTINF:-1 tvg-id="RTArabic" tvg-name="RTArabic" tvg-logo="https://live.fanmingming.com/tv/RTArabic.png" group-title="🌍 国际频道",RT Arabic
 https://rt-arb.rttv.com/dvr/rtarab/playlist_4500Kb.m3u8
-# RT Balkan | 质量49.5 (480P) | 1.135MB/s | 码率1.06Mbps | 综合51.22
+# RT Balkan | 质量49.5 (480P) | 0.977MB/s | 码率1.06Mbps | 综合48.54
 #EXTINF:-1 tvg-id="RTBalkan" tvg-name="RTBalkan" tvg-logo="https://live.fanmingming.com/tv/RTBalkan.png" group-title="🌍 国际频道",RT Balkan
 https://rt-srb.rttv.com/dvr/rtbalkan/playlist_4500Kb.m3u8
-# RT DE | 质量49.5 (480P) | 1.156MB/s | 码率1.06Mbps | 综合51.54
+# RT DE | 质量22.5 (SD) | 1.0MB/s | 码率0.7Mbps | 综合33.75
 #EXTINF:-1 tvg-id="RTDE" tvg-name="RTDE" tvg-logo="https://live.fanmingming.com/tv/RTDE.png" group-title="🌍 国际频道",RT DE
 https://rt-ger.rttv.com/dvr/rtdeutsch/playlist_4500Kb.m3u8
-# RT Documentary | 质量49.5 (480P) | 1.176MB/s | 码率1.06Mbps | 综合49.6
+# RT Documentary | 质量49.5 (480P) | 0.959MB/s | 码率1.06Mbps | 综合46.62
 #EXTINF:-1 tvg-id="RTDocumentary" tvg-name="RTDocumentary" tvg-logo="https://live.fanmingming.com/tv/RTDocumentary.png" group-title="🌍 国际频道",RT Documentary
 https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
-# RT News | 质量49.5 (480P) | 1.099MB/s | 码率1.05Mbps | 综合49.78
+# RT News | 质量49.5 (480P) | 0.978MB/s | 码率1.06Mbps | 综合48.81
 #EXTINF:-1 tvg-id="RTNews" tvg-name="RTNews" tvg-logo="https://live.fanmingming.com/tv/RTNews.png" group-title="🌍 国际频道",RT News
 https://rt-glb.rttv.com/dvr/rtnews/playlist_4500Kb.m3u8
-# Ryan and Friends | 质量82.8 (1080P) | 24.138MB/s | 码率0.0Mbps | 综合89.58
+# Ryan and Friends | 质量82.8 (1080P) | 7.216MB/s | 码率0.0Mbps | 综合89.25
 #EXTINF:-1 tvg-id="RyanandFriends" tvg-name="RyanandFriends" tvg-logo="https://live.fanmingming.com/tv/RyanandFriends.png" group-title="🌍 国际频道",Ryan and Friends
 https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8
-# SBS Drama | 质量67.5 (720P) | 4.811MB/s | 码率0.0Mbps | 综合71.76
+# SBS Drama | 质量67.5 (720P) | 5.56MB/s | 码率0.0Mbps | 综合74.8
 #EXTINF:-1 tvg-id="SBSDrama" tvg-name="SBSDrama" tvg-logo="https://live.fanmingming.com/tv/SBSDrama.png" group-title="🌍 国际频道",SBS Drama
 https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=sbsk-drama&channel_id=newid_008&mpf=c064f5f4-39af1962-7c36be2c&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=474ab4cb-5d47aa0a-84d0cbca-2a3730a6&ads.live=%5BCONTENT_LIVE%5D&ads.deviceid=%5BDEVICE_ID%5D&ads.ifa=%5BIFA%5D&ads.ifatype=%5BIFA_TYPE%5D&ads.lat=%5BLMT%5D&ads.donotsell=%5BDNS%5D&ads.ua=%5BUA%5D&ads.ip=%5BIP%5D&ads.gdpr=%5BGDPR%5D&ads.gdpr_consent=%5BGDPR_CONSENT%5D&ads.country=%5BCOUNTRY%5D&ads.us_privacy=%5BUS_PRIVACY%5D&ads.appstoreurl=%5BAPP_STOREURL%5D&ads.bundleid=%5BAPP_BUNDLE%5D&ads.appname=%5BAPP_NAME%5D&ads.appversion=%5BAPP_VERSION%5D&ads.devicetype=%5BDEVICE_TYPE%5D&ads.devicemake=%5BDEVICE_MAKE%5D&ads.devicemodel=%5BDEVICE_MODEL%5D&ads.targetad=%5BTARGETAD_ALLOWED%5D&ads.fck=%5BFCK%5D&ads.viewsize=%5BVIEWSIZE%5D&ads.givn=%5BNONCE%5D
-# Skwad Play | 质量67.5 (720P) | 10.234MB/s | 码率0.0Mbps | 综合80.5
+# Skwad Play | 质量67.5 (720P) | 6.338MB/s | 码率0.0Mbps | 综合80.47
 #EXTINF:-1 tvg-id="SkwadPlay" tvg-name="SkwadPlay" tvg-logo="https://live.fanmingming.com/tv/SkwadPlay.png" group-title="🌍 国际频道",Skwad Play
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71
-# Sky News | 质量67.5 (720P) | 2.767MB/s | 码率0.0Mbps | 综合79.48
+# Sky News | 质量67.5 (720P) | 2.987MB/s | 码率0.0Mbps | 综合75.81
 #EXTINF:-1 tvg-id="SkyNews" tvg-name="SkyNews" tvg-logo="https://live.fanmingming.com/tv/SkyNews.png" group-title="🌍 国际频道",Sky News
 https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8
-# Sony One Action HITS | 质量82.8 (1080P) | 24.399MB/s | 码率0.0Mbps | 综合86.87
+# Sony One Action HITS | 质量82.8 (1080P) | 10.75MB/s | 码率0.0Mbps | 综合88.57
 #EXTINF:-1 tvg-id="SonyOneActionHITS" tvg-name="SonyOneActionHITS" tvg-logo="https://live.fanmingming.com/tv/SonyOneActionHITS.png" group-title="🌍 国际频道",Sony One Action HITS
 https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/playlist.m3u8
-# Sony One Comedy HITS | 质量82.8 (1080P) | 23.167MB/s | 码率0.0Mbps | 综合86.41
+# Sony One Comedy HITS | 质量82.8 (1080P) | 8.238MB/s | 码率0.0Mbps | 综合88.21
 #EXTINF:-1 tvg-id="SonyOneComedyHITS" tvg-name="SonyOneComedyHITS" tvg-logo="https://live.fanmingming.com/tv/SonyOneComedyHITS.png" group-title="🌍 国际频道",Sony One Comedy HITS
 https://9f8e2ffcd87f4c469be7194e48f84874.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-802-UK-SONYONECOMEDYHITS-LG_UK/playlist.m3u8
-# Sony One Dragons' Den | 质量82.8 (1080P) | 24.464MB/s | 码率0.0Mbps | 综合87.16
+# Sony One Dragons' Den | 质量82.8 (1080P) | 8.842MB/s | 码率0.0Mbps | 综合88.27
 #EXTINF:-1 tvg-id="SonyOneDragons'Den" tvg-name="SonyOneDragons'Den" tvg-logo="https://live.fanmingming.com/tv/SonyOneDragons%27Den.png" group-title="🌍 国际频道",Sony One Dragons' Den
 https://5dae1f2dfec54d8f9992b7d2ac0bc627.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-810-UK-SONYONEDRAGONSDEN-LG_UK/playlist.m3u8
-# Sony One FAVES | 质量82.8 (1080P) | 17.686MB/s | 码率0.0Mbps | 综合87.09
+# Sony One FAVES | 质量82.8 (1080P) | 5.378MB/s | 码率0.0Mbps | 综合88.15
 #EXTINF:-1 tvg-id="SonyOneFAVES" tvg-name="SonyOneFAVES" tvg-logo="https://live.fanmingming.com/tv/SonyOneFAVES.png" group-title="🌍 国际频道",Sony One FAVES
 https://8a4805800dac428ebbf1d3cde0cdcf87.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-806-UK-SONYONEFAVES-LG_UK/playlist.m3u8
-# Super Simple Songs | 质量82.8 (1080P) | 23.05MB/s | 码率0.0Mbps | 综合89.14
+# Super Simple Songs | 质量82.8 (1080P) | 5.938MB/s | 码率0.0Mbps | 综合89.01
 #EXTINF:-1 tvg-id="SuperSimpleSongs" tvg-name="SuperSimpleSongs" tvg-logo="https://live.fanmingming.com/tv/SuperSimpleSongs.png" group-title="🌍 国际频道",Super Simple Songs
 https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8
-# Super Toons | 质量82.8 (1080P) | 1.555MB/s | 码率0.0Mbps | 综合80.94
+# Super Toons | 质量82.8 (1080P) | 1.262MB/s | 码率0.0Mbps | 综合76.05
 #EXTINF:-1 tvg-id="SuperToons" tvg-name="SuperToons" tvg-logo="https://live.fanmingming.com/tv/SuperToons.png" group-title="🌍 国际频道",Super Toons
 https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f
-# Super! | 质量67.5 (720P) | 1.139MB/s | 码率0.0Mbps | 综合64.36
+# Super! | 质量67.5 (720P) | 0.815MB/s | 码率0.0Mbps | 综合57.47
 #EXTINF:-1 tvg-id="Super!" tvg-name="Super!" tvg-logo="https://live.fanmingming.com/tv/Super%21.png" group-title="🌍 国际频道",Super!
 https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
-# Supreme Master TV | 质量67.5 (720P) | 1.753MB/s | 码率0.0Mbps | 综合75.95
+# Supreme Master TV | 质量67.5 (720P) | 2.642MB/s | 码率0.0Mbps | 综合80.06
 #EXTINF:-1 tvg-id="SupremeMasterTV" tvg-name="SupremeMasterTV" tvg-logo="https://live.fanmingming.com/tv/SupremeMasterTV.png" group-title="🌍 国际频道",Supreme Master TV
 https://lbs-us1.suprememastertv.com/720p.m3u8
-# Taha TV | 质量49.5 (480P) | 0.823MB/s | 码率0.0Mbps | 综合49.27
+# Taha TV | 质量49.5 (480P) | 0.512MB/s | 码率0.0Mbps | 综合43.96
 #EXTINF:-1 tvg-id="TahaTV" tvg-name="TahaTV" tvg-logo="https://live.fanmingming.com/tv/TahaTV.png" group-title="🌍 国际频道",Taha TV
 https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8
-# Tamyr | 质量49.5 (480P) | 1.094MB/s | 码率0.0Mbps | 综合50.6
+# Tamyr | 质量49.5 (480P) | 0.749MB/s | 码率0.0Mbps | 综合46.25
 #EXTINF:-1 tvg-id="Tamyr" tvg-name="Tamyr" tvg-logo="https://live.fanmingming.com/tv/Tamyr.png" group-title="🌍 国际频道",Tamyr
 https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8
-# Teletubbies | 质量67.5 (720P) | 22.043MB/s | 码率0.0Mbps | 综合80.19
+# Teletubbies | 质量67.5 (720P) | 12.316MB/s | 码率0.0Mbps | 综合80.05
 #EXTINF:-1 tvg-id="Teletubbies" tvg-name="Teletubbies" tvg-logo="https://live.fanmingming.com/tv/Teletubbies.png" group-title="🌍 国际频道",Teletubbies
 https://dv8lsrd8fecw9.cloudfront.net/master.m3u8
-# Tennis Channel | 质量82.8 (1080P) | 22.263MB/s | 码率0.0Mbps | 综合86.41
+# Tennis Channel | 质量82.8 (1080P) | 7.402MB/s | 码率0.0Mbps | 综合87.76
 #EXTINF:-1 tvg-id="TennisChannel" tvg-name="TennisChannel" tvg-logo="https://live.fanmingming.com/tv/TennisChannel.png" group-title="🌍 国际频道",Tennis Channel
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8?ads.deviceid=%5BDEVICE_ID%5D&ads.ifa=%5BIFA%5D&ads.ifatype=%5BIFA_TYPE%5D&ads.lat=%5BLMT%5D&ads.donotsell=%5BDNS%5D&ads.ua=%5BUA%5D&ads.ip=%5BIP%5D&ads.gdpr=%5BGDPR%5D&ads.gdprconsent=%5BGDPR_CONSENT%5D&ads.country=%5BCOUNTRY%5D&ads.usprivacy=%5BUS_PRIVACY%5D&ads.appstoreurl=%5BAPP_STOREURL%5D&ads.bundleid=%5BAPP_BUNDLE%5D&ads.appname=%5BAPP_NAME%5D&ads.appversion=%5BAPP_VERSION%5D&ads.devicetype=%5BDEVICE_TYPE%5D&ads.devicemake=%5BDEVICE_MAKE%5D&ads.devicemodel=%5BDEVICE_MODEL%5D&ads.coppa=0&ads.targetad=%5BTARGETAD_ALLOWED%5D&ads.fck=%5BFCK%5D&ads.viewsize=%5BVIEWSIZE%5D&ads.givn=%5BNONCE%5D
-# TG Junior | 质量67.5 (720P) | 25.416MB/s | 码率0.0Mbps | 综合80.16
+# TG Junior | 质量67.5 (720P) | 12.534MB/s | 码率0.0Mbps | 综合79.86
 #EXTINF:-1 tvg-id="TGJunior" tvg-name="TGJunior" tvg-logo="https://live.fanmingming.com/tv/TGJunior.png" group-title="🌍 国际频道",TG Junior
 https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
-# The First | 质量82.8 (1080P) | 11.014MB/s | 码率0.0Mbps | 综合87.87
+# The First | 质量82.8 (1080P) | 6.412MB/s | 码率0.0Mbps | 综合87.13
 #EXTINF:-1 tvg-id="TheFirst" tvg-name="TheFirst" tvg-logo="https://live.fanmingming.com/tv/TheFirst.png" group-title="🌍 国际频道",The First
 https://thefirst-oando.amagi.tv/playlist.m3u8
-# The Jungle Book | 质量82.8 (1080P) | 1.075MB/s | 码率0.0Mbps | 综合71.31
+# The Jungle Book | 质量82.8 (1080P) | 0.453MB/s | 码率0.0Mbps | 综合60.36
 #EXTINF:-1 tvg-id="TheJungleBook" tvg-name="TheJungleBook" tvg-logo="https://live.fanmingming.com/tv/TheJungleBook.png" group-title="🌍 国际频道",The Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-# Thriller TV | 质量82.8 (1080P) | 11.952MB/s | 码率0.0Mbps | 综合86.45
+# Thriller TV | 质量82.8 (1080P) | 10.654MB/s | 码率0.0Mbps | 综合88.06
 #EXTINF:-1 tvg-id="ThrillerTV" tvg-name="ThrillerTV" tvg-logo="https://live.fanmingming.com/tv/ThrillerTV.png" group-title="🌍 国际频道",Thriller TV
 https://52aad07d9d4f4d479d9b27e08ddf9e8b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-808-UK-SONYONETHRILLERTV-LG_UK/playlist.m3u8
-# Tiguerito TV | 质量67.5 (720P) | 5.702MB/s | 码率0.0Mbps | 综合79.93
+# Tiguerito TV | 质量67.5 (720P) | 1.988MB/s | 码率0.0Mbps | 综合78.92
 #EXTINF:-1 tvg-id="TigueritoTV" tvg-name="TigueritoTV" tvg-logo="https://live.fanmingming.com/tv/TigueritoTV.png" group-title="🌍 国际频道",Tiguerito TV
 https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
-# Tiny Pop | 质量82.8 (1080P) | 2.458MB/s | 码率0.0Mbps | 综合89.27
+# Tiny Pop | 质量82.8 (1080P) | 1.58MB/s | 码率0.0Mbps | 综合81.66
 #EXTINF:-1 tvg-id="TinyPop" tvg-name="TinyPop" tvg-logo="https://live.fanmingming.com/tv/TinyPop.png" group-title="🌍 国际频道",Tiny Pop
 https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
-# Tom And Jerry | 质量49.5 (480P) | 5.639MB/s | 码率0.0Mbps | 综合69.7
+# Tom And Jerry | 质量49.5 (480P) | 5.921MB/s | 码率0.0Mbps | 综合67.88
 #EXTINF:-1 tvg-id="TomAndJerry" tvg-name="TomAndJerry" tvg-logo="https://live.fanmingming.com/tv/TomAndJerry.png" group-title="🌍 国际频道",Tom And Jerry
 https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8
-# Tooku | 质量82.8 (1080P) | 0.97MB/s | 码率0.0Mbps | 综合68.36
+# Tooku | 质量82.8 (1080P) | 0.901MB/s | 码率0.0Mbps | 综合69.56
 #EXTINF:-1 tvg-id="Tooku" tvg-name="Tooku" tvg-logo="https://live.fanmingming.com/tv/Tooku.png" group-title="🌍 国际频道",Tooku
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
-# ToonGoggles | 质量67.5 (720P) | 23.323MB/s | 码率0.0Mbps | 综合79.74
-#EXTINF:-1 tvg-id="ToonGoggles" tvg-name="ToonGoggles" tvg-logo="https://live.fanmingming.com/tv/ToonGoggles.png" group-title="🌍 国际频道",ToonGoggles
-https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8
-# Trace Sport Stars | 质量82.8 (1080P) | 3.727MB/s | 码率0.0Mbps | 综合88.5
+# Trace Sport Stars | 质量82.8 (1080P) | 1.596MB/s | 码率0.0Mbps | 综合81.35
 #EXTINF:-1 tvg-id="TraceSportStars" tvg-name="TraceSportStars" tvg-logo="https://live.fanmingming.com/tv/TraceSportStars.png" group-title="🌍 国际频道",Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
-# Trace Sports | 质量22.5 (SD) | 23.822MB/s | 码率0.7Mbps | 综合52.1
+# Trace Sports | 质量22.5 (SD) | 3.79MB/s | 码率0.7Mbps | 综合53.32
 #EXTINF:-1 tvg-id="TraceSports" tvg-name="TraceSports" tvg-logo="https://live.fanmingming.com/tv/TraceSports.png" group-title="🌍 国际频道",Trace Sports
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
-# TRT Cocuk | 质量82.8 (1080P) | 4.86MB/s | 码率0.0Mbps | 综合85.85
+# TRT Cocuk | 质量82.8 (1080P) | 1.32MB/s | 码率0.0Mbps | 综合75.62
 #EXTINF:-1 tvg-id="TRTCocuk" tvg-name="TRTCocuk" tvg-logo="https://live.fanmingming.com/tv/TRTCocuk.png" group-title="🌍 国际频道",TRT Cocuk
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-# TRT World | 质量22.5 (SD) | 5.186MB/s | 码率0.7Mbps | 综合49.89
+# TRT World | 质量22.5 (SD) | 5.488MB/s | 码率0.7Mbps | 综合51.56
 #EXTINF:-1 tvg-id="TRTWorld" tvg-name="TRTWorld" tvg-logo="https://live.fanmingming.com/tv/TRTWorld.png" group-title="🌍 国际频道",TRT World
 https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8
-# TVG Cativos | 质量82.8 (1080P) | 12.822MB/s | 码率0.0Mbps | 综合88.74
+# TVG Cativos | 质量82.8 (1080P) | 6.419MB/s | 码率0.0Mbps | 综合87.68
 #EXTINF:-1 tvg-id="TVGCativos" tvg-name="TVGCativos" tvg-logo="https://live.fanmingming.com/tv/TVGCativos.png" group-title="🌍 国际频道",TVG Cativos
 https://crtvg-xabarinr2-schlive.flumotion.cloud/crtvglive/smil:channel7PRG.smil/playlist.m3u8
-# TVG Infantil | 质量82.8 (1080P) | 12.194MB/s | 码率0.0Mbps | 综合88.62
+# TVG Infantil | 质量67.5 (720P) | 4.992MB/s | 码率0.0Mbps | 综合79.42
 #EXTINF:-1 tvg-id="TVGInfantil" tvg-name="TVGInfantil" tvg-logo="https://live.fanmingming.com/tv/TVGInfantil.png" group-title="🌍 国际频道",TVG Infantil
 https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
-# TVG Mocinos | 质量82.8 (1080P) | 14.895MB/s | 码率0.0Mbps | 综合88.79
+# TVG Mocinos | 质量82.8 (1080P) | 7.51MB/s | 码率0.0Mbps | 综合87.92
 #EXTINF:-1 tvg-id="TVGMocinos" tvg-name="TVGMocinos" tvg-logo="https://live.fanmingming.com/tv/TVGMocinos.png" group-title="🌍 国际频道",TVG Mocinos
 https://crtvg-xabarinr3-schlive.flumotion.cloud/crtvglive/smil:channel8PRG.smil/playlist.m3u8
-# TVG Pequerrechos | 质量82.8 (1080P) | 22.197MB/s | 码率0.0Mbps | 综合88.78
+# TVG Pequerrechos | 质量82.8 (1080P) | 10.882MB/s | 码率0.0Mbps | 综合88.03
 #EXTINF:-1 tvg-id="TVGPequerrechos" tvg-name="TVGPequerrechos" tvg-logo="https://live.fanmingming.com/tv/TVGPequerrechos.png" group-title="🌍 国际频道",TVG Pequerrechos
 https://crtvg-xabarinr1-schlive.flumotion.cloud/crtvglive/smil:channel6PRG.smil/playlist.m3u8
-# TVS Hi Tops | 质量31.5 (SD) | 7.381MB/s | 码率0.0Mbps | 综合57.87
+# TVS Hi Tops | 质量31.5 (SD) | 2.147MB/s | 码率0.0Mbps | 综合57.4
 #EXTINF:-1 tvg-id="TVSHiTops" tvg-name="TVSHiTops" tvg-logo="https://live.fanmingming.com/tv/TVSHiTops.png" group-title="🌍 国际频道",TVS Hi Tops
 https://rpn.bozztv.com/gusa/gusa-hitops/index.m3u8
-# Universal Action | 质量22.5 (SD) | 10.405MB/s | 码率0.7Mbps | 综合51.79
+# Universal Action | 质量22.5 (SD) | 14.156MB/s | 码率0.7Mbps | 综合52.56
 #EXTINF:-1 tvg-id="UniversalAction" tvg-name="UniversalAction" tvg-logo="https://live.fanmingming.com/tv/UniversalAction.png" group-title="🌍 国际频道",Universal Action
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/fd4a4071-8a85-4989-9e8b-446ace3b7127/4.m3u8
-# Universal Crime | 质量22.5 (SD) | 21.817MB/s | 码率0.7Mbps | 综合52.14
+# Universal Crime | 质量22.5 (SD) | 12.113MB/s | 码率0.7Mbps | 综合49.66
 #EXTINF:-1 tvg-id="UniversalCrime" tvg-name="UniversalCrime" tvg-logo="https://live.fanmingming.com/tv/UniversalCrime.png" group-title="🌍 国际频道",Universal Crime
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/8c099bf8-0c15-481f-a109-1a3162361da8/4.m3u8
-# Universal Monsters | 质量22.5 (SD) | 21.879MB/s | 码率0.7Mbps | 综合53.19
+# Universal Monsters | 质量22.5 (SD) | 9.785MB/s | 码率0.7Mbps | 综合53.23
 #EXTINF:-1 tvg-id="UniversalMonsters" tvg-name="UniversalMonsters" tvg-logo="https://live.fanmingming.com/tv/UniversalMonsters.png" group-title="🌍 国际频道",Universal Monsters
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/b0f73b6d-7181-4046-ad5f-62f4efa641c3/4.m3u8
-# Universal Movies | 质量67.5 (720P) | 20.636MB/s | 码率2.11Mbps | 综合78.71
+# Universal Movies | 质量67.5 (720P) | 10.443MB/s | 码率2.11Mbps | 综合80.21
 #EXTINF:-1 tvg-id="UniversalMovies" tvg-name="UniversalMovies" tvg-logo="https://live.fanmingming.com/tv/UniversalMovies.png" group-title="🌍 国际频道",Universal Movies
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/e7275bfb-fb8d-49d8-969f-854481fa7e71/4.m3u8
-# Universal Western | 质量22.5 (SD) | 21.886MB/s | 码率0.7Mbps | 综合52.0
+# Universal Western | 质量22.5 (SD) | 15.707MB/s | 码率0.7Mbps | 综合51.13
 #EXTINF:-1 tvg-id="UniversalWestern" tvg-name="UniversalWestern" tvg-logo="https://live.fanmingming.com/tv/UniversalWestern.png" group-title="🌍 国际频道",Universal Western
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/a121f0f1-6195-47d3-aaeb-aebe124b0511/4.m3u8
-# Wild Earth | 质量22.5 (SD) | 10.192MB/s | 码率0.7Mbps | 综合51.39
+# Wild Earth | 质量22.5 (SD) | 6.415MB/s | 码率0.7Mbps | 综合52.47
 #EXTINF:-1 tvg-id="WildEarth" tvg-name="WildEarth" tvg-logo="https://live.fanmingming.com/tv/WildEarth.png" group-title="🌍 国际频道",Wild Earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
-# WION | 质量22.5 (SD) | 3.763MB/s | 码率0.7Mbps | 综合51.67
+# WION | 质量49.5 (480P) | 0.866MB/s | 码率0.93Mbps | 综合48.15
 #EXTINF:-1 tvg-id="WION" tvg-name="WION" tvg-logo="https://live.fanmingming.com/tv/WION.png" group-title="🌍 国际频道",WION
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-# Yalduti | 质量67.5 (720P) | 0.838MB/s | 码率0.0Mbps | 综合60.07
+# Yalduti | 质量67.5 (720P) | 0.598MB/s | 码率0.0Mbps | 综合56.72
 #EXTINF:-1 tvg-id="Yalduti" tvg-name="Yalduti" tvg-logo="https://live.fanmingming.com/tv/Yalduti.png" group-title="🌍 国际频道",Yalduti
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8
-# Yalduti Songs | 质量82.8 (1080P) | 0.755MB/s | 码率0.0Mbps | 综合66.45
+# Yalduti Songs | 质量82.8 (1080P) | 0.599MB/s | 码率0.0Mbps | 综合64.18
 #EXTINF:-1 tvg-id="YaldutiSongs" tvg-name="YaldutiSongs" tvg-logo="https://live.fanmingming.com/tv/YaldutiSongs.png" group-title="🌍 国际频道",Yalduti Songs
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8
-# Yoyo | 质量67.5 (720P) | 0.751MB/s | 码率0.0Mbps | 综合57.98
+# Yoyo | 质量67.5 (720P) | 0.642MB/s | 码率0.0Mbps | 综合56.16
 #EXTINF:-1 tvg-id="Yoyo" tvg-name="Yoyo" tvg-logo="https://live.fanmingming.com/tv/Yoyo.png" group-title="🌍 国际频道",Yoyo
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8
-# ZooMoo | 质量82.8 (1080P) | 15.826MB/s | 码率0.0Mbps | 综合89.01
+# ZooMoo | 质量82.8 (1080P) | 3.509MB/s | 码率0.0Mbps | 综合87.68
 #EXTINF:-1 tvg-id="ZooMoo" tvg-name="ZooMoo" tvg-logo="https://live.fanmingming.com/tv/ZooMoo.png" group-title="🌍 国际频道",ZooMoo
 https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-# 上海教育 | 质量45.0 (480P) | 0.424MB/s | 码率1.46Mbps | 综合34.56
+# 上海教育 | 质量45.0 (480P) | 0.629MB/s | 码率0.84Mbps | 综合39.92
 #EXTINF:-1 tvg-id="上海教育" tvg-name="上海教育" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%8A%E6%B5%B7%E6%95%99%E8%82%B2.png" group-title="🎓 教育频道",上海教育
 http://tencent-live.setv.sh.cn/live/programme_setvweb.m3u8?txSecret=fd19aacaed289e44e3f6d8baa5485a41&txTime=82DF98A7
-# TVBS Asia | 质量82.8 (1080P) | 1.65MB/s | 码率0.0Mbps | 综合83.59
+# TVBS Asia | 质量82.8 (1080P) | 0.994MB/s | 码率0.0Mbps | 综合72.93
 #EXTINF:-1 tvg-id="TVBSAsia" tvg-name="TVBSAsia" tvg-logo="https://live.fanmingming.com/tv/TVBSAsia.png" group-title="🇭🇰 港澳台频道",TVBS Asia
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-# TVBS亚洲 | 质量82.8 (1080P) | 1.53MB/s | 码率0.0Mbps | 综合79.58
+# TVBS亚洲 | 质量82.8 (1080P) | 1.654MB/s | 码率0.0Mbps | 综合84.07
 #EXTINF:-1 tvg-id="TVBS亚洲" tvg-name="TVBS亚洲" tvg-logo="https://live.fanmingming.com/tv/TVBS%E4%BA%9A%E6%B4%B2.png" group-title="🇭🇰 港澳台频道",TVBS亚洲
 http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-# 东森超视 | 质量22.5 (SD) | 0.717MB/s | 码率0.7Mbps | 综合29.13
+# 东森超视 | 质量22.5 (SD) | 2.952MB/s | 码率0.7Mbps | 综合50.78
 #EXTINF:-1 tvg-id="东森超视" tvg-name="东森超视" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%9C%E6%A3%AE%E8%B6%85%E8%A7%86.png" group-title="🇭🇰 港澳台频道",东森超视
 http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
-# 凤凰卫视中文台 | 质量22.5 (SD) | 18.048MB/s | 码率0.15Mbps | 综合49.71
+# 凤凰卫视 | 质量22.5 (SD) | 0.526MB/s | 码率0.56Mbps | 综合22.57
+#EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.com/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86.png" group-title="🇭🇰 港澳台频道",凤凰卫视
+http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0
+# 凤凰卫视中文台 | 质量22.5 (SD) | 1.749MB/s | 码率0.15Mbps | 综合44.25
 #EXTINF:-1 tvg-id="凤凰中文" tvg-name="凤凰中文" tvg-logo="https://live.fanmingming.com/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E4%B8%AD%E6%96%87%E5%8F%B0.png" group-title="🇭🇰 港澳台频道",凤凰卫视中文台
 http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
-# 凤凰卫视资讯台 | 质量22.5 (SD) | 12.141MB/s | 码率0.15Mbps | 综合47.6
+# 凤凰卫视资讯台 | 质量22.5 (SD) | 31.281MB/s | 码率0.15Mbps | 综合47.97
 #EXTINF:-1 tvg-id="凤凰资讯" tvg-name="凤凰资讯" tvg-logo="https://live.fanmingming.com/tv/%E5%87%A4%E5%87%B0%E5%8D%AB%E8%A7%86%E8%B5%84%E8%AE%AF%E5%8F%B0.png" group-title="🇭🇰 港澳台频道",凤凰卫视资讯台
 http://playtv-live.ifeng.com/live/06OLEEWQKN4_audio.m3u8
-# 凤凰香港 | 质量40.0 (未知) | 0.487MB/s | 码率0.0Mbps | 综合29.46
+# 凤凰香港 | 质量40.0 (未知) | 0.696MB/s | 码率0.0Mbps | 综合32.85
 #EXTINF:-1 tvg-id="凤凰香港" tvg-name="凤凰香港" tvg-logo="https://live.fanmingming.com/tv/%E5%87%A4%E5%87%B0%E9%A6%99%E6%B8%AF.png" group-title="🇭🇰 港澳台频道",凤凰香港
-http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=1067366677706926791&line=2&token=xxx
-# 台视新闻 | 质量22.5 (SD) | 0.398MB/s | 码率0.7Mbps | 综合27.27
+http://jy.bhzz.today:2026/YY1/WMHS.php?id=3e1c841a88936f25&t=743958446150567809&line=1&token=xxx
+# 台视新闻 | 质量22.5 (SD) | 1.452MB/s | 码率0.7Mbps | 综合44.62
 #EXTINF:-1 tvg-id="台视新闻" tvg-name="台视新闻" tvg-logo="https://live.fanmingming.com/tv/%E5%8F%B0%E8%A7%86%E6%96%B0%E9%97%BB.png" group-title="🇭🇰 港澳台频道",台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
-# 民视新闻台 | 质量22.5 (SD) | 0.765MB/s | 码率0.7Mbps | 综合32.7
+# 民视新闻台 | 质量22.5 (SD) | 2.148MB/s | 码率0.7Mbps | 综合52.2
 #EXTINF:-1 tvg-id="民视新闻台" tvg-name="民视新闻台" tvg-logo="https://live.fanmingming.com/tv/%E6%B0%91%E8%A7%86%E6%96%B0%E9%97%BB%E5%8F%B0.png" group-title="🇭🇰 港澳台频道",民视新闻台
 http://38.64.72.148:80/hls/modn/list/4012/chunklist1.m3u8
-# 4K视频 | 质量40.0 (未知) | 33.777MB/s | 码率0.0Mbps | 综合54.0
+# 4K视频 | 质量40.0 (未知) | 8.191MB/s | 码率0.0Mbps | 综合54.0
 #EXTINF:-1 tvg-id="4K视频" tvg-name="4K视频" tvg-logo="https://live.fanmingming.com/tv/4K%E8%A7%86%E9%A2%91.png" group-title="📺 其他频道",4K视频
 http://xjj1.716888.xyz/fenlei/4k/4k.php
-# Nick/Comedy Central +1 | 质量40.0 (未知) | 0.978MB/s | 码率0.0Mbps | 综合46.03
+# Nick/Comedy Central +1 | 质量40.0 (未知) | 0.709MB/s | 码率0.0Mbps | 综合41.79
 #EXTINF:-1 tvg-id="Nick/ComedyCentral+1" tvg-name="Nick/ComedyCentral+1" tvg-logo="https://live.fanmingming.com/tv/Nick/ComedyCentral%2B1.png" group-title="📺 其他频道",Nick/Comedy Central +1
 http://90.183.52.46:4000/play/a046/index.m3u8
-# RT Doc Русский | 质量22.5 (SD) | 1.103MB/s | 码率0.67Mbps | 综合32.43
-#EXTINF:-1 tvg-id="RTDocРусский" tvg-name="RTDocРусский" tvg-logo="https://live.fanmingming.com/tv/RTDoc%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9.png" group-title="📺 其他频道",RT Doc Русский
-https://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
-# RT Español | 质量49.5 (480P) | 0.923MB/s | 码率1.05Mbps | 综合49.15
+# RT Español | 质量49.5 (480P) | 0.96MB/s | 码率1.06Mbps | 综合49.24
 #EXTINF:-1 tvg-id="RTEspañol" tvg-name="RTEspañol" tvg-logo="https://live.fanmingming.com/tv/RTEspa%C3%B1ol.png" group-title="📺 其他频道",RT Español
 https://rt-esp.rttv.com/dvr/rtesp/playlist_4500Kb.m3u8
-# RT Français | 质量22.5 (SD) | 0.812MB/s | 码率0.7Mbps | 综合31.13
+# RT Français | 质量49.5 (480P) | 0.976MB/s | 码率1.06Mbps | 综合48.82
 #EXTINF:-1 tvg-id="RTFrançais" tvg-name="RTFrançais" tvg-logo="https://live.fanmingming.com/tv/RTFran%C3%A7ais.png" group-title="📺 其他频道",RT Français
 https://rt-fra.rttv.com/dvr/rtfrance/playlist_4500Kb.m3u8
-# 七台河新闻综合 | 质量22.5 (SD) | 0.328MB/s | 码率0.71Mbps | 综合18.25
+# 七台河新闻综合 | 质量22.5 (SD) | 0.485MB/s | 码率0.7Mbps | 综合21.27
 #EXTINF:-1 tvg-id="七台河新闻综合" tvg-name="七台河新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%83%E5%8F%B0%E6%B2%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",七台河新闻综合
 http://live.qthnews.org.cn:1935/live/live1/800k/tzwj_video.m3u8
-# 万荣综合 | 质量49.5 (480P) | 0.261MB/s | 码率0.84Mbps | 综合39.93
+# 万荣综合 | 质量49.5 (480P) | 0.289MB/s | 码率0.84Mbps | 综合40.53
 #EXTINF:-1 tvg-id="万荣综合" tvg-name="万荣综合" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%87%E8%8D%A3%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",万荣综合
 http://60.222.246.220:19433/hls1.m3u8
-# 三明新闻综合 | 质量22.5 (SD) | 1.14MB/s | 码率0.08Mbps | 综合38.06
+# 三明新闻综合 | 质量22.5 (SD) | 1.154MB/s | 码率0.08Mbps | 综合38.39
 #EXTINF:-1 tvg-id="三明新闻综合" tvg-name="三明新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%89%E6%98%8E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",三明新闻综合
 https://ls.qingting.fm/live/5022100/64k.m3u8
-# 上海第一财经 | 质量40.0 (未知) | 59.636MB/s | 码率0.0Mbps | 综合60.78
+# 上海第一财经 | 质量40.0 (未知) | 9.592MB/s | 码率0.0Mbps | 综合58.32
 #EXTINF:-1 tvg-id="上海第一财经" tvg-name="上海第一财经" tvg-logo="https://live.fanmingming.com/tv/%E4%B8%8A%E6%B5%B7%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="📺 其他频道",上海第一财经
 https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
-# 乐至综合 | 质量45.0 (480P) | 0.376MB/s | 码率0.81Mbps | 综合39.17
+# 乐至综合 | 质量45.0 (480P) | 0.515MB/s | 码率0.81Mbps | 综合41.86
 #EXTINF:-1 tvg-id="乐至综合" tvg-name="乐至综合" tvg-logo="https://live.fanmingming.com/tv/%E4%B9%90%E8%87%B3%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",乐至综合
 http://175.155.106.72:89/live1/live1.m3u8?zsicd
-# 亳州农村 | 质量82.8 (1080P) | 22.411MB/s | 码率0.0Mbps | 综合81.9
+# 九台 | 质量25.0 (SD) | 0.586MB/s | 码率0.1Mbps | 综合25.0
+#EXTINF:-1 tvg-id="九台" tvg-name="九台" tvg-logo="https://live.fanmingming.com/tv/%E4%B9%9D%E5%8F%B0.png" group-title="📺 其他频道",九台
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8?zjild
+# 九台综合 | 质量25.0 (SD) | 0.302MB/s | 码率0.1Mbps | 综合23.15
+#EXTINF:-1 tvg-id="九台综合" tvg-name="九台综合" tvg-logo="https://live.fanmingming.com/tv/%E4%B9%9D%E5%8F%B0%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",九台综合
+http://stream10.jlntv.cn/jiutaitv/sd/live.m3u8
+# 井研综合 | 质量22.5 (SD) | 0.311MB/s | 码率0.34Mbps | 综合18.35
+#EXTINF:-1 tvg-id="井研综合" tvg-name="井研综合" tvg-logo="https://live.fanmingming.com/tv/%E4%BA%95%E7%A0%94%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",井研综合
+http://tvfile.jyrmt.cn/nmip-media/channellive/channel104452/playlist.m3u8
+# 亳州农村 | 质量82.8 (1080P) | 7.986MB/s | 码率0.0Mbps | 综合84.67
 #EXTINF:-1 tvg-id="亳州农村" tvg-name="亳州农村" tvg-logo="https://live.fanmingming.com/tv/%E4%BA%B3%E5%B7%9E%E5%86%9C%E6%9D%91.png" group-title="📺 其他频道",亳州农村
 http://zbbf2.ahbztv.com/live/418.m3u8
-# 任丘综合 | 质量22.5 (SD) | 0.506MB/s | 码率0.44Mbps | 综合26.76
+# 任丘综合 | 质量22.5 (SD) | 1.803MB/s | 码率0.22Mbps | 综合45.25
 #EXTINF:-1 tvg-id="任丘综合" tvg-name="任丘综合" tvg-logo="https://live.fanmingming.com/tv/%E4%BB%BB%E4%B8%98%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",任丘综合
 https://jwcdnqx.hebyun.com.cn/live/rqtv1/1500k/tzwj_video.m3u8
-# 兴隆综合 | 质量22.5 (SD) | 0.496MB/s | 码率0.35Mbps | 综合24.48
+# 兴隆综合 | 质量22.5 (SD) | 0.527MB/s | 码率0.17Mbps | 综合25.9
 #EXTINF:-1 tvg-id="兴隆综合" tvg-name="兴隆综合" tvg-logo="https://live.fanmingming.com/tv/%E5%85%B4%E9%9A%86%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",兴隆综合
 https://jwcdnqx.hebyun.com.cn/live/xlzh/1500k/tzwj_video.m3u8
-# 兵团五师双河新闻综合 | 质量55.0 (480P) | 0.449MB/s | 码率1.24Mbps | 综合41.1
-#EXTINF:-1 tvg-id="兵团五师双河新闻综合" tvg-name="兵团五师双河新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E5%85%B5%E5%9B%A2%E4%BA%94%E5%B8%88%E5%8F%8C%E6%B2%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",兵团五师双河新闻综合
-http://liveout.btzx.com.cn/62ds9e/4nxdih.m3u8?fbl=
-# 南国都市 | 质量45.0 (480P) | 0.562MB/s | 码率1.38Mbps | 综合40.59
+# 兵团五师双河影 | 质量22.5 (SD) | 0.423MB/s | 码率0.25Mbps | 综合19.23
+#EXTINF:-1 tvg-id="兵团五师双河影" tvg-name="兵团五师双河影" tvg-logo="https://live.fanmingming.com/tv/%E5%85%B5%E5%9B%A2%E4%BA%94%E5%B8%88%E5%8F%8C%E6%B2%B3%E5%BD%B1.png" group-title="📺 其他频道",兵团五师双河影
+https://liveout.btzx.com.cn/62ds9e/6o77s4.m3u8?zxinjd
+# 南国都市 | 质量45.0 (480P) | 0.575MB/s | 码率1.4Mbps | 综合41.16
 #EXTINF:-1 tvg-id="南国都市" tvg-name="南国都市" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%97%E5%9B%BD%E9%83%BD%E5%B8%82.png" group-title="📺 其他频道",南国都市
 http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
-# 南宁都市生活 | 质量22.5 (SD) | 0.418MB/s | 码率0.61Mbps | 综合23.38
+# 南宁娱乐 | 质量40.0 (未知) | 0.853MB/s | 码率0.0Mbps | 综合38.47
+#EXTINF:-1 tvg-id="南宁娱乐" tvg-name="南宁娱乐" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%97%E5%AE%81%E5%A8%B1%E4%B9%90.png" group-title="📺 其他频道",南宁娱乐
+http://hls.nntv.cn/nnlive/YSYL_244.m3u8
+# 南宁文旅 | 质量40.0 (未知) | 0.909MB/s | 码率0.0Mbps | 综合38.29
+#EXTINF:-1 tvg-id="南宁文旅" tvg-name="南宁文旅" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%97%E5%AE%81%E6%96%87%E6%97%85.png" group-title="📺 其他频道",南宁文旅
+https://hls.nntv.cn/nnlive/WLSH_24.m3u8
+# 南宁新闻 | 质量40.0 (未知) | 0.937MB/s | 码率0.0Mbps | 综合39.21
+#EXTINF:-1 tvg-id="南宁新闻" tvg-name="南宁新闻" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%97%E5%AE%81%E6%96%B0%E9%97%BB.png" group-title="📺 其他频道",南宁新闻
+https://hls.nntv.cn/nnlive/XWZH_24.m3u8
+# 南宁都市生活 | 质量49.5 (480P) | 0.587MB/s | 码率1.14Mbps | 综合43.03
 #EXTINF:-1 tvg-id="南宁都市生活" tvg-name="南宁都市生活" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%97%E5%AE%81%E9%83%BD%E5%B8%82%E7%94%9F%E6%B4%BB.png" group-title="📺 其他频道",南宁都市生活
 http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d
-# 卡左右可换源 | 质量40.0 (未知) | 0.215MB/s | 码率0.0Mbps | 综合25.05
+# 卡左右可换源 | 质量40.0 (未知) | 3.033MB/s | 码率0.0Mbps | 综合54.0
 #EXTINF:-1 tvg-id="卡左右可换源" tvg-name="卡左右可换源" tvg-logo="https://live.fanmingming.com/tv/%E5%8D%A1%E5%B7%A6%E5%8F%B3%E5%8F%AF%E6%8D%A2%E6%BA%90.png" group-title="📺 其他频道",卡左右可换源
 https://测试.nxog.top/m/tv/xjj.php?id=3&4
-# 双辽 | 质量25.0 (SD) | 0.261MB/s | 码率0.03Mbps | 综合20.89
+# 双辽 | 质量25.0 (SD) | 0.511MB/s | 码率0.1Mbps | 综合26.12
 #EXTINF:-1 tvg-id="双辽" tvg-name="双辽" tvg-logo="https://live.fanmingming.com/tv/%E5%8F%8C%E8%BE%BD.png" group-title="📺 其他频道",双辽
 http://stream5.jlntv.cn/sl/sd/live.m3u8?zjild
-# 古县综合 | 质量82.8 (1080P) | 0.671MB/s | 码率0.0Mbps | 综合63.24
+# 古县综合 | 质量82.8 (1080P) | 0.626MB/s | 码率0.0Mbps | 综合61.85
 #EXTINF:-1 tvg-id="古县综合" tvg-name="古县综合" tvg-logo="https://live.fanmingming.com/tv/%E5%8F%A4%E5%8E%BF%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",古县综合
 https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
-# 句容党建 | 质量49.5 (480P) | 0.552MB/s | 码率0.0Mbps | 综合40.45
+# 句容党建 | 质量49.5 (480P) | 0.62MB/s | 码率0.0Mbps | 综合43.95
 #EXTINF:-1 tvg-id="句容党建" tvg-name="句容党建" tvg-logo="https://live.fanmingming.com/tv/%E5%8F%A5%E5%AE%B9%E5%85%9A%E5%BB%BA.png" group-title="📺 其他频道",句容党建
 http://jrlive.jrntv.com/live/_definst_/dangjians/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-# 吉林乡村 | 质量40.0 (未知) | 49.884MB/s | 码率0.0Mbps | 综合60.02
+# 句容生活 | 质量49.5 (480P) | 0.835MB/s | 码率0.0Mbps | 综合47.23
+#EXTINF:-1 tvg-id="句容生活" tvg-name="句容生活" tvg-logo="https://live.fanmingming.com/tv/%E5%8F%A5%E5%AE%B9%E7%94%9F%E6%B4%BB.png" group-title="📺 其他频道",句容生活
+http://jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
+# 吉林乡村 | 质量40.0 (未知) | 16.44MB/s | 码率0.0Mbps | 综合60.07
 #EXTINF:-1 tvg-id="吉林乡村" tvg-name="吉林乡村" tvg-logo="https://live.fanmingming.com/tv/%E5%90%89%E6%9E%97%E4%B9%A1%E6%9D%91.png" group-title="📺 其他频道",吉林乡村
 https://satellitepull.cnr.cn/live/wxjlxcgb/playlist.m3u8
-# 名山综合 | 质量22.5 (SD) | 0.659MB/s | 码率0.79Mbps | 综合22.24
+# 名山综合 | 质量49.5 (480P) | 0.756MB/s | 码率0.84Mbps | 综合44.37
 #EXTINF:-1 tvg-id="名山综合" tvg-name="名山综合" tvg-logo="https://live.fanmingming.com/tv/%E5%90%8D%E5%B1%B1%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",名山综合
 https://m3u8channel-bx.yunxya.com/nmip-media/channellive/channel104666/playlist.m3u8
-# 哈尔滨娱乐 | 质量25.0 (SD) | 83.498MB/s | 码率0.03Mbps | 综合48.44
+# 哈尔滨娱乐 | 质量25.0 (SD) | 70.449MB/s | 码率0.03Mbps | 综合50.72
 #EXTINF:-1 tvg-id="哈尔滨娱乐" tvg-name="哈尔滨娱乐" tvg-logo="https://live.fanmingming.com/tv/%E5%93%88%E5%B0%94%E6%BB%A8%E5%A8%B1%E4%B9%90.png" group-title="📺 其他频道",哈尔滨娱乐
 https://stream.hrbtv.net/ylpd/sd/live.m3u8
-# 哈尔滨新闻综合 | 质量25.0 (SD) | 0.185MB/s | 码率0.64Mbps | 综合22.99
+# 哈尔滨新闻综合 | 质量49.5 (480P) | 0.517MB/s | 码率0.84Mbps | 综合37.92
 #EXTINF:-1 tvg-id="哈尔滨新闻综合" tvg-name="哈尔滨新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E5%93%88%E5%B0%94%E6%BB%A8%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",哈尔滨新闻综合
-http://stream.hrbtv.net/xwzh/sd/live.m3u8?zheild
-# 固镇新闻 | 质量45.0 (480P) | 0.405MB/s | 码率1.17Mbps | 综合37.56
+http://113.9.185.28:9003/hls/26/index.m3u8
+# 哈尔滨生活 | 质量25.0 (SD) | 0.271MB/s | 码率0.66Mbps | 综合23.34
+#EXTINF:-1 tvg-id="哈尔滨生活" tvg-name="哈尔滨生活" tvg-logo="https://live.fanmingming.com/tv/%E5%93%88%E5%B0%94%E6%BB%A8%E7%94%9F%E6%B4%BB.png" group-title="📺 其他频道",哈尔滨生活
+http://stream.hrbtv.net/shpd/sd/live.m3u8?zheild
+# 嘉兴新闻综合 | 质量22.5 (SD) | 0.409MB/s | 码率0.34Mbps | 综合19.27
+#EXTINF:-1 tvg-id="嘉兴新闻综合" tvg-name="嘉兴新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E5%98%89%E5%85%B4%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",嘉兴新闻综合
+http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8
+# 嘉峪关综合 | 质量40.0 (未知) | 0.372MB/s | 码率0.0Mbps | 综合32.01
+#EXTINF:-1 tvg-id="嘉峪关综合" tvg-name="嘉峪关综合" tvg-logo="https://live.fanmingming.com/tv/%E5%98%89%E5%B3%AA%E5%85%B3%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",嘉峪关综合
+http://play.kankanlive.com/live/1720583434627241.m3u8
+# 固镇新闻 | 质量45.0 (480P) | 0.462MB/s | 码率1.17Mbps | 综合38.81
 #EXTINF:-1 tvg-id="固镇新闻" tvg-name="固镇新闻" tvg-logo="https://live.fanmingming.com/tv/%E5%9B%BA%E9%95%87%E6%96%B0%E9%97%BB.png" group-title="📺 其他频道",固镇新闻
-http://www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]
-# 天祝综合 | 质量82.8 (1080P) | 0.814MB/s | 码率0.0Mbps | 综合65.22
+http://www.guzhenm.com:7001/hls/hd-live.m3u8
+# 多彩文体 | 质量49.5 (480P) | 0.512MB/s | 码率0.84Mbps | 综合35.71
+#EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="https://live.fanmingming.com/tv/%E5%A4%9A%E5%BD%A9%E6%96%87%E4%BD%93.png" group-title="📺 其他频道",多彩文体
+http://113.9.185.28:9003/hls/60/index.m3u8
+# 天祝综合 | 质量82.8 (1080P) | 15.911MB/s | 码率0.0Mbps | 综合83.31
 #EXTINF:-1 tvg-id="天祝综合" tvg-name="天祝综合" tvg-logo="https://live.fanmingming.com/tv/%E5%A4%A9%E7%A5%9D%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",天祝综合
 https://play.kankanlive.com/live/1656487214793905.m3u8
-# 太谷新闻综合 | 质量55.0 (480P) | 21.148MB/s | 码率1.17Mbps | 综合68.28
+# 太谷新闻综合 | 质量55.0 (480P) | 6.163MB/s | 码率1.17Mbps | 综合69.56
 #EXTINF:-1 tvg-id="太谷新闻综合" tvg-name="太谷新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E5%A4%AA%E8%B0%B7%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",太谷新闻综合
 https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0
-# 平泉综合 | 质量22.5 (SD) | 0.472MB/s | 码率0.44Mbps | 综合23.77
+# 平泉综合 | 质量22.5 (SD) | 0.623MB/s | 码率0.27Mbps | 综合28.49
 #EXTINF:-1 tvg-id="平泉综合" tvg-name="平泉综合" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%B3%E6%B3%89%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",平泉综合
 https://jwcdnqx.hebyun.com.cn/live/pqzh/1500k/tzwj_video.m3u8
-# 广州新闻 | 质量55.0 (480P) | 0.682MB/s | 码率1.05Mbps | 综合48.48
+# 广州新闻 | 质量55.0 (480P) | 0.731MB/s | 码率1.01Mbps | 综合49.18
 #EXTINF:-1 tvg-id="广州新闻" tvg-name="广州新闻" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E5%B7%9E%E6%96%B0%E9%97%BB.png" group-title="📺 其他频道",广州新闻
 http://tencentplay.gztv.com/live/xinwen.m3u8?txSecret=d2c2db0b598c02ec1b5623728434d367&txTime=18d57929bd3
-# 广州综合 | 质量55.0 (480P) | 0.488MB/s | 码率1.01Mbps | 综合44.6
+# 广州综合 | 质量55.0 (480P) | 0.823MB/s | 码率1.05Mbps | 综合51.76
 #EXTINF:-1 tvg-id="广州综合" tvg-name="广州综合" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E5%B7%9E%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",广州综合
-https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487
-# 广德生活 | 质量22.5 (SD) | 0.575MB/s | 码率0.7Mbps | 综合23.09
+http://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=c8dbe86d6f86eb1a21999ab479fd5667&txTime=18d3c4690e8
+# 广德生活 | 质量22.5 (SD) | 0.472MB/s | 码率0.24Mbps | 综合20.65
 #EXTINF:-1 tvg-id="广德生活" tvg-name="广德生活" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E5%BE%B7%E7%94%9F%E6%B4%BB.png" group-title="📺 其他频道",广德生活
 https://live.gdtv.ah.cn/live/newsTV.m3u8
-# 广西国际 | 质量82.8 (1080P) | 18.489MB/s | 码率0.0Mbps | 综合87.81
+# 广西国际 | 质量82.8 (1080P) | 4.384MB/s | 码率0.0Mbps | 综合88.78
 #EXTINF:-1 tvg-id="广西国际" tvg-name="广西国际" tvg-logo="https://live.fanmingming.com/tv/%E5%B9%BF%E8%A5%BF%E5%9B%BD%E9%99%85.png" group-title="📺 其他频道",广西国际
 https://hlscdn.liangtv.cn/live/0234c48e0bc24fe1b41b9999a253e581/1075ee38e04f490690f6a36a16e09c79.m3u8
-# 怀仁综合 | 质量49.5 (480P) | 0.551MB/s | 码率1.38Mbps | 综合39.56
-#EXTINF:-1 tvg-id="怀仁综合" tvg-name="怀仁综合" tvg-logo="https://live.fanmingming.com/tv/%E6%80%80%E4%BB%81%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",怀仁综合
-https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8
-# 支持作者 | 质量40.0 (未知) | 4.482MB/s | 码率0.0Mbps | 综合54.0
+# 延边2 | 质量31.5 (SD) | 0.549MB/s | 码率0.0Mbps | 综合28.69
+#EXTINF:-1 tvg-id="延边2" tvg-name="延边2" tvg-logo="https://live.fanmingming.com/tv/%E5%BB%B6%E8%BE%B92.png" group-title="📺 其他频道",延边2
+http://stream5.jlntv.cn/wq/playlist.m3u8
+# 支持作者 | 质量40.0 (未知) | 4.02MB/s | 码率0.0Mbps | 综合54.0
 #EXTINF:-1 tvg-id="支持作者" tvg-name="支持作者" tvg-logo="https://live.fanmingming.com/tv/%E6%94%AF%E6%8C%81%E4%BD%9C%E8%80%85.png" group-title="📺 其他频道",支持作者
 https://vd2.bdstatic.com/mda-sctj0f6r4u1bpebc/1080p/cae_h264/1774706523506678171/mda-sctj0f6r4u1bpebc.mp4
-# 文化旅游 | 质量82.8 (1080P) | 0.504MB/s | 码率0.0Mbps | 综合59.2
-#EXTINF:-1 tvg-id="文化旅游" tvg-name="文化旅游" tvg-logo="https://live.fanmingming.com/tv/%E6%96%87%E5%8C%96%E6%97%85%E6%B8%B8.png" group-title="📺 其他频道",文化旅游
-https://live.0593tv.cn/live/d1znvar7tabf.m3u8
-# 文物宝库 | 质量45.0 (480P) | 0.406MB/s | 码率1.05Mbps | 综合36.62
+# 敦化一套 | 质量31.5 (SD) | 0.356MB/s | 码率0.0Mbps | 综合28.21
+#EXTINF:-1 tvg-id="敦化一套" tvg-name="敦化一套" tvg-logo="https://live.fanmingming.com/tv/%E6%95%A6%E5%8C%96%E4%B8%80%E5%A5%97.png" group-title="📺 其他频道",敦化一套
+http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild
+# 文物宝库 | 质量49.5 (480P) | 0.661MB/s | 码率1.05Mbps | 综合44.96
 #EXTINF:-1 tvg-id="文物宝库" tvg-name="文物宝库" tvg-logo="https://live.fanmingming.com/tv/%E6%96%87%E7%89%A9%E5%AE%9D%E5%BA%93.png" group-title="📺 其他频道",文物宝库
-https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=93f6b91445b1c290f615ed1998401a4b&wsTime=1797325399
-# 昌黎综合 | 质量22.5 (SD) | 0.373MB/s | 码率0.35Mbps | 综合24.14
+https://dxtx.hntv.tv/live/wwbk.m3u8?txSecret=317b89626134fd6bea6e129455b5ff18&txTime=7C4C635C&wsSecret=adce252d630827586a6ff419a54ada01&wsTime=1797379476
+# 昌黎综合 | 质量22.5 (SD) | 0.537MB/s | 码率0.18Mbps | 综合25.06
 #EXTINF:-1 tvg-id="昌黎综合" tvg-name="昌黎综合" tvg-logo="https://live.fanmingming.com/tv/%E6%98%8C%E9%BB%8E%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",昌黎综合
 https://jwcdnqx.hebyun.com.cn/live/clzhpd/1500k/tzwj_video.m3u8
-# 来宾综合 | 质量82.8 (1080P) | 0.275MB/s | 码率0.0Mbps | 综合55.62
+# 来宾综合 | 质量82.8 (1080P) | 0.303MB/s | 码率0.0Mbps | 综合57.31
 #EXTINF:-1 tvg-id="来宾综合" tvg-name="来宾综合" tvg-logo="https://live.fanmingming.com/tv/%E6%9D%A5%E5%AE%BE%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",来宾综合
 http://zb.gxlbamc.com:1935/live/lbzh.stream/playlist.m3u8
-# 梨园 | 质量45.0 (480P) | 0.46MB/s | 码率1.05Mbps | 综合38.34
+# 梨园 | 质量45.0 (480P) | 0.647MB/s | 码率1.05Mbps | 综合43.03
 #EXTINF:-1 tvg-id="梨园" tvg-name="梨园" tvg-logo="https://live.fanmingming.com/tv/%E6%A2%A8%E5%9B%AD.png" group-title="📺 其他频道",梨园
 https://dxtx.hntv.tv/live/lypd.m3u8?txSecret=10c771842a0be59e8b575d765173ec96&txTime=7B923E0A&wsSecret=41543190cdf375f1c73207222bb96542&wsTime=1769313549
-# 武术 | 质量49.5 (480P) | 0.521MB/s | 码率1.05Mbps | 综合41.63
+# 武术 | 质量49.5 (480P) | 0.773MB/s | 码率1.05Mbps | 综合46.75
 #EXTINF:-1 tvg-id="武术" tvg-name="武术" tvg-logo="https://live.fanmingming.com/tv/%E6%AD%A6%E6%9C%AF.png" group-title="📺 其他频道",武术
-https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=b2befebbe86a550d12ee292703d4d8b2&wsTime=1797325399
-# 武汉一台新闻综合 | 质量22.5 (SD) | 0.658MB/s | 码率0.09Mbps | 综合30.99
+https://dxtx.hntv.tv/live/wssj.m3u8?txSecret=c38b4d31ba4c45c6babb5c47132123e3&txTime=7ABB976A&wsSecret=45cc4b96d4c77530840cee00c6b82c71&wsTime=1797379476
+# 武汉一台新闻综合 | 质量22.5 (SD) | 1.073MB/s | 码率0.1Mbps | 综合36.34
 #EXTINF:-1 tvg-id="武汉一台新闻综合" tvg-name="武汉一台新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E6%AD%A6%E6%B1%89%E4%B8%80%E5%8F%B0%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",武汉一台新闻综合
 https://ls.qingting.fm/live/20198/64k.m3u8
-# 汪清 | 质量25.0 (SD) | 0.494MB/s | 码率0.1Mbps | 综合21.44
+# 永昌综合 | 质量82.8 (1080P) | 0.956MB/s | 码率0.0Mbps | 综合67.41
+#EXTINF:-1 tvg-id="永昌综合" tvg-name="永昌综合" tvg-logo="https://live.fanmingming.com/tv/%E6%B0%B8%E6%98%8C%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",永昌综合
+https://play.kankanlive.com/live/1652755738635915.m3u8
+# 汪清 | 质量25.0 (SD) | 0.662MB/s | 码率0.1Mbps | 综合25.14
 #EXTINF:-1 tvg-id="汪清" tvg-name="汪清" tvg-logo="https://live.fanmingming.com/tv/%E6%B1%AA%E6%B8%85.png" group-title="📺 其他频道",汪清
 http://stream5.jlntv.cn/wq/sd/live.m3u8?zjild
-# 汪清综合 | 质量25.0 (SD) | 0.482MB/s | 码率0.1Mbps | 综合24.59
+# 汪清综合 | 质量25.0 (SD) | 0.587MB/s | 码率0.1Mbps | 综合26.49
 #EXTINF:-1 tvg-id="汪清综合" tvg-name="汪清综合" tvg-logo="https://live.fanmingming.com/tv/%E6%B1%AA%E6%B8%85%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",汪清综合
 http://stream5.jlntv.cn/wq/sd/live.m3u8
-# 河北 | 质量45.0 (480P) | 0.574MB/s | 码率1.04Mbps | 综合40.1
+# 汾西综合 | 质量82.8 (1080P) | 0.639MB/s | 码率0.0Mbps | 综合61.78
+#EXTINF:-1 tvg-id="汾西综合" tvg-name="汾西综合" tvg-logo="https://live.fanmingming.com/tv/%E6%B1%BE%E8%A5%BF%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",汾西综合
+https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8?zshanxd
+# 河北 | 质量45.0 (480P) | 0.644MB/s | 码率1.08Mbps | 综合41.17
 #EXTINF:-1 tvg-id="河北" tvg-name="河北" tvg-logo="https://live.fanmingming.com/tv/%E6%B2%B3%E5%8C%97.png" group-title="📺 其他频道",河北
 https://event.pull.hebtv.com:443/live/live101.m3u8
-# 河北农民 | 质量22.5 (SD) | 1.113MB/s | 码率0.08Mbps | 综合37.61
+# 河北农民 | 质量22.5 (SD) | 1.148MB/s | 码率0.07Mbps | 综合38.39
 #EXTINF:-1 tvg-id="河北农民" tvg-name="河北农民" tvg-logo="https://live.fanmingming.com/tv/%E6%B2%B3%E5%8C%97%E5%86%9C%E6%B0%91.png" group-title="📺 其他频道",河北农民
 https://ls.qingting.fm/live/1650/64k.m3u8
-# 法治 | 质量49.5 (480P) | 0.291MB/s | 码率0.84Mbps | 综合33.31
-#EXTINF:-1 tvg-id="法治" tvg-name="法治" tvg-logo="https://live.fanmingming.com/tv/%E6%B3%95%E6%B2%BB.png" group-title="📺 其他频道",法治
-http://123.149.237.211:9003/hls/20/index.m3u8
-# 湖州公共民生 | 质量75.0 (720P) | 0.341MB/s | 码率1.5Mbps | 综合54.47
+# 法治天地 | 质量22.5 (SD) | 0.516MB/s | 码率0.56Mbps | 综合21.53
+#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="https://live.fanmingming.com/tv/%E6%B3%95%E6%B2%BB%E5%A4%A9%E5%9C%B0.png" group-title="📺 其他频道",法治天地
+http://113.9.185.28:9003/hls/66/index.m3u8
+# 泸县新闻综合 | 质量22.5 (SD) | 0.702MB/s | 码率0.73Mbps | 综合27.46
+#EXTINF:-1 tvg-id="泸县新闻综合" tvg-name="泸县新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E6%B3%B8%E5%8E%BF%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",泸县新闻综合
+https://m3u8channel.ganzitv.com/nmip-media/channellive/channel1/playlist.m3u8
+# 游戏风云 | 质量49.5 (480P) | 0.512MB/s | 码率0.84Mbps | 综合37.63
+#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="https://live.fanmingming.com/tv/%E6%B8%B8%E6%88%8F%E9%A3%8E%E4%BA%91.png" group-title="📺 其他频道",游戏风云
+http://113.9.185.28:9003/hls/65/index.m3u8
+# 湖州公共民生 | 质量22.5 (SD) | 0.465MB/s | 码率0.58Mbps | 综合26.93
 #EXTINF:-1 tvg-id="湖州公共民生" tvg-name="湖州公共民生" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%B7%9E%E5%85%AC%E5%85%B1%E6%B0%91%E7%94%9F.png" group-title="📺 其他频道",湖州公共民生
 http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e
-# 湖州文化娱乐 | 质量67.5 (720P) | 0.492MB/s | 码率2.52Mbps | 综合51.87
+# 湖州文化娱乐 | 质量49.5 (480P) | 0.714MB/s | 码率0.93Mbps | 综合46.88
 #EXTINF:-1 tvg-id="湖州文化娱乐" tvg-name="湖州文化娱乐" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%B7%9E%E6%96%87%E5%8C%96%E5%A8%B1%E4%B9%90.png" group-title="📺 其他频道",湖州文化娱乐
 http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887
-# 湖州新闻综合 | 质量67.5 (720P) | 0.372MB/s | 码率1.5Mbps | 综合49.88
+# 湖州新闻综合 | 质量22.5 (SD) | 0.358MB/s | 码率0.68Mbps | 综合24.96
 #EXTINF:-1 tvg-id="湖州新闻综合" tvg-name="湖州新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E6%B9%96%E5%B7%9E%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",湖州新闻综合
 http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865
-# 滦平新闻 | 质量22.5 (SD) | 0.505MB/s | 码率0.44Mbps | 综合27.52
+# 滦平新闻 | 质量22.5 (SD) | 0.701MB/s | 码率0.44Mbps | 综合30.98
 #EXTINF:-1 tvg-id="滦平新闻" tvg-name="滦平新闻" tvg-logo="https://live.fanmingming.com/tv/%E6%BB%A6%E5%B9%B3%E6%96%B0%E9%97%BB.png" group-title="📺 其他频道",滦平新闻
 http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8
-# 滨海新闻综合 | 质量82.8 (1080P) | 0.343MB/s | 码率0.0Mbps | 综合58.54
+# 滨海新闻综合 | 质量82.8 (1080P) | 0.747MB/s | 码率0.0Mbps | 综合66.56
 #EXTINF:-1 tvg-id="滨海新闻综合" tvg-name="滨海新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E6%BB%A8%E6%B5%B7%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",滨海新闻综合
 http://traffic.jbh.tjbh.com/live/bhtv10/playlist.m3u8
-# 灌阳新闻综合 | 质量22.5 (SD) | 1.128MB/s | 码率0.08Mbps | 综合37.91
+# 灌阳新闻综合 | 质量22.5 (SD) | 1.134MB/s | 码率0.08Mbps | 综合38.08
 #EXTINF:-1 tvg-id="灌阳新闻综合" tvg-name="灌阳新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E7%81%8C%E9%98%B3%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",灌阳新闻综合
 https://ls.qingting.fm/live/5043/64k.m3u8
-# 环球电视 | 质量22.5 (SD) | 0.207MB/s | 码率0.52Mbps | 综合21.81
+# 玛纳斯 | 质量45.0 (480P) | 0.186MB/s | 码率0.88Mbps | 综合30.56
+#EXTINF:-1 tvg-id="玛纳斯" tvg-name="玛纳斯" tvg-logo="https://live.fanmingming.com/tv/%E7%8E%9B%E7%BA%B3%E6%96%AF.png" group-title="📺 其他频道",玛纳斯
+http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd
+# 玛纳斯综合 | 质量45.0 (480P) | 0.196MB/s | 码率0.88Mbps | 综合33.55
+#EXTINF:-1 tvg-id="玛纳斯综合" tvg-name="玛纳斯综合" tvg-logo="https://live.fanmingming.com/tv/%E7%8E%9B%E7%BA%B3%E6%96%AF%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",玛纳斯综合
+http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,
+# 环球电视 | 质量49.5 (480P) | 0.253MB/s | 码率0.84Mbps | 综合38.36
 #EXTINF:-1 tvg-id="环球电视" tvg-name="环球电视" tvg-logo="https://live.fanmingming.com/tv/%E7%8E%AF%E7%90%83%E7%94%B5%E8%A7%86.png" group-title="📺 其他频道",环球电视
 http://utv1.hqtvzb.com:9999/hls/world.m3u8
-# 璧山综合 | 质量22.5 (SD) | 0.231MB/s | 码率0.42Mbps | 综合21.54
+# 璧山综合 | 质量22.5 (SD) | 0.249MB/s | 码率0.42Mbps | 综合21.07
 #EXTINF:-1 tvg-id="璧山综合" tvg-name="璧山综合" tvg-logo="https://live.fanmingming.com/tv/%E7%92%A7%E5%B1%B1%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",璧山综合
 http://222.179.42.129:8181/hls1.m3u8
-# 甘南县综合 | 质量25.0 (SD) | 51.867MB/s | 码率0.03Mbps | 综合50.28
+# 甘南县综合 | 质量25.0 (SD) | 85.618MB/s | 码率0.03Mbps | 综合51.84
 #EXTINF:-1 tvg-id="甘南县综合" tvg-name="甘南县综合" tvg-logo="https://live.fanmingming.com/tv/%E7%94%98%E5%8D%97%E5%8E%BF%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",甘南县综合
 https://stream.hrbtv.net/zxpd/sd/live.m3u8
-# 甘肃经济 | 质量40.0 (未知) | 47.809MB/s | 码率0.0Mbps | 综合60.88
+# 甘肃经济 | 质量40.0 (未知) | 20.504MB/s | 码率0.0Mbps | 综合60.85
 #EXTINF:-1 tvg-id="甘肃经济" tvg-name="甘肃经济" tvg-logo="https://live.fanmingming.com/tv/%E7%94%98%E8%82%83%E7%BB%8F%E6%B5%8E.png" group-title="📺 其他频道",甘肃经济
 https://satellitepull.cnr.cn/live/wxgshhzs/playlist.m3u8
-# 甘肃都市 | 质量40.0 (未知) | 54.925MB/s | 码率0.0Mbps | 综合60.9
+# 甘肃都市 | 质量40.0 (未知) | 13.496MB/s | 码率0.0Mbps | 综合62.57
 #EXTINF:-1 tvg-id="甘肃都市" tvg-name="甘肃都市" tvg-logo="https://live.fanmingming.com/tv/%E7%94%98%E8%82%83%E9%83%BD%E5%B8%82.png" group-title="📺 其他频道",甘肃都市
 https://satellitepull.cnr.cn/live/wxgsdstb/playlist.m3u8
-# 电视剧 | 质量22.5 (SD) | 0.232MB/s | 码率0.56Mbps | 综合21.35
-#EXTINF:-1 tvg-id="电视剧" tvg-name="电视剧" tvg-logo="https://live.fanmingming.com/tv/%E7%94%B5%E8%A7%86%E5%89%A7.png" group-title="📺 其他频道",电视剧
-http://123.149.237.211:9003/hls/21/index.m3u8
-# 白山公共 | 质量49.5 (480P) | 2.148MB/s | 码率0.0Mbps | 综合60.23
+# 生活时尚 | 质量45.0 (480P) | 0.521MB/s | 码率0.84Mbps | 综合34.71
+#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="https://live.fanmingming.com/tv/%E7%94%9F%E6%B4%BB%E6%97%B6%E5%B0%9A.png" group-title="📺 其他频道",生活时尚
+http://113.9.185.28:9003/hls/62/index.m3u8
+# 白山公共 | 质量49.5 (480P) | 1.092MB/s | 码率0.0Mbps | 综合47.22
 #EXTINF:-1 tvg-id="白山公共" tvg-name="白山公共" tvg-logo="https://live.fanmingming.com/tv/%E7%99%BD%E5%B1%B1%E5%85%AC%E5%85%B1.png" group-title="📺 其他频道",白山公共
 http://stream8.jlntv.cn/baishan2/playlist.m3u8?zjild
-# 福建新闻 | 质量40.0 (未知) | 21.545MB/s | 码率0.0Mbps | 综合60.87
+# 白银综合 | 质量40.0 (未知) | 0.677MB/s | 码率0.0Mbps | 综合37.94
+#EXTINF:-1 tvg-id="白银综合" tvg-name="白银综合" tvg-logo="https://live.fanmingming.com/tv/%E7%99%BD%E9%93%B6%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",白银综合
+http://play.kankanlive.com/live/1720408089419110.m3u8
+# 祁门综合 | 质量82.8 (1080P) | 8.861MB/s | 码率0.0Mbps | 综合83.43
+#EXTINF:-1 tvg-id="祁门综合" tvg-name="祁门综合" tvg-logo="https://live.fanmingming.com/tv/%E7%A5%81%E9%97%A8%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",祁门综合
+http://zbbf2.ahbztv.com/live/416.m3u8?zanhd
+# 福建新闻 | 质量40.0 (未知) | 22.838MB/s | 码率0.0Mbps | 综合62.57
 #EXTINF:-1 tvg-id="福建新闻" tvg-name="福建新闻" tvg-logo="https://live.fanmingming.com/tv/%E7%A6%8F%E5%BB%BA%E6%96%B0%E9%97%BB.png" group-title="📺 其他频道",福建新闻
 http://satellitepull.cnr.cn/live/wx32fjxwgb/playlist.m3u8
-# 福建经济 | 质量40.0 (未知) | 40.762MB/s | 码率0.0Mbps | 综合58.57
+# 福建经济 | 质量40.0 (未知) | 10.943MB/s | 码率0.0Mbps | 综合62.21
 #EXTINF:-1 tvg-id="福建经济" tvg-name="福建经济" tvg-logo="https://live.fanmingming.com/tv/%E7%A6%8F%E5%BB%BA%E7%BB%8F%E6%B5%8E.png" group-title="📺 其他频道",福建经济
 http://satellitepull.cnr.cn/live/wx32fjdnjjgb/playlist.m3u8
-# 第一财经 | 质量40.0 (未知) | 21.354MB/s | 码率0.0Mbps | 综合59.5
+# 第一财经 | 质量40.0 (未知) | 10.825MB/s | 码率0.0Mbps | 综合58.78
 #EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="https://live.fanmingming.com/tv/%E7%AC%AC%E4%B8%80%E8%B4%A2%E7%BB%8F.png" group-title="📺 其他频道",第一财经
 http://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8
-# 网络热曲 | 质量40.0 (未知) | 30.548MB/s | 码率0.0Mbps | 综合54.0
+# 精彩影视 | 质量22.5 (SD) | 0.519MB/s | 码率0.79Mbps | 综合21.63
+#EXTINF:-1 tvg-id="精彩影视" tvg-name="精彩影视" tvg-logo="https://live.fanmingming.com/tv/%E7%B2%BE%E5%BD%A9%E5%BD%B1%E8%A7%86.png" group-title="📺 其他频道",精彩影视
+http://113.9.185.28:9003/hls/67/index.m3u8
+# 精彩影视2 | 质量55.0 (480P) | 0.508MB/s | 码率0.84Mbps | 综合45.81
+#EXTINF:-1 tvg-id="精彩影视2" tvg-name="精彩影视2" tvg-logo="https://live.fanmingming.com/tv/%E7%B2%BE%E5%BD%A9%E5%BD%B1%E8%A7%862.png" group-title="📺 其他频道",精彩影视2
+http://61.158.60.153:9003/hls/1112/index.m3u8
+# 网络热曲 | 质量40.0 (未知) | 10.825MB/s | 码率0.0Mbps | 综合54.0
 #EXTINF:-1 tvg-id="网络热曲" tvg-name="网络热曲" tvg-logo="https://live.fanmingming.com/tv/%E7%BD%91%E7%BB%9C%E7%83%AD%E6%9B%B2.png" group-title="📺 其他频道",网络热曲
 https://188sp.711888.xyz/188/video.php
-# 苏州 | 质量55.0 (480P) | 5.157MB/s | 码率1.06Mbps | 综合67.67
+# 苏州 | 质量45.0 (480P) | 10.592MB/s | 码率0.98Mbps | 综合63.66
 #EXTINF:-1 tvg-id="苏州" tvg-name="苏州" tvg-logo="https://live.fanmingming.com/tv/%E8%8B%8F%E5%B7%9E.png" group-title="📺 其他频道",苏州
-https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
-# 苏州娱乐 | 质量55.0 (480P) | 26.675MB/s | 码率0.85Mbps | 综合69.83
+https://live-auth.51kandianshi.com/szgd/csztv1.m3u8
+# 苏州娱乐 | 质量55.0 (480P) | 8.523MB/s | 码率0.85Mbps | 综合68.37
 #EXTINF:-1 tvg-id="苏州娱乐" tvg-name="苏州娱乐" tvg-logo="https://live.fanmingming.com/tv/%E8%8B%8F%E5%B7%9E%E5%A8%B1%E4%B9%90.png" group-title="📺 其他频道",苏州娱乐
 https://live-auth.51kandianshi.com/szgd/csztv4.m3u8
-# 苏州文化生活 | 质量55.0 (480P) | 33.698MB/s | 码率0.85Mbps | 综合68.66
+# 苏州文化生活 | 质量55.0 (480P) | 9.149MB/s | 码率0.8Mbps | 综合70.69
 #EXTINF:-1 tvg-id="苏州文化生活" tvg-name="苏州文化生活" tvg-logo="https://live.fanmingming.com/tv/%E8%8B%8F%E5%B7%9E%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB.png" group-title="📺 其他频道",苏州文化生活
 https://live-auth.51kandianshi.com/szgd/csztv3.m3u8
-# 苏州生活资讯 | 质量55.0 (480P) | 32.837MB/s | 码率0.84Mbps | 综合68.63
+# 苏州生活资讯 | 质量55.0 (480P) | 9.875MB/s | 码率0.8Mbps | 综合69.97
 #EXTINF:-1 tvg-id="苏州生活资讯" tvg-name="苏州生活资讯" tvg-logo="https://live.fanmingming.com/tv/%E8%8B%8F%E5%B7%9E%E7%94%9F%E6%B4%BB%E8%B5%84%E8%AE%AF.png" group-title="📺 其他频道",苏州生活资讯
 https://live-auth.51kandianshi.com/szgd/csztv5.m3u8
-# 苏州社会经济 | 质量45.0 (480P) | 33.874MB/s | 码率1.05Mbps | 综合62.66
+# 苏州社会经济 | 质量45.0 (480P) | 10.466MB/s | 码率0.97Mbps | 综合64.72
 #EXTINF:-1 tvg-id="苏州社会经济" tvg-name="苏州社会经济" tvg-logo="https://live.fanmingming.com/tv/%E8%8B%8F%E5%B7%9E%E7%A4%BE%E4%BC%9A%E7%BB%8F%E6%B5%8E.png" group-title="📺 其他频道",苏州社会经济
 https://live-auth.51kandianshi.com/szgd/csztv2.m3u8
-# 荆门新闻综合 | 质量82.8 (1080P) | 0.464MB/s | 码率0.0Mbps | 综合60.14
+# 荆门新闻综合 | 质量82.8 (1080P) | 0.528MB/s | 码率0.0Mbps | 综合59.73
 #EXTINF:-1 tvg-id="荆门新闻综合" tvg-name="荆门新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E8%8D%86%E9%97%A8%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",荆门新闻综合
 https://stream.jmtv.com.cn/xwzh/playlist.m3u8?_upt=3e28e7271664278691
-# 遂昌综合 | 质量22.5 (SD) | 0.486MB/s | 码率0.17Mbps | 综合24.0
+# 荥经综合 | 质量22.5 (SD) | 0.722MB/s | 码率0.74Mbps | 综合26.27
+#EXTINF:-1 tvg-id="荥经综合" tvg-name="荥经综合" tvg-logo="https://live.fanmingming.com/tv/%E8%8D%A5%E7%BB%8F%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",荥经综合
+https://m3u8channel-yj.yunxya.com/nmip-media/channellive/channel101140/playlist.m3u8
+# 通化县 | 质量25.0 (SD) | 0.407MB/s | 码率0.1Mbps | 综合19.95
+#EXTINF:-1 tvg-id="通化县" tvg-name="通化县" tvg-logo="https://live.fanmingming.com/tv/%E9%80%9A%E5%8C%96%E5%8E%BF.png" group-title="📺 其他频道",通化县
+http://stream5.jlntv.cn/thx/sd/live.m3u8?zjild
+# 遂昌综合 | 质量22.5 (SD) | 0.573MB/s | 码率0.17Mbps | 综合28.3
 #EXTINF:-1 tvg-id="遂昌综合" tvg-name="遂昌综合" tvg-logo="https://live.fanmingming.com/tv/%E9%81%82%E6%98%8C%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",遂昌综合
 http://l.cztvcloud.com/channels/lantian/SXsuichang1/720p.m3u8?zzhed
-# 邢台生活 | 质量22.5 (SD) | 0.487MB/s | 码率0.35Mbps | 综合19.15
+# 邢台生活 | 质量22.5 (SD) | 0.93MB/s | 码率0.32Mbps | 综合34.18
 #EXTINF:-1 tvg-id="邢台生活" tvg-name="邢台生活" tvg-logo="https://live.fanmingming.com/tv/%E9%82%A2%E5%8F%B0%E7%94%9F%E6%B4%BB.png" group-title="📺 其他频道",邢台生活
 https://jwcdnqx.hebyun.com.cn/live/xtcsshpd/1500k/tzwj_video.m3u8
-# 邢台综合 | 质量22.5 (SD) | 0.445MB/s | 码率0.35Mbps | 综合24.5
+# 邢台综合 | 质量22.5 (SD) | 0.7MB/s | 码率0.32Mbps | 综合28.96
 #EXTINF:-1 tvg-id="邢台综合" tvg-name="邢台综合" tvg-logo="https://live.fanmingming.com/tv/%E9%82%A2%E5%8F%B0%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",邢台综合
-http://jwplay.hebyun.com.cn/live/xtsrmtzs/1500k/tzwj_video.m3u8
-# 都市 | 质量49.5 (480P) | 0.252MB/s | 码率0.84Mbps | 综合37.83
-#EXTINF:-1 tvg-id="都市" tvg-name="都市" tvg-logo="https://live.fanmingming.com/tv/%E9%83%BD%E5%B8%82.png" group-title="📺 其他频道",都市
-http://123.149.237.211:9003/hls/18/index.m3u8
-# 都市剧场 | 质量40.0 (未知) | 18.959MB/s | 码率0.0Mbps | 综合59.58
+https://jwplay.hebyun.com.cn:443/live/xtsrmtzs/1500k/tzwj_video.m3u8
+# 都市剧场 | 质量40.0 (未知) | 10.695MB/s | 码率0.0Mbps | 综合59.14
 #EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="https://live.fanmingming.com/tv/%E9%83%BD%E5%B8%82%E5%89%A7%E5%9C%BA.png" group-title="📺 其他频道",都市剧场
 https://satellitepull.cnr.cn/live/wxcqxwgb/playlist.m3u8
-# 铜梁综合 | 质量22.5 (SD) | 0.208MB/s | 码率0.26Mbps | 综合21.48
+# 铜梁综合 | 质量22.5 (SD) | 0.212MB/s | 码率0.48Mbps | 综合20.69
 #EXTINF:-1 tvg-id="铜梁综合" tvg-name="铜梁综合" tvg-logo="https://live.fanmingming.com/tv/%E9%93%9C%E6%A2%81%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",铜梁综合
 http://183.64.174.171:40123/ch1.m3u8?zzhongqd
-# 铜陵新闻综合 | 质量22.5 (SD) | 1.124MB/s | 码率0.08Mbps | 综合37.76
+# 铜陵新闻综合 | 质量22.5 (SD) | 1.132MB/s | 码率0.08Mbps | 综合37.79
 #EXTINF:-1 tvg-id="铜陵新闻综合" tvg-name="铜陵新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E9%93%9C%E9%99%B5%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",铜陵新闻综合
 https://ls.qingting.fm/live/21303/64k.m3u8
-# 镇江二套社会民生 | 质量67.5 (720P) | 0.679MB/s | 码率2.1Mbps | 综合53.94
-#EXTINF:-1 tvg-id="镇江二套社会民生" tvg-name="镇江二套社会民生" tvg-logo="https://live.fanmingming.com/tv/%E9%95%87%E6%B1%9F%E4%BA%8C%E5%A5%97%E7%A4%BE%E4%BC%9A%E6%B0%91%E7%94%9F.png" group-title="📺 其他频道",镇江二套社会民生
-http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
-# 长子综合 | 质量22.5 (SD) | 0.345MB/s | 码率0.35Mbps | 综合17.68
-#EXTINF:-1 tvg-id="长子综合" tvg-name="长子综合" tvg-logo="https://live.fanmingming.com/tv/%E9%95%BF%E5%AD%90%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",长子综合
-https://www.wxhcgbds.com:8081/channelTv/WXTV_1.m3u8?zshanxd
-# 长沙新闻 | 质量25.0 (SD) | 1.136MB/s | 码率0.6Mbps | 综合33.17
+# 镇江新闻综合 | 质量67.5 (720P) | 0.628MB/s | 码率2.1Mbps | 综合51.91
+#EXTINF:-1 tvg-id="镇江新闻综合" tvg-name="镇江新闻综合" tvg-logo="https://live.fanmingming.com/tv/%E9%95%87%E6%B1%9F%E6%96%B0%E9%97%BB%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",镇江新闻综合
+http://cm-wshls.homecdn.com/live/2aa50.m3u8
+# 长沙新闻 | 质量25.0 (SD) | 2.953MB/s | 码率0.6Mbps | 综合52.99
 #EXTINF:-1 tvg-id="长沙新闻" tvg-name="长沙新闻" tvg-logo="https://live.fanmingming.com/tv/%E9%95%BF%E6%B2%99%E6%96%B0%E9%97%BB.png" group-title="📺 其他频道",长沙新闻
-http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzM5NjcxJnV1aWQ9MmIzYjk3ZDNlOWJlNDBjMmI4ZmNjY2ZmOTRmMDA0MmQmcz01ZmY0OTc5NmRhZjg3YjE4NzkyMTlkZjg5YzA3N2RmYSZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
-# 长白朝语 | 质量40.0 (未知) | 0.315MB/s | 码率0.0Mbps | 综合32.96
+http://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2hzPSZkZWY9MSZ1aXA9MTA2LjE0LjM4LjU1JnRlcm09NSZtYWNpZD02ODZlOGNmOGM4OGU3N2VjOWEwNzkzMjg5ZjUzNDg0MmFiZWM0ZjNjJnFpZD0mcmF1dGhfZW5hYmxlPW9uJmNkbmV4X2lkPWFsX3Bob25lMyZlcz0xNzk3MzgyODcxJnV1aWQ9ZmYxMmZkNzZhMTUzNDMzMmI1YWJjOTAzNDA4NzVmMmUmcz00M2Q3ZjViNWUyNjk2ODY0YjJhYTU0NmE3OTA1NDQzYyZ1aWQ9Jm5kdj1pb3MtNi41LjAmdj0yJmFzPTAmX2NhckNvZGU9MA,,/CSXWMPP360.m3u8
+# 长白山电视台 | 质量25.0 (SD) | 0.295MB/s | 码率0.1Mbps | 综合23.08
+#EXTINF:-1 tvg-id="长白山电视台" tvg-name="长白山电视台" tvg-logo="https://live.fanmingming.com/tv/%E9%95%BF%E7%99%BD%E5%B1%B1%E7%94%B5%E8%A7%86%E5%8F%B0.png" group-title="📺 其他频道",长白山电视台
+http://stream8.jlntv.cn/cbstv/sd/live.m3u8?zjild
+# 长白朝语 | 质量40.0 (未知) | 0.552MB/s | 码率0.0Mbps | 综合39.68
 #EXTINF:-1 tvg-id="长白朝语" tvg-name="长白朝语" tvg-logo="https://live.fanmingming.com/tv/%E9%95%BF%E7%99%BD%E6%9C%9D%E8%AF%AD.png" group-title="📺 其他频道",长白朝语
 http://hplayer1.juyun.tv:80/camera/11344136.m3u8
-# 青川综合 | 质量22.5 (SD) | 0.368MB/s | 码率0.7Mbps | 综合24.39
+# 青川综合 | 质量22.5 (SD) | 0.515MB/s | 码率0.7Mbps | 综合27.19
 #EXTINF:-1 tvg-id="青川综合" tvg-name="青川综合" tvg-logo="https://live.fanmingming.com/tv/%E9%9D%92%E5%B7%9D%E7%BB%BC%E5%90%88.png" group-title="📺 其他频道",青川综合
 http://qcfile.qcrmt.com/nmip-media/channellive/channel100933/playlist.m3u8
-# 音乐现场 | 质量40.0 (未知) | 26.408MB/s | 码率0.0Mbps | 综合59.16
+# 音乐现场 | 质量40.0 (未知) | 17.549MB/s | 码率0.0Mbps | 综合60.85
 #EXTINF:-1 tvg-id="音乐现场" tvg-name="音乐现场" tvg-logo="https://live.fanmingming.com/tv/%E9%9F%B3%E4%B9%90%E7%8E%B0%E5%9C%BA.png" group-title="📺 其他频道",音乐现场
 https://satellitepull.cnr.cn/live/wx32nmgyygb/playlist.m3u8
-# 黑龙江新闻 | 质量22.5 (SD) | 1.122MB/s | 码率0.1Mbps | 综合34.9
+# 黑龙江农业科教 | 质量49.5 (480P) | 0.502MB/s | 码率0.84Mbps | 综合36.55
+#EXTINF:-1 tvg-id="黑龙江农业科教" tvg-name="黑龙江农业科教" tvg-logo="https://live.fanmingming.com/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E5%86%9C%E4%B8%9A%E7%A7%91%E6%95%99.png" group-title="📺 其他频道",黑龙江农业科教
+http://113.9.185.28:9003/hls/24/index.m3u8
+# 黑龙江新闻 | 质量22.5 (SD) | 0.356MB/s | 码率0.09Mbps | 综合25.57
 #EXTINF:-1 tvg-id="黑龙江新闻" tvg-name="黑龙江新闻" tvg-logo="https://live.fanmingming.com/tv/%E9%BB%91%E9%BE%99%E6%B1%9F%E6%96%B0%E9%97%BB.png" group-title="📺 其他频道",黑龙江新闻
 https://ls.qingting.fm/live/4974/64k.m3u8
