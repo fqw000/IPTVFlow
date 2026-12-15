@@ -75,8 +75,8 @@ https://raw.githubusercontent.com/alantang1977/jtv/main/综合源.txt
 # 说明：原始 rtp:// / udp:// 组播地址无法被本清洗器请求，
 #       这里只收录“已转成 http m3u8”的成品列表。
 # ------------------------------------------------------------
-# kakaxi-1/zubo 酒店源扫描结果（每日更新，310 条 http 频道，#genre# TXT 格式）
-https://raw.githubusercontent.com/kakaxi-1/zubo/main/itvlist.txt
+# kakaxi-1/zubo 酒店源扫描结果（每日更新，310 条 http 频道，#genre# TXT 格式） iptv 解密不完整，有频道花屏
+# https://raw.githubusercontent.com/kakaxi-1/zubo/main/itvlist.txt
 
 # ------------------------------------------------------------
 # 📌 已失效 / 重复（勿启用，仅为记录）
